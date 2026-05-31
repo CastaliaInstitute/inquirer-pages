@@ -3,213 +3,80 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="index, follow">
-  <meta name="description" content="The Inquirer — Volume 3, Issue 2: Hidden State. Inference, belief, and the world behind the world">
-  <title>The Inquirer, Volume 3, Issue 2 | Castalia Institute</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="The Inquirer, Volume 3, Issue 2: Hidden State. Forthcoming articles from The Inquirer.">
   <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/3/2/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="The Inquirer, Volume 3, Issue 2 | Castalia Institute">
-  <meta property="og:description" content="The Inquirer — Volume 3, Issue 2: Hidden State. Inference, belief, and the world behind the world">
-  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/3/2/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="The Inquirer, Volume 3, Issue 2 | Castalia Institute">
-  <meta name="twitter:description" content="The Inquirer — Volume 3, Issue 2: Hidden State. Inference, belief, and the world behind the world">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "PublicationIssue",
-      "isPartOf": {
-        "@type": "Periodical",
-        "name": "The Inquirer",
-        "publisher": {
-          "@type": "Organization",
-          "name": "Castalia Institute"
-        },
-        "issn": "3071-5040"
-      },
-      "issueNumber": "2",
-      "volumeNumber": "3",
-      "name": "Volume 3, Issue 2: Hidden State",
-      "url": "https://inquirer.castalia.institute/Inquirer/3/2/"
-    }
-
-  </script>
-
-  <!-- Google Analytics -->
-
-
-  <!-- Typography -->
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <title>The Inquirer, Volume 3, Issue 2 | Forthcoming in The Inquirer</title>
   <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
   <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
-
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
     body {
-      font-family: 'EB Garamond', serif;
-      line-height: 1.55;
-      color: #222;
-      background: #fafafa;
+      font-family: Georgia, serif;
       margin: 0;
+      line-height: 1.6;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-bg, #fafafa);
     }
 
-    .inquirer-toc-document {
-      margin: 2rem auto;
-      max-width: 720px;
+    .future-issue {
+      max-width: 760px;
+      margin: 3rem auto;
       padding: 0 1.5rem;
     }
 
-    header {
-      margin-bottom: 3rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid #ddd;
-      text-align: center;
-    }
-
-    header.site-title {
-      font-family: 'Cinzel Decorative', serif;
-      font-size: 2.5rem;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.5rem;
-      color: #1a1a1a;
-    }
-
-    header .journal-title {
-      font-family: 'Spectral SC', serif;
-      font-weight: 600;
-      font-size: 1.5rem;
-      letter-spacing: 0.05em;
-      color: #444;
-      margin-bottom: 1rem;
-    }
-
-    header .volume-issue {
+    .future-issue__kicker {
       font-family: 'IBM Plex Mono', monospace;
-      font-size: 1rem;
+      font-size: 0.85rem;
       color: #666;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
     }
 
-    header .issue-date {
-      font-family: 'EB Garamond', serif;
-      font-size: 1.1rem;
-      color: #666;
-      margin-top: 0.5rem;
+    .future-issue h1 {
+      font-size: 2.15rem;
+      line-height: 1.15;
+      margin: 0.5rem 0 0.5rem;
+    }
+
+    .future-issue__meta {
+      color: #555;
       font-style: italic;
-    }
-
-    .articles {
-      margin: 2rem 0;
-    }
-
-    .article-entry {
-      margin-bottom: 2.5rem;
-      padding-bottom: 2rem;
-      border-bottom: 1px solid #e5e5e5;
-    }
-
-    .article-entry:last-child {
-      border-bottom: none;
-    }
-
-    .toc-placeholder {
-      text-align: center;
-      padding: 2rem 1rem;
-      font-size: 1.05rem;
-      color: #444;
-      line-height: 1.6;
-    }
-
-    .toc-placeholder strong {
-      font-family: 'Spectral SC', serif;
-      font-weight: 600;
-      display: block;
-      margin-bottom: 0.5rem;
-      color: #1a1a1a;
-    }
-
-    .article-entry h2 {
-      font-family: 'Spectral SC', serif;
-      font-weight: 600;
-      font-size: 1.75rem;
-      letter-spacing: 0.02em;
-      margin-bottom: 0.75rem;
-    }
-
-    .article-entry h2 a {
-      color: #1a1a1a;
-      text-decoration: none;
-    }
-
-    .article-entry h2 a:hover {
-      color: #0066cc;
-      text-decoration: underline;
-    }
-
-    .article-authors {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.85rem;
-      color: #666;
-      margin-bottom: 1rem;
-    }
-
-    .article-link {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.85rem;
-    }
-
-    .article-link a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-
-    .article-link a:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      margin-top: 4rem;
-      padding-top: 2rem;
-      border-top: 1px solid #ddd;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.85rem;
-      color: #666;
-      text-align: center;
-    }
-
-    footer a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      text-decoration: underline;
-    }
-
-    .back-link {
       margin-bottom: 2rem;
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.85rem;
     }
 
-    .back-link a {
-      color: #666;
+    .future-issue__article {
+      padding: 1.25rem 0;
+      border-top: 1px solid #ddd;
+    }
+
+    .future-issue__article h2 {
+      font-size: 1.35rem;
+      margin: 0 0 0.5rem;
+    }
+
+    .future-issue__article a {
+      color: #1a1a1a;
+    }
+
+    .future-issue__button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1rem;
+      background: #1a1a1a;
+      color: #fff;
       text-decoration: none;
     }
 
-    .back-link a:hover {
-      color: #0066cc;
-      text-decoration: underline;
+    button.future-issue__button {
+      border: 0;
+      font: inherit;
+      cursor: pointer;
     }
 
   </style>
+  <link rel="stylesheet" href="/assets/castalia-member-auth.css">
+  <script src="/assets/castalia-member-auth.js" defer></script>
 </head>
 
 <body>
@@ -227,101 +94,67 @@
       <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
     </div>
   </header>
-  <div class="inquirer-toc-document">
-    <header>
-      <div class="site-title">Castalia Institute</div>
-      <div class="journal-title">The Inquirer</div>
-      <div class="volume-issue">Issue 3.2</div>
-      <div class="issue-date">June 1, 2026</div>
-    </header>
+  <main class="future-issue">
+    <p class="future-issue__kicker">Forthcoming issue</p>
+    <h1>The Inquirer, Volume 3, Issue 2</h1>
+    <p class="future-issue__meta">Hidden State · Public on June 1, 2026</p>
 
-    <nav class="back-link">
-      <a href="/Inquirer/">← All Issues</a>
-    </nav>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-heisenberg-uncertainty-is-the-model/">Uncertainty Is the Model</a></h2>
+      <p>Quantum uncertainty as a structural feature of world models: indeterminacy is not merely epistemic lack but part of what the formalism encodes about nature.</p>
+    </article>
 
-    <div class="articles">
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-goffman-the-presentation-of-hidden-selves/">The Presentation of Hidden Selves</a></h2>
+      <p>Goffman’s dramaturgy as inference over hidden social state: performances, fronts, and the POMDP structure of everyday encounters.</p>
+    </article>
 
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-heisenberg-uncertainty-is-the-model/">Uncertainty Is the Model</a></h2>
-        <div class="article-authors">a.Heisenberg</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-heisenberg-uncertainty-is-the-model/">Read article →</a></div>
-      </div>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha</a></h2>
+      <p>Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a state variable H (persistent, identity-bound aversion) with formation and decay dynamics; the Dukkha Engine links Buddhist analysis, predictive neuroscience, and AI design. Artificial Suffering names the paradigm when H is left implicit—bias accumulates, stability masks drift, and alignment fails.</p>
+    </article>
 
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-plato-shadows-on-the-wall/">Shadows on the Wall</a></h2>
+      <p>Plato’s cave as the canonical parable of partial observability: prisoners infer a world from shadows; turning toward the light reframes what counts as hidden state.</p>
+    </article>
 
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-goffman-the-presentation-of-hidden-selves/">The Presentation of Hidden Selves</a></h2>
-        <div class="article-authors">a.Goffman</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-goffman-the-presentation-of-hidden-selves/">Read article →</a></div>
-      </div>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-hitchcock-suspense-is-belief/">Suspense Is Belief</a></h2>
+      <p>Hitchcock’s distinction between suspense and surprise as engineering of the audience’s belief over hidden story state: narrative as a belief-updating machine.</p>
+    </article>
 
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-doyle-the-science-of-deduction/">The Science of Deduction</a></h2>
+      <p>Detective fiction as sequential inference over hidden causes: Holmes’s method as a literary prototype of belief updating and abduction.</p>
+    </article>
 
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha</a></h2>
-        <div class="article-authors">a.Buddha</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">Read article →</a></div>
-      </div>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-laplace-belief-as-probability/">Belief as Probability</a></h2>
+      <p>Laplace as historical anchor for inverse probability: maintaining distributions over hidden states, updating with evidence, and linking to modern POMDP metrics such as preemptive inference.</p>
+    </article>
 
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-davinci-dissecting-the-hidden/">Dissecting the Hidden</a></h2>
+      <p>Leonardo’s anatomical studies as craft practices that reveal hidden structure: making, cutting, and drawing as epistemic acts that expose latent form.</p>
+    </article>
 
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-plato-shadows-on-the-wall/">Shadows on the Wall</a></h2>
-        <div class="article-authors">a.Plato</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-plato-shadows-on-the-wall/">Read article →</a></div>
-      </div>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-stein-empathy-as-a-world-model-for-others/">Empathy as a World Model for Others in Humans and Large Language Models</a></h2>
+      <p>Empathy reconceived as a specialized world-modeling capacity: compressing observations of another into latent affect, goals, and beliefs to predict behavior and guide one’s own response. Phenomenology, neuroscience, and recent machine-learning evidence are brought into one frame—with caution about fragility, dual use, and what “understanding” another can mean.</p>
+    </article>
 
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/a-shannon-information-and-the-unknown/">Information and the Unknown</a></h2>
+      <p>Shannon entropy as a measure of residual uncertainty: how much observation is required to resolve hidden hazards, with links to DWMB-style navigation under risk.</p>
+    </article>
 
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-hitchcock-suspense-is-belief/">Suspense Is Belief</a></h2>
-        <div class="article-authors">a.Hitchcock</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-hitchcock-suspense-is-belief/">Read article →</a></div>
-      </div>
-
-
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-doyle-the-science-of-deduction/">The Science of Deduction</a></h2>
-        <div class="article-authors">a.Doyle</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-doyle-the-science-of-deduction/">Read article →</a></div>
-      </div>
-
-
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-laplace-belief-as-probability/">Belief as Probability</a></h2>
-        <div class="article-authors">a.Laplace</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-laplace-belief-as-probability/">Read article →</a></div>
-      </div>
-
-
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-davinci-dissecting-the-hidden/">Dissecting the Hidden</a></h2>
-        <div class="article-authors">a.Davinci</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-davinci-dissecting-the-hidden/">Read article →</a></div>
-      </div>
-
-
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-stein-empathy-as-a-world-model-for-others/">Empathy as a World Model for Others in Humans and Large Language Models</a></h2>
-        <div class="article-authors">a.Stein</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-stein-empathy-as-a-world-model-for-others/">Read article →</a></div>
-      </div>
-
-
-      <div class="article-entry">
-        <h2><a href="/Inquirer/3/2/a-shannon-information-and-the-unknown/">Information and the Unknown</a></h2>
-        <div class="article-authors">a.Shannon</div>
-        <div class="article-link"><a href="/Inquirer/3/2/a-shannon-information-and-the-unknown/">Read article →</a></div>
-      </div>
-
-    </div>
-
-    <footer>
-      <p>
-        <a href="https://inquirer.castalia.institute">Castalia Institute</a> |
-        <a href="/Inquirer/">All Issues</a>
-      </p>
-      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
-        The Inquirer is published quarterly by the Castalia Institute
-      </p>
-    </footer>
-  </div>
+    <article class="future-issue__article">
+      <h2><a href="/Inquirer/3/2/magai-marketing-world-models/">Marketing as a World Model: Attention, Trust, and Persuasion</a></h2>
+      <p>Marketing as inference and simulation over latent audience state—attention, trust, and persuasion—tied to this issue’s theme of hidden state and partial observability in sequential choice.</p>
+    </article>
+    <button type="button" class="future-issue__button castalia-join-trigger" data-castalia-join data-castalia-return="/Inquirer/3/2/">Join Castalia</button>
+  </main>
   <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
     <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
       <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
