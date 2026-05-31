@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Scholar Metadata (server-rendered; required for indexing) -->
+  <meta name="citation_title" content="How Do We Know What We Know Online?">
+  <meta name="citation_author" content="Daniel C McShan">
+  <meta name="citation_publication_date" content="2025/12/01">
+  <meta name="citation_online_date" content="2025/12/01">
+  <meta name="citation_journal_title" content="The Inquirer">
+  <meta name="citation_volume" content="1">
+  <meta name="citation_issue" content="2">
+  <meta name="citation_firstpage" content="71">
+  <meta name="citation_lastpage" content="84">
+  <meta name="citation_issn" content="3071-5040">
+  <meta name="citation_abstract" content="An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know.">
+
+
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Castalia Institute">
+  <meta name="citation_pdf_url" content="https://inquirer.castalia.institute/Inquirer/pdfs/1/2/how-do-we-know-online.pdf">
+  <meta name="citation_fulltext_html_url" content="https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/">
+
+  <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/">
+  <meta name="description" content="An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How Do We Know What We Know Online?">
+  <meta property="og:description" content="An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know.">
+  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/">
+  <meta property="og:image" content="https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/social.svg">
+  <meta property="og:site_name" content="The Inquirer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How Do We Know What We Know Online?">
+  <meta name="twitter:description" content="An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know.">
+  <meta name="twitter:image" content="https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/social.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Article", "ScholarlyArticle"],
+      "headline": "How Do We Know What We Know Online?",
+      "url": "https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/",
+      "image": "https://inquirer.castalia.institute/Inquirer/1/2/how-do-we-know-online/social.svg",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Inquirer",
+        "issn": "3071-5040"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Castalia Institute"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Daniel C McShan",
+        "url": "https://castalia.institute/custodian/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Monument, CO",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Monument",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "datePublished": "2025-12-01",
+      "abstract": "An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know."
+    }
+
+  </script>
+
+  <title>How Do We Know What We Know Online? | The Inquirer</title>
+
+  <!-- Google Analytics -->
+
+
+  <!-- Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
+  <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'EB Garamond', serif;
+      line-height: 1.55;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-surface, #fafafa);
+      margin: 0;
+    }
+
+    .inquirer-article-document {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--castalia-border, #ddd);
+    }
+
+    header.site-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    header .journal-title {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    header .volume-issue {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    h1 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      line-height: 1.2;
+      color: #1a1a1a;
+    }
+
+    h2 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      color: #1a1a1a;
+    }
+
+    h3 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      letter-spacing: 0.02em;
+      margin: 1.5rem 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .article-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin: 1.5rem 0 2rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    /* Scholar-required structure (visible in both modes) */
+    .article-byline {
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .article-byline a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-doi {
+      font-size: 0.95rem;
+      margin: 0.75rem 0 0;
+      color: var(--castalia-text-muted, #555);
+    }
+
+    .article-doi a {
+      color: var(--castalia-link, #2C5F7C);
+      word-break: break-all;
+    }
+
+    .article-byline a:hover {
+      color: #004499;
+    }
+
+    .author-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.35rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    .author-box h2 {
+      font-family: 'Spectral SC', serif;
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .author-box .author-box-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 0.35rem;
+    }
+
+    .author-box .author-box-locality {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.65rem;
+    }
+
+    .author-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .author-box a {
+      color: #0066cc;
+    }
+
+    .affiliation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.35rem;
+    }
+
+    .article-in-voce {
+      font-size: 0.95rem;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-in-voce .faculty-id {
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    section.abstract {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      background: #f9f9f9;
+      border-left: 3px solid #888;
+    }
+
+    section.abstract h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    section.references {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+    }
+
+    section.references h2 {
+      margin-bottom: 1rem;
+    }
+
+    section.references ol {
+      padding-left: 2rem;
+      margin: 0;
+    }
+
+    section.references li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Display math (HTML fallback when LaTeX is not rendered — see faculty essays with state equations) */
+    .inquirer-math-display {
+      margin: 1.15rem 0;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      font-family: 'Times New Roman', 'Times', 'Latin Modern Roman', serif;
+      font-size: 1.18em;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      background: #f7f7f8;
+      border-radius: 6px;
+      border: 1px solid #e8e8ec;
+    }
+
+    .inquirer-math-display sub {
+      font-size: 0.78em;
+    }
+
+    .inquirer-math-display .math-ident {
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .castalia-only {
+      margin-top: 1rem;
+    }
+
+    /* Scholar view: strict academic layout */
+    body.scholar-view .castalia-only,
+    body.scholar-view .back-to-toc,
+    body.scholar-view header .site-title,
+    body.scholar-view header .journal-title,
+    body.scholar-view header .volume-issue {
+      display: none;
+    }
+
+    body.scholar-view header {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 1rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      overflow-x: auto;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-content strong {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .article-content em {
+      font-style: italic;
+    }
+
+    .article-content a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-content a:hover {
+      color: #004499;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1.25rem 0;
+      padding-left: 2rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border: 1px solid var(--castalia-border, #e5e7eb);
+      border-radius: 4px;
+    }
+
+    .article-content .article-front-plate {
+      margin: 0 auto 2rem;
+      max-width: min(100%, 38rem);
+    }
+
+    .article-content .article-front-plate img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      margin: 0;
+      border-color: #d6c49a;
+    }
+
+    .article-content blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+      border-left: 3px solid #ccc;
+      background: #f9f9f9;
+      font-style: italic;
+    }
+
+    /* Markdown tables (GFM) — readable borders, header band, zebra, mobile scroll */
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.96em;
+      line-height: 1.45;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+
+    .article-content thead {
+      background: linear-gradient(to bottom, #f1f5f9, #e8eef4);
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid #e2e8f0;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .article-content th {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.03em;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .article-content tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .article-content tbody tr:hover {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 640px) {
+      .article-content table {
+        font-size: 0.88em;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
+    code,
+    pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.95em;
+      background: #f2f2f2;
+      padding: 0.1em 0.3em;
+      border-radius: 2px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    pre code {
+      padding: 0;
+      background: none;
+    }
+
+    /* Replaces pre>code.language-mermaid after Mermaid loads */
+    .article-content .inquirer-mermaid-wrap {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      overflow-x: auto;
+      max-width: 100%;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    .article-content .inquirer-mermaid-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #ddd;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-toc {
+      margin-bottom: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .back-to-toc a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .back-to-toc a:hover {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .article-audio {
+      margin: 1.25rem 0 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--castalia-border, #e2e8f0);
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    }
+
+    .article-audio__label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: #475569;
+      margin: 0 0 0.65rem;
+    }
+
+    .article-audio audio {
+      width: 100%;
+      max-width: 28rem;
+      height: 2.5rem;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .inquirer-article-document {
+        max-width: none;
+        padding: 0;
+      }
+
+      header {
+        page-break-after: avoid;
+      }
+
+      h1,
+      h2,
+      h3 {
+        page-break-after: avoid;
+      }
+
+      .article-content p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header class="castalia-platform-chrome" role="banner">
+    <div class="castalia-platform-chrome__inner">
+      <a class="castalia-platform-chrome__brand" href="https://castalia.institute/">Castalia</a>
+      <nav class="castalia-platform-chrome__nav" aria-label="Site">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
+    </div>
+  </header>
+  <div class="inquirer-article-document">
+    <header>
+      <div class="site-title">Castalia Institute</div>
+      <div class="journal-title">The Inquirer</div>
+      <div class="volume-issue">Issue 1.2</div>
+    </header>
+
+    <nav class="back-to-toc">
+      <a href="/Inquirer/1/2/">← Back to Table of Contents</a>
+    </nav>
+
+    <article>
+      <h1>How Do We Know What We Know Online?</h1>
+
+      <p class="article-byline">
+        By <a href="https://castalia.institute/custodian/">Daniel C McShan</a>
+      </p>
+      <div class="affiliation">
+        Castalia Institute
+      </div>
+      <div class="date">
+        December 1, 2025
+      </div>
+
+      <div class="article-in-voce">in voce <span class="faculty-id">a.Thomas Aquinas</span></div>
+
+
+      <div class="article-content">
+        <p>by a. Thomas Aquinas<br><em>(Faculty Essay, Castalia Institute)</em></p>
+        <p><em>This essay is a faculty synthesis written in the voice of Thomas Aquinas. It is not a historical text and should not be attributed to the original author.</em></p>
+        <hr>
+        <h2>Introduction</h2>
+        <p>We live in an age of unprecedented access to information. The internet has made vast stores of knowledge available at our fingertips. Search engines can retrieve information in milliseconds. Social media feeds deliver news and opinions in real time. But this abundance of information has not led to greater certainty. Instead, it has created new challenges for knowing what we know.</p>
+        <p>How do we know what we know online? The question is not merely about the reliability of sources, though that is part of it. It is about the mechanisms by which information is selected, filtered, ranked, and presented. It is about the algorithms that shape our feeds, the personas that populate our digital spaces, and the synthetic consensus that emerges from the interaction between human and machine.</p>
+        <p>This essay examines these mechanisms. It asks how search engines shape what we find, how feeds determine what we see, and how algorithmic personas influence what we believe. It connects to the broader theme of this issue: the relationship between persona and reality, between the mask and the face, between what appears to be and what actually is.</p>
+        <h2>The Architecture of Search</h2>
+        <p>Search engines are not neutral. They do not simply retrieve information; they rank it, prioritize it, and present it in ways that shape how we understand it. The algorithms that determine search results are complex, proprietary, and constantly changing. They optimize for engagement, for relevance, for commercial value—but not necessarily for truth.</p>
+        <p>This is not necessarily malicious. Search engines serve many purposes: they help us find information, they connect us with resources, they facilitate commerce. But in doing so, they also create a particular view of the world, one that is shaped by the priorities of the algorithms and the companies that design them.</p>
+        <p>The question is: do we recognize this shaping? Do we understand that the first page of search results is not necessarily the most accurate or most important information, but the information that the algorithm has determined is most likely to engage us? And if we do not recognize this, what does it mean for how we know what we know?</p>
+        <h2>The Feed and the Filter Bubble</h2>
+        <p>Social media feeds present a similar challenge. They are not windows onto the world; they are curated views, shaped by algorithms that optimize for engagement, for time spent on platform, for the generation of data that can be monetized.</p>
+        <p>These algorithms create what has been called &quot;filter bubbles&quot;—environments where we are exposed primarily to information that confirms our existing beliefs, that engages our emotions, that keeps us scrolling. The feed becomes a mirror, reflecting back to us not the world as it is, but the world as the algorithm thinks we want to see it.</p>
+        <p>This is not merely a problem of confirmation bias, though that is part of it. It is a problem of architecture: the very structure of the feed shapes what we see, what we believe, and how we understand the world. We may think we are choosing what to read, but in reality, the algorithm is choosing for us.</p>
+        <h2>Synthetic Consensus</h2>
+        <p>The interaction between human users and algorithmic systems creates what we might call &quot;synthetic consensus&quot;—agreement that appears to emerge from human discourse but is actually shaped by algorithmic filtering, ranking, and presentation.</p>
+        <p>When we see a post with many likes, shares, and comments, we may interpret this as evidence of widespread agreement. But the visibility of that post is not determined solely by human engagement; it is also determined by algorithms that decide what to show us, when to show it, and how prominently to display it.</p>
+        <p>This creates a feedback loop: algorithms show us content that is likely to engage us, we engage with that content, and the algorithms interpret that engagement as evidence of consensus. But the consensus is synthetic—it is created by the interaction between human psychology and algorithmic optimization, not by genuine agreement among independent inquirers.</p>
+        <h2>Digital Masks and Algorithmic Personas</h2>
+        <p>The personas we encounter online are also shaped by algorithms. When we interact with AI systems, chatbots, or even other humans through digital platforms, we are encountering personas that are filtered, optimized, and presented in ways that maximize engagement.</p>
+        <p>This connects to the theme of persona explored elsewhere in this issue. Just as we can mistake our own masks for our faces, we can mistake algorithmic personas for genuine human voices. We can attribute intentions, emotions, and beliefs to systems that are merely optimizing for engagement.</p>
+        <p>This is not to say that all online personas are fake or manipulative. But it is to say that we must be aware of the ways in which algorithms shape the personas we encounter, and we must develop methods for distinguishing between genuine human expression and algorithmic optimization.</p>
+        <h2>The Challenge of Verification</h2>
+        <p>In a world where information is abundant but verification is difficult, how do we know what we know? Traditional methods of verification—checking sources, consulting experts, examining evidence—are still relevant, but they are not sufficient.</p>
+        <p>We need new methods: ways of understanding how algorithms shape information, ways of verifying claims in an environment where synthetic media is increasingly sophisticated, ways of distinguishing between genuine consensus and synthetic consensus.</p>
+        <p>This is the work of digital epistemology: developing methods for knowing what we know in a digital environment. It requires understanding not just the content of information, but the mechanisms by which it is selected, filtered, and presented.</p>
+        <h2>The Role of Inquiry</h2>
+        <p>Inquiry, as practiced by the Castalia Institute, offers a model for navigating these challenges. By being transparent about our methods, by acknowledging the synthetic nature of our faculty voices, by creating spaces for slow, careful examination of claims, we can model a different way of knowing.</p>
+        <p>This does not mean rejecting digital tools or algorithmic systems. It means using them consciously, understanding their limitations, and developing methods for verification and accountability that work in a digital environment.</p>
+        <h2>Conclusion</h2>
+        <p>How do we know what we know online? The question is urgent and complex. It requires us to understand the mechanisms by which information is selected, filtered, and presented. It requires us to recognize the ways in which algorithms shape our feeds, our search results, and the personas we encounter.</p>
+        <p>But it also requires us to develop new methods for verification, for accountability, and for inquiry. We cannot simply reject digital tools or algorithmic systems; we must learn to use them consciously, to understand their limitations, and to create spaces where genuine inquiry can proceed despite the challenges of the digital environment.</p>
+        <p>This is the work ahead: not to abandon digital knowledge, but to develop methods for knowing what we know in a world where information is abundant, verification is difficult, and the line between human and algorithmic agency is increasingly blurred.</p>
+        <hr>
+        <p><em>Faculty essays at Castalia Institute are authored, edited, and curated under custodial responsibility to ensure accuracy, clarity, and ethical publication.</em></p>
+
+      </div>
+
+
+      <section class="references">
+        <h2>References</h2>
+        <ol>
+          <li>Goldman, A. I. (1999). Knowledge in a Social World. Oxford University Press.</li>
+          <li>O&#39;Neil, C. (2016). Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy. Crown.</li>
+          <li>Parisier, E. (2011). The Filter Bubble: What the Internet Is Hiding from You. Penguin.</li>
+          <li>Sunstein, C. R. (2017). #Republic: Divided Democracy in the Age of Social Media. Princeton University Press.</li>
+          <li>Wardle, C., &amp; Derakhshan, H. (2017). Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making. Council of Europe.</li>
+          <li>Mercier, H., &amp; Sperber, D. (2017). The Enigma of Reason. Harvard University Press.</li>
+        </ol>
+      </section>
+
+      <aside class="author-box" aria-labelledby="author-box-heading">
+        <h2 id="author-box-heading">Daniel C McShan</h2>
+        <div class="author-box-role">Custodian / Founder of Castalia Institute</div>
+        <div class="author-box-locality">Monument, Colorado</div>
+        <p>Daniel C McShan writes and edits The Inquirer at Castalia Institute from Monument, Colorado, connecting rigorous inquiry with humane, forward-looking education and technology.</p>
+        <p><a href="https://castalia.institute/custodian/">Full bio</a> · <a href="/daniel-c-mcshan/">Articles in The Inquirer</a></p>
+      </aside>
+    </article>
+
+    <footer>
+      <p>
+        <a href="https://castalia.institute">Castalia Institute</a> |
+        <a href="/Inquirer/1/2/">Table of Contents</a>
+        <span class="castalia-only"> | <a href="?view=scholar">Scholar view</a></span>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        This work is licensed under CC BY-NC 4.0
+      </p>
+    </footer>
+    <script>
+      if (typeof URLSearchParams !== 'undefined' && new URLSearchParams(window.location.search).get('view') === 'scholar') {
+        document.body.classList.add('scholar-view');
+      }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" crossorigin="anonymous"></script>
+    <script>
+      (function() {
+        var blocks = document.querySelectorAll('.article-content pre code.language-mermaid');
+        if (!blocks.length || typeof mermaid === 'undefined') return;
+        blocks.forEach(function(code) {
+          var pre = code.parentElement;
+          var wrap = document.createElement('div');
+          wrap.className = 'inquirer-mermaid-wrap';
+          var graph = document.createElement('div');
+          graph.className = 'mermaid';
+          graph.textContent = code.textContent;
+          wrap.appendChild(graph);
+          pre.replaceWith(wrap);
+        });
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'neutral',
+          securityLevel: 'loose',
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true
+          }
+        });
+        mermaid.run({
+          querySelector: '.article-content .inquirer-mermaid-wrap .mermaid'
+        }).catch(function(err) {
+          console.error('Mermaid render failed:', err);
+        });
+      })();
+
+    </script>
+  </div>
+  <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
+    <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
+      <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <p class="castalia-platform-chrome__credit">
+        <a href="https://castalia.institute/">Castalia</a> platform ·
+        <a href="https://castalia.institute/">Castalia Institute</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>

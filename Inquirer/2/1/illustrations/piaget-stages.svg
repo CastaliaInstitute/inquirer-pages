@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-hidden="true">
+  <rect fill="#FFFEF9" width="800" height="450"/>
+  <g stroke="#2C5F7C" stroke-width="3" fill="#F5F0E6">
+    <rect x="80" y="160" width="140" height="100" rx="8"/>
+    <rect x="260" y="160" width="140" height="100" rx="8"/>
+    <rect x="440" y="160" width="140" height="100" rx="8"/>
+    <rect x="620" y="160" width="100" height="100" rx="8"/>
+  </g>
+  <g fill="none" stroke="#2C5F7C" stroke-width="3" marker-end="url(#arr)">
+    <path d="M220 210 h35"/>
+    <path d="M400 210 h35"/>
+    <path d="M580 210 h35"/>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2C5F7C"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "title": "Frodo & Sam vs. Tamino & Papageno",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "An exploration of companionship as moral structure, comparing roles freely worn versus roles imposed in Tolkien and Mozart.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "frodo-sam-tamino-papageno",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Tolkien, J",
+      "year": "1954",
+      "raw": "Tolkien, J. R. R. (1954). The Lord of the Rings. Allen & Unwin.",
+      "title": "Tolkien, J. R. R. (1954). The Lord of the Rings. Allen & Unwin."
+    },
+    {
+      "author": "Mozart, W",
+      "year": "1791",
+      "raw": "Mozart, W. A. (1791). Die Zauberflöte (libretto by E. Schikaneder).",
+      "title": "Mozart, W. A. (1791). Die Zauberflöte (libretto by E. Schikaneder)."
+    },
+    {
+      "author": "Shippey, T",
+      "year": "2005",
+      "raw": "Shippey, T. A. (2005). The Road to Middle-Earth: How J. R. R. Tolkien Created a New Mythology. Houghton Mifflin.",
+      "title": "Shippey, T. A. (2005). The Road to Middle-Earth: How J. R. R. Tolkien Created a New Mythology. Houghton Mifflin."
+    },
+    {
+      "author": "Chance, J",
+      "year": "2001",
+      "raw": "Chance, J. (2001). Tolkien's Art: A Mythology for England. University Press of Kentucky.",
+      "title": "Chance, J. (2001). Tolkien's Art: A Mythology for England. University Press of Kentucky."
+    },
+    {
+      "author": "Ziolkowski, T",
+      "year": "2001",
+      "raw": "Ziolkowski, T. (2001). The Mirror of Justice: Literary Reflections of Legal Crises. Princeton University Press.",
+      "title": "Ziolkowski, T. (2001). The Mirror of Justice: Literary Reflections of Legal Crises. Princeton University Press."
+    },
+    {
+      "author": "Frye, N",
+      "year": "1957",
+      "raw": "Frye, N. (1957). Anatomy of Criticism: Four Essays. Princeton University Press.",
+      "title": "Frye, N. (1957). Anatomy of Criticism: Four Essays. Princeton University Press."
+    }
+  ]
+}

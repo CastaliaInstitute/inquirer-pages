@@ -1,0 +1,537 @@
+{
+  "volume": 2,
+  "issue": 1,
+  "generated": "2026-03-08T22:43:32.238Z",
+  "stages": {
+    "initialization": {
+      "status": "completed",
+      "result": {
+        "issueConfig": {
+          "volume": 2,
+          "issue": 1,
+          "publicationDate": "2026-01-01",
+          "issueTheme": "The Art of the Question",
+          "subtitle": "Exploring how questions are formed and shape knowledge",
+          "season": "Winter 2026",
+          "targetPageCount": 90,
+          "articles": [
+            {
+              "slug": "a-mcluhan-the-answer-is-the-question-revised",
+              "title": "The Answer Is the Question",
+              "author": "a.mcluhan",
+              "college": "COMM",
+              "firstPage": 1,
+              "lastPage": 15
+            },
+            {
+              "slug": "a-barthes-fashion-as-inquiry-revised",
+              "title": "Fashion as Inquiry",
+              "author": "a.barthes",
+              "college": "COMM",
+              "firstPage": 16,
+              "lastPage": 28
+            },
+            {
+              "slug": "a-carse-the-infinite-game-of-inquiry-revised",
+              "title": "The Infinite Game of Inquiry",
+              "author": "a.carse",
+              "college": "THEO",
+              "firstPage": 29,
+              "lastPage": 42
+            },
+            {
+              "slug": "a-disney-epcot-was-a-question-revised",
+              "title": "EPCOT Was a Question",
+              "author": "a.disney",
+              "college": "ECON",
+              "firstPage": 43,
+              "lastPage": 55
+            },
+            {
+              "slug": "a-eckhart-the-question-without-an-object-revised",
+              "title": "The Question Without an Object",
+              "author": "a.eckhart",
+              "college": "THEO",
+              "firstPage": 56,
+              "lastPage": 65
+            },
+            {
+              "slug": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+              "title": "Nature Answers Only What Is Asked Clearly",
+              "author": "a.galileo",
+              "college": "PHYS",
+              "firstPage": 66,
+              "lastPage": 78
+            },
+            {
+              "slug": "a-leopold-what-does-the-land-ask-of-us-revised",
+              "title": "What Does the Land Ask of Us?",
+              "author": "a.leopold",
+              "college": "BIOL",
+              "firstPage": 79,
+              "lastPage": 90
+            },
+            {
+              "slug": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+              "title": "The Body as a Way of Knowing",
+              "author": "a.merleauponty",
+              "college": "PHIL",
+              "firstPage": 91,
+              "lastPage": 102
+            },
+            {
+              "slug": "a-piaget-epistemogeny-revised",
+              "title": "Epistemogeny",
+              "author": "a.piaget",
+              "college": "PSYC",
+              "firstPage": 103,
+              "lastPage": 115
+            },
+            {
+              "slug": "a-polya-how-to-ask-a-good-question-revised",
+              "title": "How to Ask a Good Question",
+              "author": "a.polya",
+              "college": "MATH",
+              "firstPage": 116,
+              "lastPage": 128
+            }
+          ],
+          "frontMatter": {
+            "editorial": {
+              "file": "posts/2/1/editorial.md",
+              "author": "Editorial Board"
+            }
+          },
+          "backMatter": {
+            "closingMeditation": {
+              "file": "posts/2/1/closing-meditation.md",
+              "pages": 3
+            }
+          }
+        },
+        "facultyCount": 10,
+        "outputDir": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1"
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:31.673Z",
+      "duration": 1
+    },
+    "validation": {
+      "status": "completed",
+      "result": {
+        "skipped": true
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:31.673Z",
+      "duration": 0
+    },
+    "content-generation": {
+      "status": "completed",
+      "result": {},
+      "error": null,
+      "timestamp": "2026-03-08T22:43:31.674Z",
+      "duration": 1
+    },
+    "transformation": {
+      "status": "completed",
+      "result": {
+        "articlesTransformed": 10,
+        "articlesSkipped": 0
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:31.856Z",
+      "duration": 182
+    },
+    "rendering": {
+      "status": "completed",
+      "result": {
+        "skipped": true
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:31.856Z",
+      "duration": 0
+    },
+    "publication": {
+      "status": "completed",
+      "result": {
+        "volume": 2,
+        "issue": 1,
+        "articles": [
+          {
+            "slug": "a-mcluhan-the-answer-is-the-question-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-mcluhan-the-answer-is-the-question-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-barthes-fashion-as-inquiry-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-barthes-fashion-as-inquiry-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-carse-the-infinite-game-of-inquiry-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-carse-the-infinite-game-of-inquiry-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-disney-epcot-was-a-question-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-disney-epcot-was-a-question-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-eckhart-the-question-without-an-object-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-eckhart-the-question-without-an-object-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-galileo-nature-answers-only-what-is-asked-clearly-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-leopold-what-does-the-land-ask-of-us-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-leopold-what-does-the-land-ask-of-us-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-merleauponty-the-body-as-a-way-of-knowing-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-piaget-epistemogeny-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-piaget-epistemogeny-revised.html",
+            "published": true
+          },
+          {
+            "slug": "a-polya-how-to-ask-a-good-question-revised",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-polya-how-to-ask-a-good-question-revised.html",
+            "published": true
+          }
+        ],
+        "navigation": {
+          "generated": true,
+          "embedded": true
+        },
+        "index": {
+          "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/index.html",
+          "generated": true
+        },
+        "reviews": [
+          {
+            "article": "a-mcluhan-the-answer-is-the-question-revised",
+            "role": "heretic",
+            "reviewer": "a.heidegger",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-mcluhan-the-answer-is-the-question-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-mcluhan-the-answer-is-the-question-revised",
+            "role": "primary",
+            "reviewer": "a.turing",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-mcluhan-the-answer-is-the-question-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-mcluhan-the-answer-is-the-question-revised",
+            "role": "secondary",
+            "reviewer": "a.dewey",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-mcluhan-the-answer-is-the-question-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-mcluhan-the-answer-is-the-question-revised",
+            "role": "self",
+            "reviewer": "a.mcluhan",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-mcluhan-the-answer-is-the-question-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-barthes-fashion-as-inquiry-revised",
+            "role": "heretic",
+            "reviewer": "a.veblen",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-barthes-fashion-as-inquiry-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-barthes-fashion-as-inquiry-revised",
+            "role": "primary",
+            "reviewer": "a.mcluhan",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-barthes-fashion-as-inquiry-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-barthes-fashion-as-inquiry-revised",
+            "role": "secondary",
+            "reviewer": "a.bourdieu",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-barthes-fashion-as-inquiry-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-barthes-fashion-as-inquiry-revised",
+            "role": "self",
+            "reviewer": "a.barthes",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-barthes-fashion-as-inquiry-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-carse-the-infinite-game-of-inquiry-revised",
+            "role": "heretic",
+            "reviewer": "a.nietzsche",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-carse-the-infinite-game-of-inquiry-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-carse-the-infinite-game-of-inquiry-revised",
+            "role": "primary",
+            "reviewer": "a.huizinga",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-carse-the-infinite-game-of-inquiry-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-carse-the-infinite-game-of-inquiry-revised",
+            "role": "secondary",
+            "reviewer": "a.gadamer",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-carse-the-infinite-game-of-inquiry-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-carse-the-infinite-game-of-inquiry-revised",
+            "role": "self",
+            "reviewer": "a.carse",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-carse-the-infinite-game-of-inquiry-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-disney-epcot-was-a-question-revised",
+            "role": "heretic",
+            "reviewer": "a.marx",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-disney-epcot-was-a-question-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-disney-epcot-was-a-question-revised",
+            "role": "primary",
+            "reviewer": "a.schumpeter",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-disney-epcot-was-a-question-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-disney-epcot-was-a-question-revised",
+            "role": "secondary",
+            "reviewer": "a.mumford",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-disney-epcot-was-a-question-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-disney-epcot-was-a-question-revised",
+            "role": "self",
+            "reviewer": "a.disney",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-disney-epcot-was-a-question-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-eckhart-the-question-without-an-object-revised",
+            "role": "heretic",
+            "reviewer": "a.feuerbach",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-eckhart-the-question-without-an-object-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-eckhart-the-question-without-an-object-revised",
+            "role": "primary",
+            "reviewer": "a.aquinas",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-eckhart-the-question-without-an-object-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-eckhart-the-question-without-an-object-revised",
+            "role": "secondary",
+            "reviewer": "a.augustine",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-eckhart-the-question-without-an-object-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-eckhart-the-question-without-an-object-revised",
+            "role": "self",
+            "reviewer": "a.eckhart",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-eckhart-the-question-without-an-object-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+            "role": "heretic",
+            "reviewer": "a.feyerabend",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-galileo-nature-answers-only-what-is-asked-clearly-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+            "role": "primary",
+            "reviewer": "a.newton",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-galileo-nature-answers-only-what-is-asked-clearly-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+            "role": "secondary",
+            "reviewer": "a.bacon",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-galileo-nature-answers-only-what-is-asked-clearly-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-galileo-nature-answers-only-what-is-asked-clearly-revised",
+            "role": "self",
+            "reviewer": "a.galileo",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-galileo-nature-answers-only-what-is-asked-clearly-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-leopold-what-does-the-land-ask-of-us-revised",
+            "role": "heretic",
+            "reviewer": "a.bacon",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-leopold-what-does-the-land-ask-of-us-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-leopold-what-does-the-land-ask-of-us-revised",
+            "role": "primary",
+            "reviewer": "a.darwin",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-leopold-what-does-the-land-ask-of-us-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-leopold-what-does-the-land-ask-of-us-revised",
+            "role": "secondary",
+            "reviewer": "a.carson",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-leopold-what-does-the-land-ask-of-us-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-leopold-what-does-the-land-ask-of-us-revised",
+            "role": "self",
+            "reviewer": "a.leopold",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-leopold-what-does-the-land-ask-of-us-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+            "role": "heretic",
+            "reviewer": "a.descartes",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-merleauponty-the-body-as-a-way-of-knowing-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+            "role": "primary",
+            "reviewer": "a.husserl",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-merleauponty-the-body-as-a-way-of-knowing-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+            "role": "secondary",
+            "reviewer": "a.dewey",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-merleauponty-the-body-as-a-way-of-knowing-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-merleauponty-the-body-as-a-way-of-knowing-revised",
+            "role": "self",
+            "reviewer": "a.merleauponty",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-merleauponty-the-body-as-a-way-of-knowing-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-piaget-epistemogeny-revised",
+            "role": "heretic",
+            "reviewer": "a.skinner",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-piaget-epistemogeny-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-piaget-epistemogeny-revised",
+            "role": "primary",
+            "reviewer": "a.vygotsky",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-piaget-epistemogeny-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-piaget-epistemogeny-revised",
+            "role": "secondary",
+            "reviewer": "a.bruner",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-piaget-epistemogeny-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-piaget-epistemogeny-revised",
+            "role": "self",
+            "reviewer": "a.piaget",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-piaget-epistemogeny-revised/self-review.html",
+            "published": true
+          },
+          {
+            "article": "a-polya-how-to-ask-a-good-question-revised",
+            "role": "heretic",
+            "reviewer": "a.wittgenstein",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-polya-how-to-ask-a-good-question-revised/heretic-review.html",
+            "published": true
+          },
+          {
+            "article": "a-polya-how-to-ask-a-good-question-revised",
+            "role": "primary",
+            "reviewer": "a.euler",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-polya-how-to-ask-a-good-question-revised/primary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-polya-how-to-ask-a-good-question-revised",
+            "role": "secondary",
+            "reviewer": "a.poincare",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-polya-how-to-ask-a-good-question-revised/secondary-review.html",
+            "published": true
+          },
+          {
+            "article": "a-polya-how-to-ask-a-good-question-revised",
+            "role": "self",
+            "reviewer": "a.polya",
+            "path": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/reviews/a-polya-how-to-ask-a-good-question-revised/self-review.html",
+            "published": true
+          }
+        ]
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:32.238Z",
+      "duration": 382
+    },
+    "finalization": {
+      "status": "completed",
+      "result": {
+        "volume": 2,
+        "issue": 1,
+        "completed": "2026-03-08T22:43:32.238Z",
+        "logPath": "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/generation.log"
+      },
+      "error": null,
+      "timestamp": "2026-03-08T22:43:32.238Z",
+      "duration": 0
+    }
+  },
+  "artifacts": [
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-mcluhan-the-answer-is-the-question-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-barthes-fashion-as-inquiry-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-carse-the-infinite-game-of-inquiry-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-disney-epcot-was-a-question-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-eckhart-the-question-without-an-object-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-galileo-nature-answers-only-what-is-asked-clearly-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-leopold-what-does-the-land-ask-of-us-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-merleauponty-the-body-as-a-way-of-knowing-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-piaget-epistemogeny-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/a-polya-how-to-ask-a-good-question-revised.html",
+    "/Users/danielmcshan/GitHub/inquirer/public/Inquirer/2/1/index.html"
+  ],
+  "options": {
+    "parallel": false,
+    "incremental": false,
+    "caching": true
+  }
+}

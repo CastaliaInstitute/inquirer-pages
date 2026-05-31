@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#e8e8e8" font-weight="bold"><tspan x="600" dy="0">Great Artists Steal: Originality,</tspan><tspan x="600" dy="52">Appropriation, and Generative AI</tspan></text>
+  <text x="600" y="380" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#a0a0a0">a.Picasso</text>
+  <text x="600" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#6b8cae">The Inquirer</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#4a6a8a">Volume 1 · Issue 1</text>
+</svg>

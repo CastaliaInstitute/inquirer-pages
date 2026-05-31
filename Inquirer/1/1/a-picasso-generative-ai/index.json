@@ -1,0 +1,51 @@
+{
+  "title": "Great Artists Steal: Originality, Appropriation, and Generative AI",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction In the labyrinthine corridors of art's history, the notion of originality has long danced at the intersection of innovation and tradition. Originality, that elusive muse,",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-picasso-generative-ai",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Goodfellow, I",
+      "year": "2016",
+      "raw": "Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.",
+      "title": "Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press."
+    },
+    {
+      "author": "Elgammal, A",
+      "year": "2017",
+      "raw": "Elgammal, A., Liu, B., Elhoseiny, M., & Mazzone, M. (2017). CAN: Creative Adversarial Networks, generating art by learning about styles and deviating from style norms. arXiv:1706.07068.",
+      "title": "Elgammal, A., Liu, B., Elhoseiny, M., & Mazzone, M. (2017). CAN: Creative Adversarial Networks, generating art by learning about styles and deviating from style norms. arXiv:1706.07068."
+    },
+    {
+      "author": "Gombrich, E",
+      "year": "1960",
+      "raw": "Gombrich, E. H. (1960). Art and Illusion: A Study in the Psychology of Pictorial Representation. Pantheon.",
+      "title": "Gombrich, E. H. (1960). Art and Illusion: A Study in the Psychology of Pictorial Representation. Pantheon."
+    },
+    {
+      "author": "Krauss, R",
+      "year": "1999",
+      "raw": "Krauss, R. (1999). A Voyage on the North Sea: Art in the Age of the Post-Medium Condition. Thames & Hudson.",
+      "title": "Krauss, R. (1999). A Voyage on the North Sea: Art in the Age of the Post-Medium Condition. Thames & Hudson."
+    },
+    {
+      "author": "Manovich, L",
+      "year": "2018",
+      "raw": "Manovich, L. (2018). AI Aesthetics. Strelka Press.",
+      "title": "Manovich, L. (2018). AI Aesthetics. Strelka Press."
+    },
+    {
+      "author": "Bishop, C",
+      "year": "2016",
+      "raw": "Bishop, C. (2016). Artificial Hells: Participatory Art and the Politics of Spectatorship. Verso.",
+      "title": "Bishop, C. (2016). Artificial Hells: Participatory Art and the Politics of Spectatorship. Verso."
+    }
+  ]
+}

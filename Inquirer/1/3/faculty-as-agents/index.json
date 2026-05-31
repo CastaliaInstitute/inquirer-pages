@@ -1,0 +1,51 @@
+{
+  "title": "Faculty as Agents",
+  "authors": [
+    "Turing, A.M."
+  ],
+  "abstract": "A technical and philosophical exploration of AI agents as faculty members, their agency, autonomy, and role in the Institute. Examines persona goals, memories, suggestions, JSONB vs schema approaches, and mind design as infrastructure.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "faculty-as-agents",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Russell, S",
+      "year": "2020",
+      "raw": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.",
+      "title": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson."
+    },
+    {
+      "author": "Wooldridge, M",
+      "year": "2009",
+      "raw": "Wooldridge, M. (2009). An Introduction to MultiAgent Systems (2nd ed.). Wiley.",
+      "title": "Wooldridge, M. (2009). An Introduction to MultiAgent Systems (2nd ed.). Wiley."
+    },
+    {
+      "author": "Franklin, S",
+      "year": "1996",
+      "raw": "Franklin, S., & Graesser, A. (1996). Is it an agent, or just a program? A taxonomy for autonomous agents. In Proceedings of the Third International Workshop on Agent Theories, Architectures, and Languages.",
+      "title": "Franklin, S., & Graesser, A. (1996). Is it an agent, or just a program? A taxonomy for autonomous agents. In Proceedings of the Third International Workshop on Agent Theories, Architectures, and Languages."
+    },
+    {
+      "author": "Turing, A",
+      "year": "1950",
+      "raw": "Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433–460.",
+      "title": "Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433–460."
+    },
+    {
+      "author": "Simon, H",
+      "year": "1996",
+      "raw": "Simon, H. A. (1996). The Sciences of the Artificial (3rd ed.). MIT Press.",
+      "title": "Simon, H. A. (1996). The Sciences of the Artificial (3rd ed.). MIT Press."
+    },
+    {
+      "author": "Floridi, L",
+      "year": "2013",
+      "raw": "Floridi, L. (2013). The Ethics of Information. Oxford University Press.",
+      "title": "Floridi, L. (2013). The Ethics of Information. Oxford University Press."
+    }
+  ]
+}

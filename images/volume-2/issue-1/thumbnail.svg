@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="600" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&amp;family=EB+Garamond:ital@1&amp;display=swap');
+      
+      .thumb-title {
+        font-family: 'Cinzel', serif;
+        font-weight: 700;
+        font-size: 32px;
+        fill: #2C5F7C;
+        text-anchor: middle;
+      }
+      
+      .thumb-theme {
+        font-family: 'EB Garamond', serif;
+        font-style: italic;
+        font-size: 24px;
+        fill: #333;
+        text-anchor: middle;
+      }
+      
+      .thumb-symbol {
+        font-family: 'Cinzel', serif;
+        font-weight: 700;
+        font-size: 180px;
+        fill: #2C5F7C;
+        opacity: 0.15;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+  
+  <rect width="400" height="600" fill="#ffffff"/>
+  <rect x="10" y="10" width="380" height="580" fill="none" stroke="#2C5F7C" stroke-width="2"/>
+  
+  <text x="200" y="320" class="thumb-symbol">?</text>
+  
+  <text x="200" y="80" class="thumb-title">THE INQUIRER</text>
+  <text x="200" y="120" class="thumb-theme">Vol. 2, No. 1</text>
+  <text x="200" y="520" class="thumb-theme">The Art of the Question</text>
+</svg>

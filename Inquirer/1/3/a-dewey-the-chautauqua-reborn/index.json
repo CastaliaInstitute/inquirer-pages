@@ -1,0 +1,51 @@
+{
+  "title": "The Chautauqua Reborn: Democratic Education in the Digital Amphitheater",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "John Dewey explores the Chautauqua movement (1874-1930s) as a model for AI-augmented lifelong learning.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "a-dewey-the-chautauqua-reborn",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Dewey, J",
+      "year": "1916",
+      "raw": "Dewey, J. (1916). Democracy and Education. Macmillan.",
+      "title": "Dewey, J. (1916). Democracy and Education. Macmillan."
+    },
+    {
+      "author": "Addams, J",
+      "year": "1910",
+      "raw": "Addams, J. (1910). Twenty Years at Hull-House. Macmillan.",
+      "title": "Addams, J. (1910). Twenty Years at Hull-House. Macmillan."
+    },
+    {
+      "author": "Bender, T",
+      "year": "1996",
+      "raw": "Bender, T. (1996). Intellect and Public Life: Essays on the Social History of Academic Intellectuals in the United States. Johns Hopkins University Press.",
+      "title": "Bender, T. (1996). Intellect and Public Life: Essays on the Social History of Academic Intellectuals in the United States. Johns Hopkins University Press."
+    },
+    {
+      "author": "Gould, J",
+      "year": "1961",
+      "raw": "Gould, J. (1961). The Chautauqua Movement: An Episode in the Continuing American Revolution. State University of New York Press.",
+      "title": "Gould, J. (1961). The Chautauqua Movement: An Episode in the Continuing American Revolution. State University of New York Press."
+    },
+    {
+      "author": "Cremin, L",
+      "year": "1961",
+      "raw": "Cremin, L. A. (1961). The Transformation of the School: Progressivism in American Education, 1876–1957. Knopf.",
+      "title": "Cremin, L. A. (1961). The Transformation of the School: Progressivism in American Education, 1876–1957. Knopf."
+    },
+    {
+      "author": "Rury, J",
+      "year": "1991",
+      "raw": "Rury, J. L. (1991). Education and Women's Work: Female Schooling and the Division of Labor in Urban America, 1870–1930. SUNY Press.",
+      "title": "Rury, J. L. (1991). Education and Women's Work: Female Schooling and the Division of Labor in Urban America, 1870–1930. SUNY Press."
+    }
+  ]
+}

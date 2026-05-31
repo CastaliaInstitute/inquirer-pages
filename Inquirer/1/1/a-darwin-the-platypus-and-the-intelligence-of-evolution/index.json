@@ -1,0 +1,51 @@
+{
+  "title": "The Platypus and the Intelligence of Evolution",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction In the annals of natural history, few creatures have captivated the scientific community as profoundly as the platypus. This enigmatic monotreme defies conventional classification, em...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-darwin-the-platypus-and-the-intelligence-of-evolution",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Darwin, C",
+      "year": "1859",
+      "raw": "Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. John Murray.",
+      "title": "Darwin, C. (1859). On the Origin of Species by Means of Natural Selection. John Murray."
+    },
+    {
+      "author": "Gould, S",
+      "year": "1980",
+      "raw": "Gould, S. J. (1980). The Panda's Thumb: More Reflections in Natural History. W. W. Norton.",
+      "title": "Gould, S. J. (1980). The Panda's Thumb: More Reflections in Natural History. W. W. Norton."
+    },
+    {
+      "author": "Mayr, E",
+      "year": "2001",
+      "raw": "Mayr, E. (2001). What Evolution Is. Basic Books.",
+      "title": "Mayr, E. (2001). What Evolution Is. Basic Books."
+    },
+    {
+      "author": "Dawkins, R",
+      "year": "1986",
+      "raw": "Dawkins, R. (1986). The Blind Watchmaker. W. W. Norton.",
+      "title": "Dawkins, R. (1986). The Blind Watchmaker. W. W. Norton."
+    },
+    {
+      "author": "Grant, P",
+      "year": "2014",
+      "raw": "Grant, P. R., & Grant, B. R. (2014). 40 Years of Evolution: Darwin's Finches and Daphne Major Island. Princeton University Press.",
+      "title": "Grant, P. R., & Grant, B. R. (2014). 40 Years of Evolution: Darwin's Finches and Daphne Major Island. Princeton University Press."
+    },
+    {
+      "author": "West-Eberhard, M",
+      "year": "2003",
+      "raw": "West-Eberhard, M. J. (2003). Developmental Plasticity and Evolution. Oxford University Press.",
+      "title": "West-Eberhard, M. J. (2003). Developmental Plasticity and Evolution. Oxford University Press."
+    }
+  ]
+}

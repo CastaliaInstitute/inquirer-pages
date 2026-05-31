@@ -1,0 +1,51 @@
+{
+  "title": "Maieutics at Scale",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Prologue *I, the Custodian of Inquiry, open this article on Maieutics at Scale to orient our readers to the questions ahead.* *May these reflections prepare your discernment for the inquiry that ...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "maieutics-at-scale",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Plato",
+      "year": "2002",
+      "raw": "Plato. (2002). Theaetetus (B. Williams, Ed.; M. J. Levett, Trans.). Hackett.",
+      "title": "Plato. (2002). Theaetetus (B. Williams, Ed.; M. J. Levett, Trans.). Hackett."
+    },
+    {
+      "author": "Bloom, B",
+      "year": "1984",
+      "raw": "Bloom, B. S. (1984). The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring. Educational Researcher, 13(6), 4–16.",
+      "title": "Bloom, B. S. (1984). The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring. Educational Researcher, 13(6), 4–16."
+    },
+    {
+      "author": "VanLehn, K",
+      "year": "2011",
+      "raw": "VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. Educational Psychologist, 46(4), 197–221.",
+      "title": "VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. Educational Psychologist, 46(4), 197–221."
+    },
+    {
+      "author": "Chi, M",
+      "year": "2001",
+      "raw": "Chi, M. T., Siler, S., Jeong, H., Yamauchi, T., & Hausmann, R. G. (2001). Learning from human tutoring. Cognitive Science, 25(4), 471–533.",
+      "title": "Chi, M. T., Siler, S., Jeong, H., Yamauchi, T., & Hausmann, R. G. (2001). Learning from human tutoring. Cognitive Science, 25(4), 471–533."
+    },
+    {
+      "author": "Freire, P",
+      "year": "1970",
+      "raw": "Freire, P. (1970). Pedagogy of the Oppressed. Continuum.",
+      "title": "Freire, P. (1970). Pedagogy of the Oppressed. Continuum."
+    },
+    {
+      "author": "Collins, A",
+      "year": "2004",
+      "raw": "Collins, A., Joseph, D., & Bielaczyc, K. (2004). Design research: Theoretical and methodological issues. Journal of the Learning Sciences, 13(1), 15–42.",
+      "title": "Collins, A., Joseph, D., & Bielaczyc, K. (2004). Design research: Theoretical and methodological issues. Journal of the Learning Sciences, 13(1), 15–42."
+    }
+  ]
+}

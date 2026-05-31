@@ -1,0 +1,51 @@
+{
+  "title": "What Does It Mean for a Model to Be \"Right\"?",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "what-does-right-model-mean",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Mitchell, M",
+      "year": "2019",
+      "raw": "Mitchell, M. (2019). Artificial Intelligence: A Guide for Thinking Humans. Farrar, Straus and Giroux.",
+      "title": "Mitchell, M. (2019). Artificial Intelligence: A Guide for Thinking Humans. Farrar, Straus and Giroux."
+    },
+    {
+      "author": "Domingos, P",
+      "year": "2015",
+      "raw": "Domingos, P. (2015). The Master Algorithm: How the Quest for the Ultimate Learning Machine Will Remake Our World. Basic Books.",
+      "title": "Domingos, P. (2015). The Master Algorithm: How the Quest for the Ultimate Learning Machine Will Remake Our World. Basic Books."
+    },
+    {
+      "author": "Cartwright, N",
+      "year": "1983",
+      "raw": "Cartwright, N. (1983). How the Laws of Physics Lie. Oxford University Press.",
+      "title": "Cartwright, N. (1983). How the Laws of Physics Lie. Oxford University Press."
+    },
+    {
+      "author": "Kuhn, T",
+      "year": "1962",
+      "raw": "Kuhn, T. S. (1962). The Structure of Scientific Revolutions. University of Chicago Press.",
+      "title": "Kuhn, T. S. (1962). The Structure of Scientific Revolutions. University of Chicago Press."
+    },
+    {
+      "author": "Wimsatt, W",
+      "year": "2007",
+      "raw": "Wimsatt, W. C. (2007). Re-Engineering Philosophy for Limited Beings: Piecewise Approximations to Reality. Harvard University Press.",
+      "title": "Wimsatt, W. C. (2007). Re-Engineering Philosophy for Limited Beings: Piecewise Approximations to Reality. Harvard University Press."
+    },
+    {
+      "author": "Pearl, J",
+      "year": "2018",
+      "raw": "Pearl, J., & Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books.",
+      "title": "Pearl, J., & Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books."
+    }
+  ]
+}

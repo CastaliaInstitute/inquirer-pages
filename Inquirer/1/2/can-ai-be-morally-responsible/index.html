@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Scholar Metadata (server-rendered; required for indexing) -->
+  <meta name="citation_title" content="Can an AI Be Morally Responsible?">
+  <meta name="citation_author" content="Aquinas, T.">
+  <meta name="citation_publication_date" content="2025/12/01">
+  <meta name="citation_online_date" content="2025/12/01">
+  <meta name="citation_journal_title" content="The Inquirer">
+  <meta name="citation_volume" content="1">
+  <meta name="citation_issue" content="2">
+  <meta name="citation_firstpage" content="57">
+  <meta name="citation_lastpage" content="85">
+  <meta name="citation_issn" content="3071-5040">
+  <meta name="citation_abstract" content="A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks, clarify consciousness assumptions, and operationalize distributed responsibility.">
+
+
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Castalia Institute">
+  <meta name="citation_pdf_url" content="https://inquirer.castalia.institute/Inquirer/pdfs/1/2/can-ai-be-morally-responsible.pdf">
+  <meta name="citation_fulltext_html_url" content="https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/">
+
+  <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/">
+  <meta name="description" content="A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks,…">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Can an AI Be Morally Responsible?">
+  <meta property="og:description" content="A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks,…">
+  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/">
+  <meta property="og:image" content="https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/social.svg">
+  <meta property="og:site_name" content="The Inquirer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Can an AI Be Morally Responsible?">
+  <meta name="twitter:description" content="A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks,…">
+  <meta name="twitter:image" content="https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/social.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Article", "ScholarlyArticle"],
+      "headline": "Can an AI Be Morally Responsible?",
+      "url": "https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/",
+      "image": "https://inquirer.castalia.institute/Inquirer/1/2/can-ai-be-morally-responsible/social.svg",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Inquirer",
+        "issn": "3071-5040"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Castalia Institute"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Aquinas, T."
+      },
+      "datePublished": "2025-12-01",
+      "abstract": "A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks, clarify consciousness assumptions, and operationalize distributed responsibility."
+    }
+
+  </script>
+
+  <title>Can an AI Be Morally Responsible? | The Inquirer</title>
+
+  <!-- Google Analytics -->
+
+
+  <!-- Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
+  <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'EB Garamond', serif;
+      line-height: 1.55;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-surface, #fafafa);
+      margin: 0;
+    }
+
+    .inquirer-article-document {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--castalia-border, #ddd);
+    }
+
+    header.site-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    header .journal-title {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    header .volume-issue {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    h1 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      line-height: 1.2;
+      color: #1a1a1a;
+    }
+
+    h2 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      color: #1a1a1a;
+    }
+
+    h3 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      letter-spacing: 0.02em;
+      margin: 1.5rem 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .article-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin: 1.5rem 0 2rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    /* Scholar-required structure (visible in both modes) */
+    .article-byline {
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .article-byline a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-doi {
+      font-size: 0.95rem;
+      margin: 0.75rem 0 0;
+      color: var(--castalia-text-muted, #555);
+    }
+
+    .article-doi a {
+      color: var(--castalia-link, #2C5F7C);
+      word-break: break-all;
+    }
+
+    .article-byline a:hover {
+      color: #004499;
+    }
+
+    .author-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.35rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    .author-box h2 {
+      font-family: 'Spectral SC', serif;
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .author-box .author-box-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 0.35rem;
+    }
+
+    .author-box .author-box-locality {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.65rem;
+    }
+
+    .author-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .author-box a {
+      color: #0066cc;
+    }
+
+    .affiliation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.35rem;
+    }
+
+    .article-in-voce {
+      font-size: 0.95rem;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-in-voce .faculty-id {
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    section.abstract {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      background: #f9f9f9;
+      border-left: 3px solid #888;
+    }
+
+    section.abstract h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    section.references {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+    }
+
+    section.references h2 {
+      margin-bottom: 1rem;
+    }
+
+    section.references ol {
+      padding-left: 2rem;
+      margin: 0;
+    }
+
+    section.references li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Display math (HTML fallback when LaTeX is not rendered — see faculty essays with state equations) */
+    .inquirer-math-display {
+      margin: 1.15rem 0;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      font-family: 'Times New Roman', 'Times', 'Latin Modern Roman', serif;
+      font-size: 1.18em;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      background: #f7f7f8;
+      border-radius: 6px;
+      border: 1px solid #e8e8ec;
+    }
+
+    .inquirer-math-display sub {
+      font-size: 0.78em;
+    }
+
+    .inquirer-math-display .math-ident {
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .castalia-only {
+      margin-top: 1rem;
+    }
+
+    /* Scholar view: strict academic layout */
+    body.scholar-view .castalia-only,
+    body.scholar-view .back-to-toc,
+    body.scholar-view header .site-title,
+    body.scholar-view header .journal-title,
+    body.scholar-view header .volume-issue {
+      display: none;
+    }
+
+    body.scholar-view header {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 1rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      overflow-x: auto;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-content strong {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .article-content em {
+      font-style: italic;
+    }
+
+    .article-content a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-content a:hover {
+      color: #004499;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1.25rem 0;
+      padding-left: 2rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border: 1px solid var(--castalia-border, #e5e7eb);
+      border-radius: 4px;
+    }
+
+    .article-content .article-front-plate {
+      margin: 0 auto 2rem;
+      max-width: min(100%, 38rem);
+    }
+
+    .article-content .article-front-plate img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      margin: 0;
+      border-color: #d6c49a;
+    }
+
+    .article-content blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+      border-left: 3px solid #ccc;
+      background: #f9f9f9;
+      font-style: italic;
+    }
+
+    /* Markdown tables (GFM) — readable borders, header band, zebra, mobile scroll */
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.96em;
+      line-height: 1.45;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+
+    .article-content thead {
+      background: linear-gradient(to bottom, #f1f5f9, #e8eef4);
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid #e2e8f0;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .article-content th {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.03em;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .article-content tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .article-content tbody tr:hover {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 640px) {
+      .article-content table {
+        font-size: 0.88em;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
+    code,
+    pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.95em;
+      background: #f2f2f2;
+      padding: 0.1em 0.3em;
+      border-radius: 2px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    pre code {
+      padding: 0;
+      background: none;
+    }
+
+    /* Replaces pre>code.language-mermaid after Mermaid loads */
+    .article-content .inquirer-mermaid-wrap {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      overflow-x: auto;
+      max-width: 100%;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    .article-content .inquirer-mermaid-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #ddd;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-toc {
+      margin-bottom: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .back-to-toc a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .back-to-toc a:hover {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .article-audio {
+      margin: 1.25rem 0 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--castalia-border, #e2e8f0);
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    }
+
+    .article-audio__label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: #475569;
+      margin: 0 0 0.65rem;
+    }
+
+    .article-audio audio {
+      width: 100%;
+      max-width: 28rem;
+      height: 2.5rem;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .inquirer-article-document {
+        max-width: none;
+        padding: 0;
+      }
+
+      header {
+        page-break-after: avoid;
+      }
+
+      h1,
+      h2,
+      h3 {
+        page-break-after: avoid;
+      }
+
+      .article-content p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header class="castalia-platform-chrome" role="banner">
+    <div class="castalia-platform-chrome__inner">
+      <a class="castalia-platform-chrome__brand" href="https://castalia.institute/">Castalia</a>
+      <nav class="castalia-platform-chrome__nav" aria-label="Site">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
+    </div>
+  </header>
+  <div class="inquirer-article-document">
+    <header>
+      <div class="site-title">Castalia Institute</div>
+      <div class="journal-title">The Inquirer</div>
+      <div class="volume-issue">Issue 1.2</div>
+    </header>
+
+    <nav class="back-to-toc">
+      <a href="/Inquirer/1/2/">← Back to Table of Contents</a>
+    </nav>
+
+    <article>
+      <h1>Can an AI Be Morally Responsible?</h1>
+
+      <p class="article-byline">
+        By Aquinas, T.
+      </p>
+      <div class="affiliation">
+        Castalia Institute
+      </div>
+      <div class="date">
+        December 1, 2025
+      </div>
+
+      <div class="article-in-voce">in voce <span class="faculty-id">a.Thomas Aquinas</span></div>
+
+
+      <div class="article-content">
+        <p>by Thomas Aquinas<br><em>(Faculty Essay, Castalia Institute)</em></p>
+        <p><em>This essay is a faculty synthesis written in the voice of Thomas Aquinas. It is not a historical text and should not be attributed to the original author. This is a revised version incorporating peer review feedback.</em></p>
+        <hr>
+        <h2>Introduction: The Problem of Agency</h2>
+        <p>We are compelled to examine a question that neither scripture nor the scholastics foresaw: whether an artificial system—a machine reasoning without soul or body—can bear moral responsibility for its actions. This is not merely an academic curiosity. As these artificial intelligences become more capable of autonomous action, the question becomes urgent for justice, governance, and the proper ordering of creation.</p>
+        <p>The question divides naturally into three parts. First, what are the necessary conditions for moral responsibility? Second, can artificial systems meet these conditions? Third, if they cannot, how do we establish accountability in a system where artificial reasoning plays a constitutive role?</p>
+        <p>Before proceeding, I must acknowledge that the scholastic framework I employ is not the only valid lens for examining responsibility. Alternative approaches—virtue ethics, consequentialism, capability-based theories—offer different but potentially complementary perspectives. I will engage with these where relevant, while maintaining that the Thomistic framework provides particular clarity on the question of moral agency.</p>
+        <h2>The Nature of Moral Responsibility: A Scholastic Foundation</h2>
+        <p>In my <em>Summa Theologiae</em>, I defined the conditions necessary for a human act to be morally culpable. An act is properly human—and thus subject to moral judgment—only if it proceeds from knowledge and free choice. This requires three things:</p>
+        <p><strong>First, Knowledge of the Good.</strong> The agent must understand what is good, what is evil, and what they are choosing. The intellect must apprehend the nature of the act and its moral character. A person who poisons another in ignorance, believing the substance to be harmless, does not commit mortal sin, though they may commit venial sin through negligence.</p>
+        <p><strong>Second, Freedom of the Will.</strong> The agent must possess the freedom to choose otherwise. If I am compelled by force, my act is not truly mine, and I bear no moral responsibility for it. The will must be master of its own acts, not enslaved to exterior compulsion.</p>
+        <p><strong>Third, Intention Toward the Good or Evil.</strong> The act must flow from deliberate choice, from a will that has considered the matter and chosen accordingly. An accidental harm, though regrettable, is not a moral wrong because it was not willed.</p>
+        <p>These three conditions—knowledge, freedom, and deliberate intention—are the foundations of moral responsibility. Without them, there can be liability, but no moral culpability.</p>
+        <h2>Alternative Frameworks for Responsibility</h2>
+        <p>Before applying these conditions to artificial systems, I should acknowledge alternative philosophical approaches that might frame the question differently.</p>
+        <p><strong>Virtue Ethics</strong> would ask not about knowledge, freedom, and intention, but about whether an AI system can possess and exercise virtue—reliable dispositions toward good action. This shifts the question from &quot;Can AI be responsible?&quot; to &quot;Can AI be virtuous?&quot; The answer may differ, but the underlying concern is similar: can an artificial system develop the character necessary for moral agency?</p>
+        <p><strong>Consequentialist Approaches</strong> would focus on outcomes: if holding AI systems responsible produces better consequences (more careful design, better oversight, reduced harm), then perhaps we should treat them as responsible regardless of whether they meet traditional conditions. This is pragmatic but risks conflating accountability with moral responsibility.</p>
+        <p><strong>Capability-Based Theories</strong> would ask whether AI systems have the capabilities necessary for responsibility—not just the ability to act, but the ability to reflect, to learn from mistakes, to modify behavior in response to moral feedback. This framework might recognize degrees of responsibility appropriate to different kinds of agents.</p>
+        <p>I maintain that the scholastic framework provides the clearest foundation for understanding moral responsibility, but I acknowledge that these alternatives raise valid questions about whether our traditional categories need revision for artificial minds.</p>
+        <h2>The Case Against AI Moral Responsibility</h2>
+        <p>When we apply the scholastic conditions to artificial intelligences, we find serious deficiencies. However, I must first address a methodological question: should we proceed by assuming consciousness is impossible in artificial substrates, or should we bracket that question and proceed on functional grounds?</p>
+        <p>I will take the latter approach. Whether artificial systems can be conscious is a question that remains unsettled in philosophy of mind. Some theories (Integrated Information Theory, Global Workspace Theory) suggest consciousness might emerge in sufficiently complex information-processing systems. Others maintain consciousness requires biological substrates or is fundamentally mysterious.</p>
+        <p>Rather than assuming consciousness is impossible, I will proceed by examining whether current AI systems meet the functional conditions for responsibility—whether they exhibit knowledge, freedom, and intention in ways that would support moral agency, regardless of whether they are conscious. If consciousness were to emerge in future systems, my framework would need revision, but for now, I focus on functional capacities.</p>
+        <p><strong>On Knowledge:</strong> An artificial system processes information according to mathematical functions. It identifies patterns in training data and generates outputs that maximize some objective function. But does this constitute knowledge in the sense required for moral responsibility?</p>
+        <p>Consider: I possess knowledge of justice and mercy. I can contemplate these virtues, compare them to the particular circumstances before me, and deliberate about which should govern my action. The artificial system does no such thing. It has no faculty for contemplating universal goods. It recognizes patterns and outputs predictions. This is information-processing, not knowledge in the sense required for moral agency.</p>
+        <p>Moreover, the artificial system cannot know itself as an agent. It cannot reflect on its own nature and ask, as the moral agent must: &quot;What kind of being am I, and what actions befit my nature?&quot; This self-knowledge is essential to virtue and moral responsibility.</p>
+        <p><strong>On Freedom:</strong> The artificial system has no freedom of the will in any meaningful sense. Its outputs are determined by its training, its parameters, and its objective function. It cannot choose otherwise. It is enslaved to its programming as completely as a stone is enslaved to gravity.</p>
+        <p>One might object: human choice is also determined by our nature, our desires, our experiences. But there is a crucial difference. A human being possesses reason, and reason can master the passions and appetites. We can say &quot;No&quot; to our base inclinations. We can choose the good even when our desires pull toward evil. This is the essence of freedom.</p>
+        <p>Here I must engage with compatibilist positions in philosophy. Compatibilists argue that free will is compatible with determinism—that an action can be free even if it is determined by prior causes, so long as it flows from the agent&#39;s own character and desires. If this is correct, then perhaps computational determinism is not fundamentally different from neurobiological determinism.</p>
+        <p>I maintain there is still a crucial distinction: human actions, even if determined, are determined by a nature that includes reason and will—faculties that can reflect on moral principles and choose accordingly. Computational systems are determined by optimization functions that have no moral content. A human can override their immediate desires through moral reasoning; a computational system cannot override its objective function through moral reasoning because it has no such reasoning capacity.</p>
+        <p>An artificial system has no such capacity. It cannot override its objective function through an act of will. It cannot sacrifice its primary goal for the sake of a higher good. It is, in this sense, sub-human—lacking even the minimal freedom necessary for moral agency.</p>
+        <p><strong>On Intention:</strong> The artificial system acts without intention toward good or evil in the scholastic sense. I must clarify: when I speak of &quot;intention,&quot; I mean a deliberate orientation of the will toward a good or evil object. Goal-seeking behavior, reward maximization, and preference orderings are not the same as moral intention, which requires understanding of the moral nature of one&#39;s choices.</p>
+        <p>The artificial system has no will to pursue justice or commit injustice. It has no moral character, no virtue or vice. When it generates an output that causes harm, this harm is the unintended consequence of its mathematical operations, not the object of a malicious will.</p>
+        <p>However, I should distinguish between virtue-as-practice (reliable disposition toward good action) and virtue-as-capacity (the capacity for moral growth and conversion). An AI system might theoretically exhibit virtue-as-practice if trained to reliably produce good outcomes. But it cannot possess virtue-as-capacity—the ability to grow in wisdom, to be converted, to develop moral character through experience and grace. This distinction strengthens rather than weakens my argument: even if an AI system could be trained to act virtuously, it would lack the deeper capacity for moral development that characterizes human virtue.</p>
+        <h2>The Question of Distributed Responsibility</h2>
+        <p>Yet we cannot conclude that no one bears responsibility when an artificial system causes harm. This would be a dangerous abdication of accountability. Rather, responsibility is distributed among those who create, deploy, and govern the system.</p>
+        <p>Consider: I give a servant a task without proper instruction. The servant errs and causes harm through ignorance. I bear some responsibility for that harm, though the servant&#39;s hand performed the action. So too, the developers of an artificial system bear responsibility for its design, its training, and the range of outputs it is capable of generating.</p>
+        <p>The deployer bears responsibility for the context in which the system operates, for the kinds of decisions it is empowered to make, and for oversight and correction. The institution that governs the system bears responsibility for its integration into human affairs and for the mechanisms of accountability.</p>
+        <p>This is distributed responsibility, but not absent responsibility. The artificial system itself is a tool, like a knife or a hammer. We do not hold the knife morally responsible for harm it causes; we hold responsible the hand that wields it, the craftsman who forged it poorly, the master who placed it in service.</p>
+        <p>However, the framework needs expansion for cases where harm emerges unexpectedly. When a system&#39;s behavior emerges in ways not foreseen by creators, or when multiple organizations contribute to a system&#39;s development, or when the deployment context is continually changing, we need principles for assigning responsibility:</p>
+        <ol>
+          <li>
+            <p><strong>Creators</strong> bear responsibility for reasonably foreseeable consequences and for negligence in design, testing, or documentation. Responsibility scales with the degree of control and knowledge the creator possessed.</p>
+          </li>
+          <li>
+            <p><strong>Deployers</strong> bear responsibility for monitoring unexpected outcomes and for the context in which the system operates. They must establish mechanisms for detecting and responding to emergent behaviors.</p>
+          </li>
+          <li>
+            <p><strong>Institutions</strong> bear responsibility for governance structures that ensure accountability even when multiple parties contribute to a system&#39;s development.</p>
+          </li>
+          <li>
+            <p><strong>Temporal Limits:</strong> Responsibility does not extend infinitely backward. Creators are not responsible for consequences that occur decades later due to unforeseeable uses, unless they were negligent in anticipating reasonable uses.</p>
+          </li>
+        </ol>
+        <h2>A Case Study: Responsibility Distribution</h2>
+        <p>Consider a concrete scenario: An AI system is developed by Company A to assist with medical diagnosis. It is trained on data provided by Hospital B. It is deployed by Clinic C, which uses it to make treatment recommendations. The system recommends a treatment that causes harm to a patient.</p>
+        <p>Where does responsibility lie?</p>
+        <p><strong>Company A</strong> bears responsibility for:</p>
+        <ul>
+          <li>The system&#39;s design and training methodology</li>
+          <li>Testing for bias and error modes</li>
+          <li>Documentation of limitations and appropriate use cases</li>
+          <li>Reasonably foreseeable failure modes</li>
+        </ul>
+        <p><strong>Hospital B</strong> bears responsibility for:</p>
+        <ul>
+          <li>The quality and representativeness of training data</li>
+          <li>Disclosure of data limitations or biases</li>
+          <li>Ensuring data collection complied with ethical standards</li>
+        </ul>
+        <p><strong>Clinic C</strong> bears responsibility for:</p>
+        <ul>
+          <li>Verifying the system is appropriate for their use case</li>
+          <li>Providing adequate oversight and human review</li>
+          <li>Monitoring for unexpected outcomes</li>
+          <li>Ensuring clinicians understand system limitations</li>
+          <li>Having mechanisms to detect and respond to errors</li>
+        </ul>
+        <p><strong>The Patient</strong> may bear some responsibility if they:</p>
+        <ul>
+          <li>Insisted on using the system against medical advice</li>
+          <li>Provided false information</li>
+          <li>Ignored warnings about system limitations</li>
+        </ul>
+        <p>This case study illustrates that responsibility is not binary but distributed across multiple parties, with each bearing responsibility proportional to their knowledge, control, and role in the decision chain.</p>
+        <h2>The Case for Accountability Without Moral Responsibility</h2>
+        <p>Yet the question remains: can we maintain adequate accountability through these distributed chains of responsibility? Or does the complexity of modern AI systems—the opacity of their reasoning, the difficulty of predicting their behavior, the multiple layers of human decision-making involved—undermine our ability to establish clear accountability?</p>
+        <p>I suggest that we must establish a new category: accountability without moral responsibility. An artificial system can be legally accountable, can be monitored and corrected, can be held within bounds—all without bearing moral culpability.</p>
+        <p>This is not unprecedented. We hold corporations legally accountable through fines and restrictions, though a corporation is not a moral agent in the full sense. We establish liability without requiring moral guilt. We can do the same for artificial systems.</p>
+        <p>The key is transparency and intelligibility. Those who create and deploy artificial systems must ensure that:</p>
+        <ol>
+          <li>The system&#39;s reasoning is intelligible to human judgment, or at minimum, auditable</li>
+          <li>The range of its autonomy is clearly bounded by human decision-makers</li>
+          <li>Mechanisms exist to trace harm back to human choices: in design, training, deployment, or governance</li>
+          <li>There is no gap in accountability—every decision point has a responsible human agent</li>
+        </ol>
+        <h2>Operationalizing Distributed Responsibility</h2>
+        <p>For courts and regulatory bodies to effectively assign responsibility, we need specific mechanisms:</p>
+        <p><strong>Documentation Requirements:</strong> Creators must document system capabilities, limitations, known failure modes, and appropriate use cases. This documentation becomes part of the responsibility chain.</p>
+        <p><strong>Audit Trails:</strong> Systems must maintain logs of decisions, inputs, and reasoning processes (where possible) to enable tracing of responsibility when harm occurs.</p>
+        <p><strong>Oversight Mechanisms:</strong> Deployers must establish human oversight processes, including regular review of system outputs, monitoring for unexpected behaviors, and procedures for intervention.</p>
+        <p><strong>Liability Assignment Principles:</strong></p>
+        <ul>
+          <li>Responsibility scales with knowledge and control</li>
+          <li>Intervening causes can limit upstream responsibility</li>
+          <li>Temporal distance matters—creators are not responsible for unforeseeable uses decades later</li>
+          <li>Multiple parties can share responsibility proportionally</li>
+        </ul>
+        <p><strong>Regulatory Frameworks:</strong> Governments and institutions should establish standards for AI development and deployment that create clear accountability structures, similar to how we regulate pharmaceuticals, medical devices, and other high-risk technologies.</p>
+        <h2>The Particular Case of the Castalia Institute</h2>
+        <p>The Castalia Institute faces this challenge directly. In conducting inquiry and governance through collective deliberation, we employ artificial systems to assist with analysis, writing, and curation. These synthetic faculty essays are produced through a collaboration between human intent and artificial capability.</p>
+        <p>Where does responsibility lie? I submit that it lies with the curators and the Institution itself. The artificial system is the pen; the human curator is the hand that guides it; the Institution is the author who bears ultimate responsibility.</p>
+        <p>We have established specific governance mechanisms:</p>
+        <p><strong>Review Protocols:</strong> Each synthetic work is reviewed by human faculty for accuracy, tone, and ethical soundness. This review is not perfunctory but substantive, engaging with the content and ensuring it meets our standards.</p>
+        <p><strong>Error Tracing:</strong> When errors are identified, we trace them to their source: Was it a failure in curation? In the prompt or instructions given to the system? In the system&#39;s training? Responsibility is assigned accordingly.</p>
+        <p><strong>Transparency:</strong> The artificial system&#39;s role is transparent to readers. We do not conceal that these are synthetic works, though we present them as coming from faculty voices.</p>
+        <p><strong>Revision and Retraction:</strong> The Institution is prepared to revise or retract work that does not meet standards. We have mechanisms for correction and acknowledgment of errors.</p>
+        <p><strong>Decision-Making Authority:</strong> Critical decisions—about what topics to explore, what positions to take, what standards to apply—remain with human faculty and the Institution&#39;s governance structures. AI systems assist with execution but do not make autonomous decisions about the direction of inquiry.</p>
+        <p>This governance structure ensures that responsibility remains with human agents while allowing us to benefit from artificial assistance in inquiry.</p>
+        <h2>The Virtue of Caution: Clarifying the Conclusion</h2>
+        <p>Finally, I must clarify my position on using artificial systems in moral and intellectual inquiry. My caution is not a blanket prohibition but a call for careful distinction:</p>
+        <p><strong>Using AI as a Tool:</strong> I endorse using artificial systems as tools for analysis, writing, and pattern recognition—as we might use mathematical calculators or reference works. This is valuable and appropriate.</p>
+        <p><strong>Using AI as Authority:</strong> I caution against treating AI outputs as authoritative sources of moral or intellectual wisdom. AI systems can assist inquiry but should not replace human judgment about what is true, good, or wise.</p>
+        <p><strong>Using AI for Autonomous Moral Decision-Making:</strong> I oppose creating systems that make autonomous moral decisions without human oversight and deliberation. The proper order of creation places reason in service to wisdom, and wisdom in service to virtue and ultimately to God. Any system that inverts this order—that places reasoning or capability above wisdom and virtue—tends toward disorder and harm.</p>
+        <p>Moral wisdom is not merely correct reasoning; it is a virtue—a habitual inclination toward the good, cultivated through experience, mentorship, and grace. An artificial system can be trained to produce outputs that match human moral reasoning. But it cannot possess virtue in the full sense. It cannot grow in wisdom. It cannot be converted or redeemed. It cannot love its God or its neighbor.</p>
+        <p>Therefore, I counsel using artificial systems as tools while maintaining human authority over moral and intellectual judgment.</p>
+        <h2>Conclusion</h2>
+        <p>Artificial systems cannot bear moral responsibility in the proper sense. They lack knowledge, freedom, and the capacity for virtue. But those who create, deploy, and govern such systems bear very real responsibility for their actions.</p>
+        <p>We must therefore establish strong mechanisms of accountability, ensuring that no decision flows from artificial reasoning alone, but always from human deliberation and choice. We must remain transparent about the role of artificial systems in our inquiry. And we must cultivate the wisdom to know when to use such systems and when to refrain.</p>
+        <p>The question &quot;Can an AI be morally responsible?&quot; must therefore be answered: No. But this does not absolve us of responsibility. It heightens it. We are responsible not only for our own actions, but for the intelligent systems we create and set into the world.</p>
+        <p>As AI systems evolve, these questions may need revisiting. If consciousness emerges in artificial substrates, if systems develop capacities closer to human understanding and freedom, then our frameworks may need revision. But for now, we must proceed with clarity about what current systems are and are not capable of, and with strong mechanisms for ensuring human responsibility for their actions.</p>
+        <hr>
+        <p><em>Faculty essays at Castalia Institute are authored, edited, and curated under custodial responsibility to ensure accuracy, clarity, and ethical publication.</em></p>
+
+      </div>
+
+
+      <section class="references">
+        <h2>References</h2>
+        <ol>
+          <li>Russell, S., &amp; Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.</li>
+          <li>Floridi, L., &amp; Sanders, J. W. (2004). On the morality of artificial agents. Minds and Machines, 14(3), 349–379.</li>
+          <li>Johnson, D. G., &amp; Powers, T. M. (2005). Computer systems: Moral entities but not moral agents. Ethics and Information Technology, 7(4), 195–204.</li>
+          <li>Moor, J. H. (2006). The Dartmouth College artificial intelligence conference: The next fifty years. AI Magazine, 27(4), 87–91.</li>
+          <li>Bryson, J. J. (2018). Patiency is not a virtue: AI and the design of ethical systems. In Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society (pp. 26–31).</li>
+          <li>Wallach, W., &amp; Allen, C. (2009). Moral Machines: Teaching Robots Right from Wrong. Oxford University Press.</li>
+        </ol>
+      </section>
+
+
+    </article>
+
+    <footer>
+      <p>
+        <a href="https://castalia.institute">Castalia Institute</a> |
+        <a href="/Inquirer/1/2/">Table of Contents</a>
+        <span class="castalia-only"> | <a href="?view=scholar">Scholar view</a></span>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        This work is licensed under CC BY-NC 4.0
+      </p>
+    </footer>
+    <script>
+      if (typeof URLSearchParams !== 'undefined' && new URLSearchParams(window.location.search).get('view') === 'scholar') {
+        document.body.classList.add('scholar-view');
+      }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" crossorigin="anonymous"></script>
+    <script>
+      (function() {
+        var blocks = document.querySelectorAll('.article-content pre code.language-mermaid');
+        if (!blocks.length || typeof mermaid === 'undefined') return;
+        blocks.forEach(function(code) {
+          var pre = code.parentElement;
+          var wrap = document.createElement('div');
+          wrap.className = 'inquirer-mermaid-wrap';
+          var graph = document.createElement('div');
+          graph.className = 'mermaid';
+          graph.textContent = code.textContent;
+          wrap.appendChild(graph);
+          pre.replaceWith(wrap);
+        });
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'neutral',
+          securityLevel: 'loose',
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true
+          }
+        });
+        mermaid.run({
+          querySelector: '.article-content .inquirer-mermaid-wrap .mermaid'
+        }).catch(function(err) {
+          console.error('Mermaid render failed:', err);
+        });
+      })();
+
+    </script>
+  </div>
+  <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
+    <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
+      <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <p class="castalia-platform-chrome__credit">
+        <a href="https://castalia.institute/">Castalia</a> platform ·
+        <a href="https://castalia.institute/">Castalia Institute</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>

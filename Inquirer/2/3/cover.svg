@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="title3 desc3">
+  <title id="title3">The Inquirer, Volume 2, Issue 3 - Curiosity and Constraint</title>
+  <desc id="desc3">Journal cover, summer palette, motif suggesting balance of freedom and limit.</desc>
+  <defs>
+    <linearGradient id="paper3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#faf6ef"/>
+      <stop offset="45%" style="stop-color:#f0e8dc"/>
+      <stop offset="100%" style="stop-color:#e8ddd0"/>
+    </linearGradient>
+    <linearGradient id="ink3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2220"/>
+      <stop offset="100%" style="stop-color:#4a3d38"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#paper3)"/>
+  <rect x="36" y="36" width="528" height="828" fill="none" stroke="#c4a88a" stroke-width="2"/>
+  <rect x="48" y="48" width="504" height="804" fill="none" stroke="#b89870" stroke-width="1" opacity="0.65"/>
+  <text x="300" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="0.35em" fill="#5c4d44">THE INQUIRER</text>
+  <text x="300" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="0.2em" fill="#6b5c52">VOLUME II - NO. 3</text>
+  <line x1="200" y1="195" x2="400" y2="195" stroke="#a88868" stroke-width="1"/>
+  <text x="300" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="url(#ink3)" letter-spacing="0.02em">Curiosity and</text>
+  <text x="300" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="url(#ink3)" letter-spacing="0.03em">Constraint</text>
+  <text x="300" y="365" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#5c4d44">Summer 2026</text>
+  <g fill="none" stroke="#6b4f3a" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+    <circle cx="300" cy="540" r="72"/>
+    <path d="M 300 468 L 300 612"/>
+    <path d="M 228 540 L 372 540"/>
+  </g>
+  <text x="300" y="820" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="0.15em" fill="#a88868">INQUIRY INSTITUTE</text>
+</svg>

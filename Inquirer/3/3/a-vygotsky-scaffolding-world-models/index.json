@@ -1,0 +1,45 @@
+{
+  "title": "Scaffolding World Models",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Lev Vygotsky’s zone of proximal development applied to how learners build world models with others—and what “scaffolding” might mean for machine curricula.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 3,
+  "slug": "a-vygotsky-scaffolding-world-models",
+  "date_published": "2026-07-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Vygotsky, L",
+      "year": "1978",
+      "raw": "Vygotsky, L. S. (1978). Mind in Society. Harvard University Press.",
+      "title": "Vygotsky, L. S. (1978). Mind in Society. Harvard University Press."
+    },
+    {
+      "author": "Kitcher, P",
+      "year": "1993",
+      "raw": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press.",
+      "title": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press."
+    },
+    {
+      "author": "Giere, R",
+      "year": "2004",
+      "raw": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer.",
+      "title": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer."
+    },
+    {
+      "author": "Castalia Institute",
+      "year": "2026",
+      "raw": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute.",
+      "title": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    }
+  ]
+}

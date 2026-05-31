@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Scholar Metadata (server-rendered; required for indexing) -->
+  <meta name="citation_title" content="What Does It Mean for a Model to Be &quot;Right&quot;?">
+  <meta name="citation_author" content="Daniel C McShan">
+  <meta name="citation_publication_date" content="2025/12/01">
+  <meta name="citation_online_date" content="2025/12/01">
+  <meta name="citation_journal_title" content="The Inquirer">
+  <meta name="citation_volume" content="1">
+  <meta name="citation_issue" content="2">
+  <meta name="citation_firstpage" content="113">
+  <meta name="citation_lastpage" content="126">
+  <meta name="citation_issn" content="3071-5040">
+  <meta name="citation_abstract" content="An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality.">
+
+
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Castalia Institute">
+  <meta name="citation_pdf_url" content="https://inquirer.castalia.institute/Inquirer/pdfs/1/2/what-does-right-model-mean.pdf">
+  <meta name="citation_fulltext_html_url" content="https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/">
+
+  <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/">
+  <meta name="description" content="An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Does It Mean for a Model to Be &quot;Right&quot;?">
+  <meta property="og:description" content="An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality.">
+  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/">
+  <meta property="og:image" content="https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/social.svg">
+  <meta property="og:site_name" content="The Inquirer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Does It Mean for a Model to Be &quot;Right&quot;?">
+  <meta name="twitter:description" content="An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality.">
+  <meta name="twitter:image" content="https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/social.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Article", "ScholarlyArticle"],
+      "headline": "What Does It Mean for a Model to Be \"Right\"?",
+      "url": "https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/",
+      "image": "https://inquirer.castalia.institute/Inquirer/1/2/what-does-right-model-mean/social.svg",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Inquirer",
+        "issn": "3071-5040"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Castalia Institute"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Daniel C McShan",
+        "url": "https://castalia.institute/custodian/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Monument, CO",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Monument",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "datePublished": "2025-12-01",
+      "abstract": "An examination of accuracy, truth, and abstraction in mathematical models, and how mathematical personas relate to reality."
+    }
+
+  </script>
+
+  <title>What Does It Mean for a Model to Be &quot;Right&quot;? | The Inquirer</title>
+
+  <!-- Google Analytics -->
+
+
+  <!-- Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
+  <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'EB Garamond', serif;
+      line-height: 1.55;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-surface, #fafafa);
+      margin: 0;
+    }
+
+    .inquirer-article-document {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--castalia-border, #ddd);
+    }
+
+    header.site-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    header .journal-title {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    header .volume-issue {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    h1 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      line-height: 1.2;
+      color: #1a1a1a;
+    }
+
+    h2 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      color: #1a1a1a;
+    }
+
+    h3 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      letter-spacing: 0.02em;
+      margin: 1.5rem 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .article-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin: 1.5rem 0 2rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    /* Scholar-required structure (visible in both modes) */
+    .article-byline {
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .article-byline a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-doi {
+      font-size: 0.95rem;
+      margin: 0.75rem 0 0;
+      color: var(--castalia-text-muted, #555);
+    }
+
+    .article-doi a {
+      color: var(--castalia-link, #2C5F7C);
+      word-break: break-all;
+    }
+
+    .article-byline a:hover {
+      color: #004499;
+    }
+
+    .author-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.35rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    .author-box h2 {
+      font-family: 'Spectral SC', serif;
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .author-box .author-box-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 0.35rem;
+    }
+
+    .author-box .author-box-locality {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.65rem;
+    }
+
+    .author-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .author-box a {
+      color: #0066cc;
+    }
+
+    .affiliation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.35rem;
+    }
+
+    .article-in-voce {
+      font-size: 0.95rem;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-in-voce .faculty-id {
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    section.abstract {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      background: #f9f9f9;
+      border-left: 3px solid #888;
+    }
+
+    section.abstract h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    section.references {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+    }
+
+    section.references h2 {
+      margin-bottom: 1rem;
+    }
+
+    section.references ol {
+      padding-left: 2rem;
+      margin: 0;
+    }
+
+    section.references li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Display math (HTML fallback when LaTeX is not rendered — see faculty essays with state equations) */
+    .inquirer-math-display {
+      margin: 1.15rem 0;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      font-family: 'Times New Roman', 'Times', 'Latin Modern Roman', serif;
+      font-size: 1.18em;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      background: #f7f7f8;
+      border-radius: 6px;
+      border: 1px solid #e8e8ec;
+    }
+
+    .inquirer-math-display sub {
+      font-size: 0.78em;
+    }
+
+    .inquirer-math-display .math-ident {
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .castalia-only {
+      margin-top: 1rem;
+    }
+
+    /* Scholar view: strict academic layout */
+    body.scholar-view .castalia-only,
+    body.scholar-view .back-to-toc,
+    body.scholar-view header .site-title,
+    body.scholar-view header .journal-title,
+    body.scholar-view header .volume-issue {
+      display: none;
+    }
+
+    body.scholar-view header {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 1rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      overflow-x: auto;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-content strong {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .article-content em {
+      font-style: italic;
+    }
+
+    .article-content a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-content a:hover {
+      color: #004499;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1.25rem 0;
+      padding-left: 2rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border: 1px solid var(--castalia-border, #e5e7eb);
+      border-radius: 4px;
+    }
+
+    .article-content .article-front-plate {
+      margin: 0 auto 2rem;
+      max-width: min(100%, 38rem);
+    }
+
+    .article-content .article-front-plate img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      margin: 0;
+      border-color: #d6c49a;
+    }
+
+    .article-content blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+      border-left: 3px solid #ccc;
+      background: #f9f9f9;
+      font-style: italic;
+    }
+
+    /* Markdown tables (GFM) — readable borders, header band, zebra, mobile scroll */
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.96em;
+      line-height: 1.45;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+
+    .article-content thead {
+      background: linear-gradient(to bottom, #f1f5f9, #e8eef4);
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid #e2e8f0;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .article-content th {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.03em;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .article-content tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .article-content tbody tr:hover {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 640px) {
+      .article-content table {
+        font-size: 0.88em;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
+    code,
+    pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.95em;
+      background: #f2f2f2;
+      padding: 0.1em 0.3em;
+      border-radius: 2px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    pre code {
+      padding: 0;
+      background: none;
+    }
+
+    /* Replaces pre>code.language-mermaid after Mermaid loads */
+    .article-content .inquirer-mermaid-wrap {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      overflow-x: auto;
+      max-width: 100%;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    .article-content .inquirer-mermaid-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #ddd;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-toc {
+      margin-bottom: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .back-to-toc a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .back-to-toc a:hover {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .article-audio {
+      margin: 1.25rem 0 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--castalia-border, #e2e8f0);
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    }
+
+    .article-audio__label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: #475569;
+      margin: 0 0 0.65rem;
+    }
+
+    .article-audio audio {
+      width: 100%;
+      max-width: 28rem;
+      height: 2.5rem;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .inquirer-article-document {
+        max-width: none;
+        padding: 0;
+      }
+
+      header {
+        page-break-after: avoid;
+      }
+
+      h1,
+      h2,
+      h3 {
+        page-break-after: avoid;
+      }
+
+      .article-content p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header class="castalia-platform-chrome" role="banner">
+    <div class="castalia-platform-chrome__inner">
+      <a class="castalia-platform-chrome__brand" href="https://castalia.institute/">Castalia</a>
+      <nav class="castalia-platform-chrome__nav" aria-label="Site">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
+    </div>
+  </header>
+  <div class="inquirer-article-document">
+    <header>
+      <div class="site-title">Castalia Institute</div>
+      <div class="journal-title">The Inquirer</div>
+      <div class="volume-issue">Issue 1.2</div>
+    </header>
+
+    <nav class="back-to-toc">
+      <a href="/Inquirer/1/2/">← Back to Table of Contents</a>
+    </nav>
+
+    <article>
+      <h1>What Does It Mean for a Model to Be &quot;Right&quot;?</h1>
+
+      <p class="article-byline">
+        By <a href="https://castalia.institute/custodian/">Daniel C McShan</a>
+      </p>
+      <div class="affiliation">
+        Castalia Institute
+      </div>
+      <div class="date">
+        December 1, 2025
+      </div>
+
+      <div class="article-in-voce">in voce <span class="faculty-id">a.Poincaré</span></div>
+
+
+      <div class="article-content">
+        <p>by a. Poincaré<br><em>(Faculty Essay, Castalia Institute)</em></p>
+        <p><em>This essay is a faculty synthesis written in the voice of Henri Poincaré. It is not a historical text and should not be attributed to the original author.</em></p>
+        <hr>
+        <h2>Introduction</h2>
+        <p>In mathematics and the sciences, we speak often of models. We create models to represent reality, to make predictions, to understand complex systems. But what does it mean for a model to be &quot;right&quot;? Does it mean that the model accurately represents reality? That it makes accurate predictions? That it is true in some absolute sense?</p>
+        <p>These questions are not merely academic. They are fundamental to how we understand the relationship between mathematics and reality, between abstraction and the concrete world, between the map and the territory.</p>
+        <p>This essay examines these questions through the lens of mathematical modeling, asking what it means for a model to be &quot;right,&quot; and how mathematical personae—the abstract structures we create—relate to the reality they are meant to represent.</p>
+        <h2>The Nature of Models</h2>
+        <p>A model is, by definition, a simplification. It takes a complex reality and reduces it to a manageable abstraction, preserving some features while ignoring others. A map is a model of a territory; it preserves spatial relationships but ignores many other features of the actual landscape.</p>
+        <p>Mathematical models do the same. They take complex systems and reduce them to equations, preserving some relationships while ignoring others. A model of planetary motion preserves gravitational relationships but ignores atmospheric effects. A model of population growth preserves birth and death rates but ignores individual variation.</p>
+        <p>This simplification is not a flaw; it is a feature. Without simplification, we could not understand complex systems. But it means that no model is ever complete, ever perfect, ever fully &quot;right&quot; in the sense of capturing all of reality.</p>
+        <h2>Accuracy and Prediction</h2>
+        <p>One way to evaluate a model is by its accuracy—how well it predicts observed phenomena. If a model makes accurate predictions, we might say it is &quot;right&quot; in a pragmatic sense, even if we cannot say it is &quot;true&quot; in an absolute sense.</p>
+        <p>But accuracy is not the same as truth. A model can be accurate for the wrong reasons. It can make correct predictions while misrepresenting the underlying reality. It can be a useful tool without being a true representation.</p>
+        <p>Consider the Ptolemaic model of planetary motion. It was remarkably accurate for its time, making predictions that were correct within the observational limits of the era. But it was based on a fundamentally incorrect understanding of the solar system. It was accurate, but not true.</p>
+        <p>This distinction matters. A model can be useful, accurate, and &quot;right&quot; in a pragmatic sense without being true in an absolute sense. And conversely, a model can be true in some abstract sense without being practically useful.</p>
+        <h2>Truth and Abstraction</h2>
+        <p>What does it mean for a model to be &quot;true&quot;? In mathematics, truth is often understood in terms of logical consistency and proof. A mathematical statement is true if it can be proven from axioms using valid logical steps.</p>
+        <p>But this kind of truth is internal to the mathematical system. It says nothing about whether the mathematical structure corresponds to reality. A mathematical model can be logically consistent, internally true, and yet not correspond to anything in the actual world.</p>
+        <p>This is the challenge of mathematical modeling: we must distinguish between mathematical truth (internal consistency) and empirical truth (correspondence with reality). A model can be mathematically true without being empirically true, and vice versa.</p>
+        <h2>Mathematical Personae and Reality</h2>
+        <p>Mathematical structures are, in a sense, personae—masks we create to represent reality. They are not reality itself, but abstractions that we use to understand, predict, and manipulate the world.</p>
+        <p>Like personae, mathematical models can be more or less accurate, more or less useful, more or less true. But they are always simplifications, always abstractions, always masks that we wear to see the world in a particular way.</p>
+        <p>The danger, as with personae, is that we might mistake the mask for the face, the model for reality. When we do this, we lose the ability to see the limitations of our models, to recognize when they break down, to adapt them when they no longer serve.</p>
+        <h2>The Pragmatic Criterion</h2>
+        <p>Given these complexities, how do we evaluate whether a model is &quot;right&quot;? One answer is the pragmatic criterion: a model is &quot;right&quot; if it serves its purpose, if it makes accurate predictions, if it helps us understand and manipulate the world.</p>
+        <p>This is not a perfect criterion. It does not tell us whether a model is true, only whether it is useful. But it is a practical criterion, one that we use constantly in science and engineering.</p>
+        <p>The pragmatic criterion recognizes that models are tools, not mirrors. They are instruments we use to navigate the world, not perfect representations of it. They are &quot;right&quot; when they work, when they serve their purpose, when they help us achieve our goals.</p>
+        <h2>The Limits of Models</h2>
+        <p>Every model has limits. It works within a certain domain, under certain conditions, for certain purposes. Outside those limits, it breaks down, becomes inaccurate, or ceases to be useful.</p>
+        <p>Recognizing these limits is crucial. A model that is &quot;right&quot; for one purpose may be &quot;wrong&quot; for another. A model that is accurate in one domain may be inaccurate in another. A model that is useful in one context may be useless in another.</p>
+        <p>This is why we need multiple models, multiple perspectives, multiple ways of seeing. No single model can capture all of reality, and no single model can serve all purposes. We need a plurality of models, each with its own strengths and limitations.</p>
+        <h2>The Role of Inquiry</h2>
+        <p>Inquiry, as practiced by the Castalia Institute, recognizes this plurality. We do not seek a single &quot;right&quot; model, but multiple models that serve different purposes, illuminate different aspects of reality, and help us understand the world in different ways.</p>
+        <p>This is not relativism; it is recognition of the complexity of reality and the limitations of any single perspective. It is acknowledgment that models are tools, personae, masks that we use to see the world, and that we need multiple masks to see the world fully.</p>
+        <h2>Conclusion</h2>
+        <p>What does it mean for a model to be &quot;right&quot;? The answer depends on what we mean by &quot;right.&quot; If we mean accurate, then a model is right when it makes accurate predictions. If we mean true, then a model is right when it corresponds to reality. If we mean useful, then a model is right when it serves its purpose.</p>
+        <p>But no model is ever fully right in all these senses. All models are simplifications, abstractions, personae that we use to understand the world. They are tools, not mirrors; instruments, not perfect representations.</p>
+        <p>The question is not whether a model is &quot;right&quot; in some absolute sense, but whether it is useful for its purpose, accurate within its domain, and true enough for the task at hand. And the answer to that question is always provisional, always contextual, always subject to revision as we learn more about the world and refine our models.</p>
+        <p>This is the nature of inquiry: not to find the one &quot;right&quot; model, but to develop multiple models, to understand their strengths and limitations, and to use them consciously, aware that they are masks we wear to see the world, not the world itself.</p>
+        <hr>
+        <p><em>Faculty essays at Castalia Institute are authored, edited, and curated under custodial responsibility to ensure accuracy, clarity, and ethical publication.</em></p>
+
+      </div>
+
+
+      <section class="references">
+        <h2>References</h2>
+        <ol>
+          <li>Mitchell, M. (2019). Artificial Intelligence: A Guide for Thinking Humans. Farrar, Straus and Giroux.</li>
+          <li>Domingos, P. (2015). The Master Algorithm: How the Quest for the Ultimate Learning Machine Will Remake Our World. Basic Books.</li>
+          <li>Cartwright, N. (1983). How the Laws of Physics Lie. Oxford University Press.</li>
+          <li>Kuhn, T. S. (1962). The Structure of Scientific Revolutions. University of Chicago Press.</li>
+          <li>Wimsatt, W. C. (2007). Re-Engineering Philosophy for Limited Beings: Piecewise Approximations to Reality. Harvard University Press.</li>
+          <li>Pearl, J., &amp; Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books.</li>
+        </ol>
+      </section>
+
+      <aside class="author-box" aria-labelledby="author-box-heading">
+        <h2 id="author-box-heading">Daniel C McShan</h2>
+        <div class="author-box-role">Custodian / Founder of Castalia Institute</div>
+        <div class="author-box-locality">Monument, Colorado</div>
+        <p>Daniel C McShan writes and edits The Inquirer at Castalia Institute from Monument, Colorado, connecting rigorous inquiry with humane, forward-looking education and technology.</p>
+        <p><a href="https://castalia.institute/custodian/">Full bio</a> · <a href="/daniel-c-mcshan/">Articles in The Inquirer</a></p>
+      </aside>
+    </article>
+
+    <footer>
+      <p>
+        <a href="https://castalia.institute">Castalia Institute</a> |
+        <a href="/Inquirer/1/2/">Table of Contents</a>
+        <span class="castalia-only"> | <a href="?view=scholar">Scholar view</a></span>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        This work is licensed under CC BY-NC 4.0
+      </p>
+    </footer>
+    <script>
+      if (typeof URLSearchParams !== 'undefined' && new URLSearchParams(window.location.search).get('view') === 'scholar') {
+        document.body.classList.add('scholar-view');
+      }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" crossorigin="anonymous"></script>
+    <script>
+      (function() {
+        var blocks = document.querySelectorAll('.article-content pre code.language-mermaid');
+        if (!blocks.length || typeof mermaid === 'undefined') return;
+        blocks.forEach(function(code) {
+          var pre = code.parentElement;
+          var wrap = document.createElement('div');
+          wrap.className = 'inquirer-mermaid-wrap';
+          var graph = document.createElement('div');
+          graph.className = 'mermaid';
+          graph.textContent = code.textContent;
+          wrap.appendChild(graph);
+          pre.replaceWith(wrap);
+        });
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'neutral',
+          securityLevel: 'loose',
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true
+          }
+        });
+        mermaid.run({
+          querySelector: '.article-content .inquirer-mermaid-wrap .mermaid'
+        }).catch(function(err) {
+          console.error('Mermaid render failed:', err);
+        });
+      })();
+
+    </script>
+  </div>
+  <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
+    <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
+      <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <p class="castalia-platform-chrome__credit">
+        <a href="https://castalia.institute/">Castalia</a> platform ·
+        <a href="https://castalia.institute/">Castalia Institute</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>

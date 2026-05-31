@@ -1,0 +1,51 @@
+{
+  "title": "Creating Historical Avatars",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction The convergence of historical inquiry and digital technology has birthed an innovative frontier: the creation of historical avatars. These digital constructs, meticulously...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-plato-creating-historical-avatars",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Cohen, D",
+      "year": "2006",
+      "raw": "Cohen, D. J., & Rosenzweig, R. (2006). Digital History: A Guide to Gathering, Preserving, and Presenting the Past on the Web. University of Pennsylvania Press.",
+      "title": "Cohen, D. J., & Rosenzweig, R. (2006). Digital History: A Guide to Gathering, Preserving, and Presenting the Past on the Web. University of Pennsylvania Press."
+    },
+    {
+      "author": "Schreibman, S",
+      "year": "2004",
+      "raw": "Schreibman, S., Siemens, R., & Unsworth, J. (Eds.). (2004). A Companion to Digital Humanities. Blackwell.",
+      "title": "Schreibman, S., Siemens, R., & Unsworth, J. (Eds.). (2004). A Companion to Digital Humanities. Blackwell."
+    },
+    {
+      "author": "Floridi, L",
+      "year": "2013",
+      "raw": "Floridi, L. (2013). The Ethics of Information. Oxford University Press.",
+      "title": "Floridi, L. (2013). The Ethics of Information. Oxford University Press."
+    },
+    {
+      "author": "Slater, M",
+      "year": "2016",
+      "raw": "Slater, M., & Sanchez-Vives, M. V. (2016). Enhancing Our Lives with Immersive Virtual Reality. Frontiers in Robotics and AI, 3, 74.",
+      "title": "Slater, M., & Sanchez-Vives, M. V. (2016). Enhancing Our Lives with Immersive Virtual Reality. Frontiers in Robotics and AI, 3, 74."
+    },
+    {
+      "author": "Russell, S",
+      "year": "2020",
+      "raw": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.",
+      "title": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson."
+    },
+    {
+      "author": "Cameron, F",
+      "year": "2007",
+      "raw": "Cameron, F., & Kenderdine, S. (Eds.). (2007). Theorizing Digital Cultural Heritage: A Critical Discourse. MIT Press.",
+      "title": "Cameron, F., & Kenderdine, S. (Eds.). (2007). Theorizing Digital Cultural Heritage: A Critical Discourse. MIT Press."
+    }
+  ]
+}

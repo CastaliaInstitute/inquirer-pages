@@ -1,0 +1,51 @@
+{
+  "title": "The Science of Deduction",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Detective fiction as sequential inference over hidden causes: Holmes’s method as a literary prototype of belief updating and abduction.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 2,
+  "slug": "a-doyle-the-science-of-deduction",
+  "date_published": "2026-06-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Doyle, A",
+      "year": "2003",
+      "raw": "Doyle, A. C. (2003). The Adventures of Sherlock Holmes. Penguin Classics.",
+      "title": "Doyle, A. C. (2003). The Adventures of Sherlock Holmes. Penguin Classics."
+    },
+    {
+      "author": "Eco, U",
+      "year": "1983",
+      "raw": "Eco, U., & Sebeok, T. A. (Eds.). (1983). The Sign of Three: Dupin, Holmes, Peirce. Indiana University Press.",
+      "title": "Eco, U., & Sebeok, T. A. (Eds.). (1983). The Sign of Three: Dupin, Holmes, Peirce. Indiana University Press."
+    },
+    {
+      "author": "Pearl, J",
+      "year": "2018",
+      "raw": "Pearl, J., & Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books.",
+      "title": "Pearl, J., & Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books."
+    },
+    {
+      "author": "Walton, D",
+      "year": "2011",
+      "raw": "Walton, D. N. (2011). Defeasible reasoning and informal fallacies. Synthese, 179(3), 377–407.",
+      "title": "Walton, D. N. (2011). Defeasible reasoning and informal fallacies. Synthese, 179(3), 377–407."
+    },
+    {
+      "author": "Gendler, T",
+      "year": "2000",
+      "raw": "Gendler, T. S. (2000). Thought experiment, intuition, and the a priori. Philosophical Issues, 10, 199–221.",
+      "title": "Gendler, T. S. (2000). Thought experiment, intuition, and the a priori. Philosophical Issues, 10, 199–221."
+    },
+    {
+      "author": "Kahneman, D",
+      "year": "2011",
+      "raw": "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+      "title": "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+    }
+  ]
+}

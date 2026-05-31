@@ -1,0 +1,51 @@
+{
+  "title": "How an AI Actually Learns",
+  "authors": [
+    "Turing, A.M."
+  ],
+  "abstract": "A computational analysis of learning mechanisms in artificial systems, from first principles. Examines what occurs during training, how machines modify their internal states in response to experience, and the theoretical foundations of machine intelligence.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "how-an-ai-actually-learns",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Goodfellow, I",
+      "year": "2016",
+      "raw": "Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.",
+      "title": "Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press."
+    },
+    {
+      "author": "Bishop, C",
+      "year": "2006",
+      "raw": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer.",
+      "title": "Bishop, C. M. (2006). Pattern Recognition and Machine Learning. Springer."
+    },
+    {
+      "author": "Mitchell, T",
+      "year": "1997",
+      "raw": "Mitchell, T. M. (1997). Machine Learning. McGraw-Hill.",
+      "title": "Mitchell, T. M. (1997). Machine Learning. McGraw-Hill."
+    },
+    {
+      "author": "Vapnik, V",
+      "year": "1998",
+      "raw": "Vapnik, V. N. (1998). Statistical Learning Theory. Wiley.",
+      "title": "Vapnik, V. N. (1998). Statistical Learning Theory. Wiley."
+    },
+    {
+      "author": "Sutton, R",
+      "year": "2018",
+      "raw": "Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction (2nd ed.). MIT Press.",
+      "title": "Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction (2nd ed.). MIT Press."
+    },
+    {
+      "author": "LeCun, Y",
+      "year": "2015",
+      "raw": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436–444.",
+      "title": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436–444."
+    }
+  ]
+}

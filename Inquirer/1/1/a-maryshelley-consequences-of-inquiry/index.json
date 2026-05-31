@@ -1,0 +1,51 @@
+{
+  "title": "The Consequences of Inquiry: How the Monster is the Better Inquirer",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction In the shadowed corridors of \"Frankenstein,\" Mary Shelley's exploration of the consequences of unchecked ambition unfurls with the clarity of a lightning-struck night. At",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-maryshelley-consequences-of-inquiry",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Shelley, M",
+      "year": "1818",
+      "raw": "Shelley, M. (1818). Frankenstein; or, The Modern Prometheus. Lackington, Hughes, Harding, Mavor & Jones.",
+      "title": "Shelley, M. (1818). Frankenstein; or, The Modern Prometheus. Lackington, Hughes, Harding, Mavor & Jones."
+    },
+    {
+      "author": "Butler, M",
+      "year": "1996",
+      "raw": "Butler, M. (1996). Frankenstein and Radical Science. In The Cambridge Companion to Mary Shelley. Cambridge University Press.",
+      "title": "Butler, M. (1996). Frankenstein and Radical Science. In The Cambridge Companion to Mary Shelley. Cambridge University Press."
+    },
+    {
+      "author": "Hogle, J",
+      "year": "2002",
+      "raw": "Hogle, J. E. (2002). Frankenstein as a Gothic novel. In The Cambridge Companion to Mary Shelley (pp. 72–89). Cambridge University Press.",
+      "title": "Hogle, J. E. (2002). Frankenstein as a Gothic novel. In The Cambridge Companion to Mary Shelley (pp. 72–89). Cambridge University Press."
+    },
+    {
+      "author": "Latour, B",
+      "year": "1987",
+      "raw": "Latour, B. (1987). Science in Action: How to Follow Scientists and Engineers through Society. Harvard University Press.",
+      "title": "Latour, B. (1987). Science in Action: How to Follow Scientists and Engineers through Society. Harvard University Press."
+    },
+    {
+      "author": "Haraway, D",
+      "year": "1991",
+      "raw": "Haraway, D. (1991). A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century. In Simians, Cyborgs and Women. Routledge.",
+      "title": "Haraway, D. (1991). A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century. In Simians, Cyborgs and Women. Routledge."
+    },
+    {
+      "author": "Daston, L",
+      "year": "2007",
+      "raw": "Daston, L., & Galison, P. (2007). Objectivity. Zone Books.",
+      "title": "Daston, L., & Galison, P. (2007). Objectivity. Zone Books."
+    }
+  ]
+}

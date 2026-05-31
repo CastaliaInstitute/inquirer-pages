@@ -1,0 +1,13 @@
+{
+  "castaliaOrigin": "https://castalia.institute",
+  "signInPath": "/auth/signin/",
+  "signUpPath": "/auth/signup/",
+  "membershipPath": "/membership/",
+  "supabaseUrl": "https://xougqdomkoisrxdnagcj.supabase.co",
+  "defaultReturnPath": "/Inquirer/4/",
+  "sharePath": "/join/",
+  "modalTitle": "Join Castalia",
+  "modalLead": "Create a free account to preview Volume IV galleys, faculty essays, and member resources. Family and friends welcome — start with Google or a magic link to your email.",
+  "supabaseAnonKey": null,
+  "emailMagicLinkEnabled": false
+}

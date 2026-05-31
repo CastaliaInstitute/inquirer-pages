@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-hidden="true">
+  <rect fill="#FFFEF9" width="800" height="450"/>
+  <g fill="none" stroke="#2C5F7C" stroke-width="3.5" stroke-linecap="round">
+    <path d="M400 100 A 120 120 0 1 1 399 99"/>
+    <path d="M520 225 L620 225" marker-end="url(#ah)"/>
+    <path d="M400 340 A 120 120 0 1 1 401 341"/>
+    <path d="M280 225 L180 225" marker-end="url(#ah)"/>
+    <circle cx="400" cy="225" r="14" fill="#2C5F7C" stroke="none"/>
+  </g>
+  <defs>
+    <marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 z" fill="#2C5F7C"/>
+    </marker>
+  </defs>
+</svg>

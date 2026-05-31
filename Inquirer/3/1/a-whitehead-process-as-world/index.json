@@ -1,0 +1,45 @@
+{
+  "title": "Process as World",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Alfred North Whitehead’s process metaphysics as a world model in flux: events rather than objects as the primitives of reality.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 1,
+  "slug": "a-whitehead-process-as-world",
+  "date_published": "2026-05-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Whitehead, A",
+      "year": "1929",
+      "raw": "Whitehead, A. N. (1929). Process and Reality. Macmillan.",
+      "title": "Whitehead, A. N. (1929). Process and Reality. Macmillan."
+    },
+    {
+      "author": "Castalia Institute",
+      "year": "2026",
+      "raw": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute.",
+      "title": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    },
+    {
+      "author": "Castalia Platform",
+      "year": "2026",
+      "raw": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform.",
+      "title": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform."
+    },
+    {
+      "author": "Kitcher, P",
+      "year": "1993",
+      "raw": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press.",
+      "title": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press."
+    }
+  ]
+}

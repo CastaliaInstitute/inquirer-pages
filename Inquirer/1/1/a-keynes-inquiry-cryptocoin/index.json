@@ -1,0 +1,51 @@
+{
+  "title": "Crypto, the Institute, and the Potential of an Inquiry Cryptocoin",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction The emergence of cryptocurrencies has been a defining moment in the evolution of modern financial systems. Since the inception of Bitcoin in 2009, the world has witnessed",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-keynes-inquiry-cryptocoin",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Keynes, J",
+      "year": "1936",
+      "raw": "Keynes, J. M. (1936). The General Theory of Employment, Interest and Money. Macmillan.",
+      "title": "Keynes, J. M. (1936). The General Theory of Employment, Interest and Money. Macmillan."
+    },
+    {
+      "author": "Nakamoto, S",
+      "year": "2008",
+      "raw": "Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System. bitcoin.org.",
+      "title": "Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System. bitcoin.org."
+    },
+    {
+      "author": "Auer, R",
+      "year": "2023",
+      "raw": "Auer, R., Cornelli, G., & Frost, J. (2023). Rise of the central bank digital currencies: drivers, approaches and technologies. BIS Working Papers No 880.",
+      "title": "Auer, R., Cornelli, G., & Frost, J. (2023). Rise of the central bank digital currencies: drivers, approaches and technologies. BIS Working Papers No 880."
+    },
+    {
+      "author": "Brunnermeier, M",
+      "year": "2016",
+      "raw": "Brunnermeier, M. K., James, H., & Landau, J.-P. (2016). The Euro and the Battle of Ideas. Princeton University Press.",
+      "title": "Brunnermeier, M. K., James, H., & Landau, J.-P. (2016). The Euro and the Battle of Ideas. Princeton University Press."
+    },
+    {
+      "author": "Yermack, D",
+      "year": "2015",
+      "raw": "Yermack, D. (2015). Is Bitcoin a real currency? An economic appraisal. In Handbook of Digital Currency (pp. 31–43). Elsevier.",
+      "title": "Yermack, D. (2015). Is Bitcoin a real currency? An economic appraisal. In Handbook of Digital Currency (pp. 31–43). Elsevier."
+    },
+    {
+      "author": "Bordo, M",
+      "year": "1987",
+      "raw": "Bordo, M. D., & Redish, A. (1987). Why did the Bank of Canada emerge in 1935? Canadian Journal of Economics, 20(2), 303–323.",
+      "title": "Bordo, M. D., & Redish, A. (1987). Why did the Bank of Canada emerge in 1935? Canadian Journal of Economics, 20(2), 303–323."
+    }
+  ]
+}

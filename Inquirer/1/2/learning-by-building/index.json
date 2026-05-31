@@ -1,0 +1,51 @@
+{
+  "title": "Learning by Building",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "learning-by-building",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Papert, S",
+      "year": "1980",
+      "raw": "Papert, S. (1980). Mindstorms: Children, Computers, and Powerful Ideas. Basic Books.",
+      "title": "Papert, S. (1980). Mindstorms: Children, Computers, and Powerful Ideas. Basic Books."
+    },
+    {
+      "author": "Kolb, D",
+      "year": "1984",
+      "raw": "Kolb, D. A. (1984). Experiential Learning: Experience as the Source of Learning and Development. Prentice-Hall.",
+      "title": "Kolb, D. A. (1984). Experiential Learning: Experience as the Source of Learning and Development. Prentice-Hall."
+    },
+    {
+      "author": "Schön, D",
+      "year": "1983",
+      "raw": "Schön, D. A. (1983). The Reflective Practitioner: How Professionals Think in Action. Basic Books.",
+      "title": "Schön, D. A. (1983). The Reflective Practitioner: How Professionals Think in Action. Basic Books."
+    },
+    {
+      "author": "Resnick, M",
+      "year": "2009",
+      "raw": "Resnick, M., et al. (2009). Scratch: Programming for all. Communications of the ACM, 52(11), 60–67.",
+      "title": "Resnick, M., et al. (2009). Scratch: Programming for all. Communications of the ACM, 52(11), 60–67."
+    },
+    {
+      "author": "Dewey, J",
+      "year": "1938",
+      "raw": "Dewey, J. (1938). Experience and Education. Macmillan.",
+      "title": "Dewey, J. (1938). Experience and Education. Macmillan."
+    },
+    {
+      "author": "Vygotsky, L",
+      "year": "1978",
+      "raw": "Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological Processes. Harvard University Press.",
+      "title": "Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological Processes. Harvard University Press."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "The Living Library",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Prologue *I, the Custodian of Inquiry, open this article on The Living Library to orient our readers to the questions ahead.* *May these reflections prepare your discernment for the inquiry that ...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "the-living-library",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Borges, J",
+      "year": "1941",
+      "raw": "Borges, J. L. (1941). The Library of Babel. Sur.",
+      "title": "Borges, J. L. (1941). The Library of Babel. Sur."
+    },
+    {
+      "author": "Bush, V",
+      "year": "1945",
+      "raw": "Bush, V. (1945). As We May Think. The Atlantic.",
+      "title": "Bush, V. (1945). As We May Think. The Atlantic."
+    },
+    {
+      "author": "Borgman, C",
+      "year": "2015",
+      "raw": "Borgman, C. L. (2015). Big Data, Little Data, No Data: Scholarship in the Networked World. MIT Press.",
+      "title": "Borgman, C. L. (2015). Big Data, Little Data, No Data: Scholarship in the Networked World. MIT Press."
+    },
+    {
+      "author": "Nardi, B",
+      "year": "1999",
+      "raw": "Nardi, B. A., & O'Day, V. L. (1999). Information Ecologies: Using Technology with Heart. MIT Press.",
+      "title": "Nardi, B. A., & O'Day, V. L. (1999). Information Ecologies: Using Technology with Heart. MIT Press."
+    },
+    {
+      "author": "Jacobs, J",
+      "year": "1961",
+      "raw": "Jacobs, J. (1961). The Death and Life of Great American Cities. Random House.",
+      "title": "Jacobs, J. (1961). The Death and Life of Great American Cities. Random House."
+    },
+    {
+      "author": "Manguel, A",
+      "year": "2006",
+      "raw": "Manguel, A. (2006). The Library at Night. Yale University Press.",
+      "title": "Manguel, A. (2006). The Library at Night. Yale University Press."
+    }
+  ]
+}

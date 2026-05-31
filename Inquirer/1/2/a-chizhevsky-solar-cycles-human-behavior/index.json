@@ -1,0 +1,51 @@
+{
+  "title": "Solar Cycles and Human Behavior",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "An examination of heliobiology, the relationship between solar activity and human behavior, with attention to statistical methods and modern data skepticism.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "a-chizhevsky-solar-cycles-human-behavior",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Chizhevsky, A",
+      "year": "1936",
+      "raw": "Chizhevsky, A. L. (1936). Les épisodes de l'activité solaire et de l'organisme humain. Gauthier-Villars.",
+      "title": "Chizhevsky, A. L. (1936). Les épisodes de l'activité solaire et de l'organisme humain. Gauthier-Villars."
+    },
+    {
+      "author": "Eddy, J",
+      "year": "1976",
+      "raw": "Eddy, J. A. (1976). The Maunder Minimum. Science, 192(4245), 1189–1202.",
+      "title": "Eddy, J. A. (1976). The Maunder Minimum. Science, 192(4245), 1189–1202."
+    },
+    {
+      "author": "Hathaway, D",
+      "year": "2015",
+      "raw": "Hathaway, D. H. (2015). The solar cycle. Living Reviews in Solar Physics, 12(1), 4.",
+      "title": "Hathaway, D. H. (2015). The solar cycle. Living Reviews in Solar Physics, 12(1), 4."
+    },
+    {
+      "author": "Stetson, H",
+      "year": "1937",
+      "raw": "Stetson, H. T. (1937). Sunspots and Their Effects. McGraw-Hill.",
+      "title": "Stetson, H. T. (1937). Sunspots and Their Effects. McGraw-Hill."
+    },
+    {
+      "author": "Haigh, J",
+      "year": "2007",
+      "raw": "Haigh, J. D. (2007). The Sun and the Earth's climate. Living Reviews in Solar Physics, 4(2), 2.",
+      "title": "Haigh, J. D. (2007). The Sun and the Earth's climate. Living Reviews in Solar Physics, 4(2), 2."
+    },
+    {
+      "author": "National Research Council",
+      "year": "2013",
+      "raw": "National Research Council. (2013). The Effects of Solar Variability on Earth's Climate. National Academies Press.",
+      "title": "National Research Council. (2013). The Effects of Solar Variability on Earth's Climate. National Academies Press."
+    }
+  ]
+}

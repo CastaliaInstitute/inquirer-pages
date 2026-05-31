@@ -1,0 +1,78 @@
+{
+  "note": "Cloudflare Access should protect future issue paths (public noindex teasers until publication) and member-only volume galleys. Published issues/volumes are omitted.",
+  "generatedAt": "2026-05-31T22:15:40.686Z",
+  "futureIssues": [
+    {
+      "volume": 3,
+      "issue": 2,
+      "publicationDate": "2026-06-01",
+      "protectedUntil": "2026-06-01",
+      "theme": "Hidden State",
+      "cloudflareAccessPaths": [
+        "/Inquirer/3/2/*",
+        "/Inquirer/pdfs/3/2/*"
+      ]
+    },
+    {
+      "volume": 3,
+      "issue": 3,
+      "publicationDate": "2026-07-01",
+      "protectedUntil": "2026-07-01",
+      "theme": "Growing a Mind",
+      "cloudflareAccessPaths": [
+        "/Inquirer/3/3/*",
+        "/Inquirer/pdfs/3/3/*"
+      ]
+    },
+    {
+      "volume": 4,
+      "issue": 1,
+      "publicationDate": "2026-08-01",
+      "protectedUntil": "2026-08-01",
+      "theme": "Babel",
+      "cloudflareAccessPaths": [
+        "/Inquirer/4/1/*",
+        "/Inquirer/pdfs/4/1/*"
+      ]
+    },
+    {
+      "volume": 4,
+      "issue": 2,
+      "publicationDate": "2026-09-01",
+      "protectedUntil": "2026-09-01",
+      "theme": "Discernment",
+      "cloudflareAccessPaths": [
+        "/Inquirer/4/2/*",
+        "/Inquirer/pdfs/4/2/*"
+      ]
+    },
+    {
+      "volume": 4,
+      "issue": 3,
+      "publicationDate": "2026-10-01",
+      "protectedUntil": "2026-10-01",
+      "theme": "Jerusalem",
+      "cloudflareAccessPaths": [
+        "/Inquirer/4/3/*",
+        "/Inquirer/pdfs/4/3/*"
+      ]
+    }
+  ],
+  "memberOnlyVolumes": [
+    {
+      "volume": 4,
+      "volumeTitle": "Magnifica Humanitas",
+      "publicationDate": "2026-08-01",
+      "protectedUntil": "2026-08-01",
+      "memberOnly": true,
+      "cloudflareAccessPaths": [
+        "/Inquirer/4/index.html",
+        "/Inquirer/4/inquirer-volume-4.pdf",
+        "/Inquirer/4/inquirer-volume-4.html",
+        "/Inquirer/4/magnifica-humanitas-volume-4.epub",
+        "/Inquirer/4/sources/*",
+        "/Inquirer/4/audiobook/*"
+      ]
+    }
+  ]
+}

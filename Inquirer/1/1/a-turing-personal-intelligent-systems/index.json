@@ -1,0 +1,51 @@
+{
+  "title": "Personal Intelligent Systems: Developing Local Learning Companions",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Introduction The convergence of artificial intelligence and personalized education has given rise to a new class of systems known as personal intelligent systems. These systems have ev...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 1,
+  "slug": "a-turing-personal-intelligent-systems",
+  "date_published": "2025-11-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Turing, A",
+      "year": "1950",
+      "raw": "Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433–460.",
+      "title": "Turing, A. M. (1950). Computing Machinery and Intelligence. Mind, 59(236), 433–460."
+    },
+    {
+      "author": "Russell, S",
+      "year": "2020",
+      "raw": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.",
+      "title": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson."
+    },
+    {
+      "author": "Weizenbaum, J",
+      "year": "1976",
+      "raw": "Weizenbaum, J. (1976). Computer Power and Human Reason: From Judgment to Calculation. W. H. Freeman.",
+      "title": "Weizenbaum, J. (1976). Computer Power and Human Reason: From Judgment to Calculation. W. H. Freeman."
+    },
+    {
+      "author": "Suchman, L",
+      "year": "1987",
+      "raw": "Suchman, L. A. (1987). Plans and Situated Actions: The Problem of Human-Machine Communication. Cambridge University Press.",
+      "title": "Suchman, L. A. (1987). Plans and Situated Actions: The Problem of Human-Machine Communication. Cambridge University Press."
+    },
+    {
+      "author": "Winner, L",
+      "year": "1980",
+      "raw": "Winner, L. (1980). Do Artifacts Have Politics? Daedalus, 109(1), 121–136.",
+      "title": "Winner, L. (1980). Do Artifacts Have Politics? Daedalus, 109(1), 121–136."
+    },
+    {
+      "author": "Floridi, L",
+      "year": "2019",
+      "raw": "Floridi, L., & Cowls, J. (2019). A Unified Framework of Five Principles for AI in Society. Harvard Data Science Review, 1(1).",
+      "title": "Floridi, L., & Cowls, J. (2019). A Unified Framework of Five Principles for AI in Society. Harvard Data Science Review, 1(1)."
+    }
+  ]
+}

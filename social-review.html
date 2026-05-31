@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social posts — The Inquirer (review)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Georgia, serif; margin: 0; padding: 1.5rem; background: #f5f5f5; color: #1a1a2e; }
+    h1 { margin: 0 0 1rem; font-size: 1.5rem; }
+    .intro { margin-bottom: 1.5rem; color: #555; font-size: 0.95rem; }
+    .posts { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+    .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; }
+    .card-image { width: 100%; aspect-ratio: 1200/630; object-fit: cover; background: #1a1a2e; }
+    .card-body { padding: 1rem; }
+    .card-title { font-weight: bold; margin: 0 0 0.5rem; font-size: 1rem; }
+    .card-copy { font-size: 0.9rem; color: #333; line-height: 1.4; margin: 0 0 0.5rem; white-space: pre-wrap; word-break: break-word; }
+    .card-hashtags { font-size: 0.85rem; color: #6b8cae; margin: 0 0 0.5rem; }
+    .card-link { font-size: 0.85rem; }
+    .card-link a { color: #1a5fb4; }
+  </style>
+</head>
+<body>
+  <h1>Social media posts — review before publishing</h1>
+  <p class="intro">Generated for each article: image, copy, and hashtags. Review and edit as needed before posting.</p>
+  <div class="posts" id="posts"></div>
+  <script>
+    fetch('./social-posts.json')
+      .then(r => r.json())
+      .then(posts => {
+        const el = document.getElementById('posts');
+        el.innerHTML = posts.map(p => {
+          const hashtagStr = (p.hashtags || []).join(' ');
+          const imgSrc = p.imagePath || p.imageUrl || '';
+          return '<div class="card">' +
+            '<img class="card-image" src="' + imgSrc + '" alt="">' +
+            '<div class="card-body">' +
+              '<div class="card-title">' + escapeHtml(p.title) + '</div>' +
+              '<div class="card-copy">' + escapeHtml(p.copy) + '</div>' +
+              '<div class="card-hashtags">' + escapeHtml(hashtagStr) + '</div>' +
+              '<div class="card-link"><a href="' + escapeHtml(p.articleUrl) + '" target="_blank" rel="noopener">Article →</a></div>' +
+            '</div></div>';
+        }).join('');
+      })
+      .catch(e => { document.getElementById('posts').innerHTML = '<p>Could not load social-posts.json: ' + e.message + '</p>'; });
+    function escapeHtml(s) {
+      if (s == null) return '';
+      var div = document.createElement('div');
+      div.textContent = s;
+      return div.innerHTML;
+    }
+  </script>
+</body>
+</html>

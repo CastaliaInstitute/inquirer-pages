@@ -1,0 +1,187 @@
+.castalia-auth-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.castalia-auth-modal[hidden] {
+  display: none;
+}
+
+.castalia-auth-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 14, 12, 0.55);
+}
+
+.castalia-auth-modal__panel {
+  position: relative;
+  width: min(420px, 100%);
+  max-height: min(90vh, 640px);
+  overflow: auto;
+  background: #faf8f3;
+  color: #171412;
+  border-radius: 4px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+  padding: 1.5rem 1.5rem 1.25rem;
+  font-family: Georgia, serif;
+}
+
+.castalia-auth-modal__close {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.75rem;
+  border: 0;
+  background: transparent;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #666;
+}
+
+.castalia-auth-modal__kicker {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a7350;
+  margin: 0 0 0.35rem;
+}
+
+.castalia-auth-modal__title {
+  font-size: 1.55rem;
+  line-height: 1.15;
+  margin: 0 0 0.65rem;
+}
+
+.castalia-auth-modal__lead {
+  margin: 0 0 1.15rem;
+  color: #444;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.castalia-auth-modal__error,
+.castalia-auth-modal__success {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 3px;
+  font-size: 0.92rem;
+}
+
+.castalia-auth-modal__error {
+  background: #fdecea;
+  color: #8f1d18;
+  border-left: 3px solid #8f1d18;
+}
+
+.castalia-auth-modal__success {
+  background: #eef6ee;
+  color: #2f5d3a;
+  border-left: 3px solid #55735b;
+}
+
+.castalia-auth-modal__google,
+.castalia-auth-modal__submit,
+.castalia-join-trigger,
+.future-teaser__button[data-castalia-join],
+.future-issue__button[data-castalia-join],
+.vol4-gate__button[data-castalia-join] {
+  cursor: pointer;
+}
+
+.castalia-auth-modal__google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background: #fff;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.88rem;
+}
+
+.castalia-auth-modal__google:hover {
+  background: #f5f5f5;
+}
+
+.castalia-auth-modal__divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  color: #777;
+  font-size: 0.82rem;
+}
+
+.castalia-auth-modal__divider::before,
+.castalia-auth-modal__divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.castalia-auth-modal__label {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  margin-bottom: 0.35rem;
+  color: #555;
+}
+
+.castalia-auth-modal__email {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.castalia-auth-modal__submit {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 3px;
+  background: #171412;
+  color: #f8f4ea;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.88rem;
+}
+
+.castalia-auth-modal__submit:hover {
+  background: #2a2622;
+}
+
+.castalia-auth-modal__submit:disabled,
+.castalia-auth-modal__google:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.castalia-auth-modal__footer {
+  margin-top: 1rem;
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.castalia-auth-modal__footer a {
+  color: #0066cc;
+}
+
+button.future-teaser__button,
+button.future-issue__button,
+button.vol4-gate__button {
+  border: 0;
+  font: inherit;
+}

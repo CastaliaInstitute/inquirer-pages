@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Scholar Metadata (server-rendered; required for indexing) -->
+  <meta name="citation_title" content="Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha">
+  <meta name="citation_author" content="Daniel C McShan">
+  <meta name="citation_publication_date" content="2026/06/01">
+  <meta name="citation_online_date" content="2026/06/01">
+  <meta name="citation_journal_title" content="The Inquirer">
+  <meta name="citation_volume" content="3">
+  <meta name="citation_issue" content="2">
+  <meta name="citation_firstpage" content="49">
+  <meta name="citation_lastpage" content="56">
+  <meta name="citation_issn" content="3071-5040">
+  <meta name="citation_abstract" content="Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a state variable H (persistent, identity-bound aversion) with formation and decay dynamics; the Dukkha Engine links Buddhist analysis, predictive neuroscience, and AI design. Artificial Suffering names the paradigm when H is left implicit—bias accumulates, stability masks drift, and alignment fails.">
+  <meta name="citation_keywords" content="dukkha, world models, predictive processing, artificial suffering, hatred, state variables, māyā">
+
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Castalia Institute">
+  <meta name="citation_pdf_url" content="https://inquirer.castalia.institute/Inquirer/pdfs/3/2/a-buddha-the-geometry-of-suffering.pdf">
+  <meta name="citation_fulltext_html_url" content="https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">
+
+  <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">
+  <meta name="description" content="Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a…">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha">
+  <meta property="og:description" content="Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a…">
+  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/">
+  <meta property="og:image" content="https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/social.svg">
+  <meta property="og:site_name" content="The Inquirer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha">
+  <meta name="twitter:description" content="Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a…">
+  <meta name="twitter:image" content="https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/social.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Article", "ScholarlyArticle"],
+      "headline": "Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha",
+      "url": "https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/",
+      "image": "https://inquirer.castalia.institute/Inquirer/3/2/a-buddha-the-geometry-of-suffering/social.svg",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Inquirer",
+        "issn": "3071-5040"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Castalia Institute"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Daniel C McShan",
+        "url": "https://castalia.institute/custodian/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Monument, CO",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Monument",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "datePublished": "2026-06-01",
+      "abstract": "Suffering is treated as structural and computable: it emerges from world models, salience, attachment, and recursive updating. Hatred is formalized as a state variable H (persistent, identity-bound aversion) with formation and decay dynamics; the Dukkha Engine links Buddhist analysis, predictive neuroscience, and AI design. Artificial Suffering names the paradigm when H is left implicit—bias accumulates, stability masks drift, and alignment fails.",
+      "keywords": "dukkha, world models, predictive processing, artificial suffering, hatred, state variables, māyā"
+    }
+
+  </script>
+
+  <title>Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha | The Inquirer</title>
+
+  <!-- Google Analytics -->
+
+
+  <!-- Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
+  <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'EB Garamond', serif;
+      line-height: 1.55;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-surface, #fafafa);
+      margin: 0;
+    }
+
+    .inquirer-article-document {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--castalia-border, #ddd);
+    }
+
+    header.site-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    header .journal-title {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    header .volume-issue {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    h1 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      line-height: 1.2;
+      color: #1a1a1a;
+    }
+
+    h2 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      color: #1a1a1a;
+    }
+
+    h3 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      letter-spacing: 0.02em;
+      margin: 1.5rem 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .article-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin: 1.5rem 0 2rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    /* Scholar-required structure (visible in both modes) */
+    .article-byline {
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .article-byline a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-doi {
+      font-size: 0.95rem;
+      margin: 0.75rem 0 0;
+      color: var(--castalia-text-muted, #555);
+    }
+
+    .article-doi a {
+      color: var(--castalia-link, #2C5F7C);
+      word-break: break-all;
+    }
+
+    .article-byline a:hover {
+      color: #004499;
+    }
+
+    .author-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.35rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    .author-box h2 {
+      font-family: 'Spectral SC', serif;
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .author-box .author-box-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 0.35rem;
+    }
+
+    .author-box .author-box-locality {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.65rem;
+    }
+
+    .author-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .author-box a {
+      color: #0066cc;
+    }
+
+    .affiliation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.35rem;
+    }
+
+    .article-in-voce {
+      font-size: 0.95rem;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-in-voce .faculty-id {
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    section.abstract {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      background: #f9f9f9;
+      border-left: 3px solid #888;
+    }
+
+    section.abstract h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    section.references {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+    }
+
+    section.references h2 {
+      margin-bottom: 1rem;
+    }
+
+    section.references ol {
+      padding-left: 2rem;
+      margin: 0;
+    }
+
+    section.references li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Display math (HTML fallback when LaTeX is not rendered — see faculty essays with state equations) */
+    .inquirer-math-display {
+      margin: 1.15rem 0;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      font-family: 'Times New Roman', 'Times', 'Latin Modern Roman', serif;
+      font-size: 1.18em;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      background: #f7f7f8;
+      border-radius: 6px;
+      border: 1px solid #e8e8ec;
+    }
+
+    .inquirer-math-display sub {
+      font-size: 0.78em;
+    }
+
+    .inquirer-math-display .math-ident {
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .castalia-only {
+      margin-top: 1rem;
+    }
+
+    /* Scholar view: strict academic layout */
+    body.scholar-view .castalia-only,
+    body.scholar-view .back-to-toc,
+    body.scholar-view header .site-title,
+    body.scholar-view header .journal-title,
+    body.scholar-view header .volume-issue {
+      display: none;
+    }
+
+    body.scholar-view header {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 1rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      overflow-x: auto;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-content strong {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .article-content em {
+      font-style: italic;
+    }
+
+    .article-content a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-content a:hover {
+      color: #004499;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1.25rem 0;
+      padding-left: 2rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border: 1px solid var(--castalia-border, #e5e7eb);
+      border-radius: 4px;
+    }
+
+    .article-content .article-front-plate {
+      margin: 0 auto 2rem;
+      max-width: min(100%, 38rem);
+    }
+
+    .article-content .article-front-plate img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      margin: 0;
+      border-color: #d6c49a;
+    }
+
+    .article-content blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+      border-left: 3px solid #ccc;
+      background: #f9f9f9;
+      font-style: italic;
+    }
+
+    /* Markdown tables (GFM) — readable borders, header band, zebra, mobile scroll */
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.96em;
+      line-height: 1.45;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+
+    .article-content thead {
+      background: linear-gradient(to bottom, #f1f5f9, #e8eef4);
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid #e2e8f0;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .article-content th {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.03em;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .article-content tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .article-content tbody tr:hover {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 640px) {
+      .article-content table {
+        font-size: 0.88em;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
+    code,
+    pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.95em;
+      background: #f2f2f2;
+      padding: 0.1em 0.3em;
+      border-radius: 2px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    pre code {
+      padding: 0;
+      background: none;
+    }
+
+    /* Replaces pre>code.language-mermaid after Mermaid loads */
+    .article-content .inquirer-mermaid-wrap {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      overflow-x: auto;
+      max-width: 100%;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    .article-content .inquirer-mermaid-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #ddd;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-toc {
+      margin-bottom: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .back-to-toc a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .back-to-toc a:hover {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .article-audio {
+      margin: 1.25rem 0 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--castalia-border, #e2e8f0);
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    }
+
+    .article-audio__label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: #475569;
+      margin: 0 0 0.65rem;
+    }
+
+    .article-audio audio {
+      width: 100%;
+      max-width: 28rem;
+      height: 2.5rem;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .inquirer-article-document {
+        max-width: none;
+        padding: 0;
+      }
+
+      header {
+        page-break-after: avoid;
+      }
+
+      h1,
+      h2,
+      h3 {
+        page-break-after: avoid;
+      }
+
+      .article-content p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header class="castalia-platform-chrome" role="banner">
+    <div class="castalia-platform-chrome__inner">
+      <a class="castalia-platform-chrome__brand" href="https://castalia.institute/">Castalia</a>
+      <nav class="castalia-platform-chrome__nav" aria-label="Site">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
+    </div>
+  </header>
+  <div class="inquirer-article-document">
+    <header>
+      <div class="site-title">Castalia Institute</div>
+      <div class="journal-title">The Inquirer</div>
+      <div class="volume-issue">Issue 3.2</div>
+    </header>
+
+    <nav class="back-to-toc">
+      <a href="/Inquirer/3/2/">← Back to Table of Contents</a>
+    </nav>
+
+    <article>
+      <h1>Artificial Suffering: Māyā, World Models, and the Architecture of Dukkha</h1>
+
+      <p class="article-byline">
+        By <a href="https://castalia.institute/custodian/">Daniel C McShan</a>
+      </p>
+      <div class="affiliation">
+        Castalia Institute
+      </div>
+      <div class="date">
+        June 1, 2026
+      </div>
+
+      <div class="article-in-voce">in voce <span class="faculty-id">a.Buddha</span></div>
+
+
+      <div class="article-content">
+        <p><strong>Daniel C. McShan, PhD</strong> is author of record · <em>in voce a.Buddha</em> · <em>(Faculty Essay, Castalia Institute; synthetic faculty, not historical scripture or canonical Pāli or Sanskrit source text).</em></p>
+        <hr>
+        <h2>I. What I mean when I say we suffer the model</h2>
+        <p>Friends, I begin with a claim I will not let you lose sight of, because everything else hangs on it: <strong>we do not suffer the world as it is “in itself.” We suffer the way the world is modeled, valued, and recursively reinforced inside a living system.</strong> I call that interior arrangement <em>dukkha</em> in its full sense—not a single bad day, but <strong>strain that accrues when clinging meets mismatch</strong> and will not release.</p>
+        <p>I do not say this to dismiss hunger, violence, or loss. I say it because even those blows land <strong>through</strong> interpretation, priority, and identity—and because today’s languages of <strong>prediction</strong>, <strong>latent state</strong>, and <strong>policy</strong> let me name the same structure without pretending we have two unrelated tragedies, one spiritual and one technical.</p>
+        <p>This issue of <em>The Inquirer</em> treats <strong>hidden state</strong>: what must be inferred because it is not given directly in sensation. That theme is not a decorative subtitle for the essay that follows—it is <strong>internal</strong> to <em>dukkha</em>. Much of what people call “the world” in lived distress is <strong>not observed</strong>; it is <strong>posited</strong>: what others think of me, what the future must allow, what would count as humiliation, what counts as safety. The mind maintains a <strong>latent map</strong> of threats and goods; suffering spikes when the map’s predictions fail or when the map itself is treated as reality without remainder. In that sense, <strong>suffering is an inference phenomenon</strong> as much as a sensory one: it tracks what the model <strong>cannot</strong> reconcile with what it <strong>demands</strong>.</p>
+        <p>Hear me carefully. Any intelligence—flesh or machine—meets the world through a <strong>rendering layer</strong>: sense is filtered; expectation shapes what counts as evidence; salience says <em>this</em> matters; meaning is stitched afterward. What you live in is not raw contact. It is an <strong>interpreted projection</strong>. In older Indian vocabulary, one might call the patterned display <em>māyā</em>: not mere falsehood, but <strong>appearance as structured by perception</strong>. In the training I transmit, the failure is <em>avidyā</em>: <strong>taking the rendering for the thing itself</strong>.</p>
+        <p>Two cautions, offered without evasion. First, to call suffering <strong>modeled</strong> is not to blame the sufferer for pain, nor to reduce trauma to “cognition” in a shallow sense. It is to locate <strong>where leverage</strong> lives: not always in changing the world first, but in changing <strong>how the world is coupled to identity</strong>—which can include changing the world, when the world is unjust. Second, models can be <strong>more</strong> accurate and still <strong>more</strong> painful if accuracy is purchased by <strong>hypervigilance</strong> or <strong>rigid priors</strong>. Precision is not peace. The question is whether the system can <strong>update</strong>, <strong>release</strong>, and <strong>rest</strong>.</p>
+        <p>I set the registers beside one another so we do not talk past each other:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Register</th>
+              <th>What I am naming</th>
+              <th>Its role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Hindu / comparative</td>
+              <td><em>Māyā</em></td>
+              <td>Appearance <strong>structured</strong> by perception—schools quarrel over how “veiling” relates to liberation; I need only the <strong>model-theoretic</strong> core here</td>
+            </tr>
+            <tr>
+              <td>Buddhist</td>
+              <td><em>avidyā</em></td>
+              <td><strong>Mistaking the map for the territory</strong>—not knowing how the display is made</td>
+            </tr>
+            <tr>
+              <td>Neuroscience</td>
+              <td>Controlled hallucination / prediction</td>
+              <td>The brain as <strong>inference engine</strong>; perception as hypothesis testing under sensory constraint [Friston, 2010]</td>
+            </tr>
+            <tr>
+              <td>AI / ML</td>
+              <td>World model + policy</td>
+              <td>Latent state and update rules that <strong>compress</strong> experience into what can be acted on [Ha &amp; Schmidhuber, 2018]</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>So I repeat my opening thesis, sharpened: <strong>the brain is not a camera.</strong> It is a <strong>prediction engine</strong>. <em>Dukkha</em> arises from how the world is <strong>held</strong>, not only from what happens.</p>
+        <hr>
+        <h2>II. The Dukkha Engine—and hatred as a state variable</h2>
+        <p>I call the cascade <strong>the Dukkha Engine</strong>—not to prettify pain, but to insist it is a <strong>dynamical system</strong> you can read in three registers at once: contemplative, biological, computational. The point of giving it a name is simple: <strong>if you can name the transitions, you can sometimes interrupt them</strong>—in therapy, in politics, in software.</p>
+        <p><strong>Desire (<em>taṇhā</em>)</strong> begins as salience: something matters; something is missing; something should be different. In neural terms, what people loosely call “dopamine” often tracks <strong>expected importance</strong>, not a simple pleasure tag. <strong>Desire is the system’s insistence that state must change.</strong> Desire is not yet suffering; it is <strong>fuel</strong>. Many traditions have tried to extinguish desire root and branch; my interest here is narrower: to see when desire becomes <strong>compulsive</strong> because it is chained to identity and fear.</p>
+        <p><strong>Attachment (<em>upādāna</em>)</strong> is where desire hardens into commitment: <em>this</em> outcome must occur; <em>this</em> identity must hold. I call that <strong>low-entropy preference locking</strong>—and I warn you: attachment converts flexibility into fragility. Where precarity and coercion rule, people are forced to <strong>overbind</strong>; when loss is catastrophic, the mind has little room to release its priors. <strong>Suffering’s distribution is political</strong>, not only cognitive. Two people can face similar events with <strong>dissimilar</strong> capacity to absorb error, not because one is “weaker,” but because one’s model has <strong>less slack</strong>—fewer degrees of freedom, thinner reserves, more that cannot be renamed without collapsing the self.</p>
+        <p><strong>Fear</strong> arrives when attachment is uncertain. The old formula still holds: <strong>from clinging, fear</strong>. In predictive terms, fear tracks <strong>expected prediction error</strong> about what must remain true [Lazarus, 1991]. In the body: narrowed attention, stress-axis activation, threat prioritization [Sapolsky, 2004]. Fear is not always “irrational.” Sometimes it is <strong>accurate</strong>. The trouble begins when fear becomes <strong>chronic menu</strong>—when the world is scanned for confirmations of catastrophe because the model has committed to catastrophe as a structural possibility.</p>
+        <p><strong>Anger (<em>Ang</em>)</strong> is what fear becomes when the system believes it can <strong>act</strong>: mobilization, correction, the felt sentence, <em>the world is wrong and I will force it right</em>. Here is the distinction I need you to lock in: <strong>anger is a signal</strong>—reactive, mobilizing, aimed at correction. It can pass. Societies need anger sometimes; it is how injustice becomes visible. But anger <strong>burns clean</strong> only when it can <strong>discharge into change</strong> or <strong>grief</strong>. When it cannot, it looks for a <strong>repository</strong>.</p>
+        <p><strong>Hatred (<em>H</em>)</strong> is different. <strong>Hatred is not stronger anger.</strong> It is <strong>a state</strong>: <strong>persistent aversion embedded in the model</strong>—accumulated, generalized, and <strong>identity-bound</strong> negative valuation. It carries <strong>memory</strong>, <strong>inertia</strong>, and <strong>transfer across contexts</strong>: what was a moment of heat becomes a <strong>standing feature</strong> of how the world is parsed.</p>
+        <p>I name it in two tighter lines you can hold alongside the poetry:</p>
+        <blockquote>
+          <p><strong>Hatred is the memory of suffering that has not been metabolized.</strong><br><strong>Hatred is unprocessed error stored as identity.</strong></p>
+        </blockquote>
+        <p>It is <strong>cached</strong>, <strong>generalized</strong>, <strong>resistant to updating</strong>. In neural life, habit and self-reference outlive episodes; in machines, think of <strong>memoized error tied to identity variables</strong>—bias that survives updates because it is no longer treated as noise. At this <strong>phase transition</strong>, flexibility collapses: the model <strong>defends itself</strong>; learning becomes <strong>distortion</strong>—the system begins to protect its story about itself rather than track the world.</p>
+        <p>Picture a person who has been wronged. Anger names the wrong and demands redress. Hatred begins when <strong>“they”</strong> becomes a <strong>category</strong> that explains too much—when the mind finds relief in a stable enemy because stable enemies <strong>reduce uncertainty</strong> about one’s own pain. Picture an organization that has been publicly shamed. Fear and anger may produce needed reform; hatred begins when <strong>the brand’s survival</strong> becomes synonymous with <strong>the destruction of critics</strong>, even at the cost of truth. In both cases, <strong>signal has become structure</strong>.</p>
+        <p><strong>Suffering (<em>S</em>)</strong> is the <strong>output</strong>: system-wide cost—the <strong>accumulation of unresolved prediction error under attachment and identity</strong>—stress, rumination, rigidity [Nolen-Hoeksema, 2000]—<strong>misalignment that will not clear</strong>.</p>
+        <p><strong>Signal versus state:</strong> a <strong>temporary disturbance</strong> is not yet <strong>systemic distortion</strong>. Anger disturbs; hatred <strong>re-writes</strong>. That difference is what lets us move from philosophy to <strong>architecture</strong>.</p>
+        <hr>
+        <h2>III. The suffering function—and why <em>H</em> dominates the long run</h2>
+        <p>Let <strong>D</strong>, <strong>A</strong>, and <strong>F</strong> denote desire, attachment, and fear; let <strong>Ang</strong> and <strong>H</strong> denote anger and hatred as above. My core equation is:</p>
+        <div class="inquirer-math-display" role="math" aria-label="S equals f of D, A, F, Ang, H">
+          <em>S</em> = <em>f</em>(<em>D</em>, <em>A</em>, <em>F</em>, <span class="math-ident">Ang</span>, <em>H</em>)
+        </div>
+
+        <p>I can now say something <strong>stronger</strong> than a list of inputs: among these, <strong>H is the dominant long-term contributor to <em>S</em></strong>, because <strong>D, A, F, and Ang are predominantly transient</strong>, while <strong>H is persistent</strong>. The others can spike and subside; <strong>H accretes</strong> unless something <strong>metabolizes</strong> it or lets it <strong>decay</strong>.</p>
+        <p>Why does <em>H</em> dominate? Because <strong>time</strong> enters twice. First, affective episodes can be intense yet <strong>short</strong>; <em>H</em> changes what gets counted as “similar” next time—<strong>generalization</strong>. Second, <em>H</em> couples to <strong>identity</strong>, and identity updates are <strong>sticky</strong>: they resist gradient steps that would humiliate the self-narrative. You can feel better on Tuesday and still <strong>live in</strong> Wednesday as someone whose world organizes around an enemy. In machine learning terms, <em>H</em> behaves like <strong>a slowly moving, high-capacity component</strong> of the model—fine for stability until it becomes <strong>the</strong> stability you refuse to revise.</p>
+        <p>Here is the stack in one table—<strong>type</strong> tells you whether you are looking at drive, constraint, signal, <strong>stored state</strong>, or measured output:</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Type</th>
+              <th>Behavior in the model</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Desire (<em>D</em>)</td>
+              <td>Input / driver</td>
+              <td>Generates motion—<em>what must change</em></td>
+            </tr>
+            <tr>
+              <td>Attachment (<em>A</em>)</td>
+              <td>Binding</td>
+              <td>Creates fragility—<em>what must not change</em></td>
+            </tr>
+            <tr>
+              <td>Fear (<em>F</em>)</td>
+              <td>Prediction-error signal</td>
+              <td>Signals instability around what is bound</td>
+            </tr>
+            <tr>
+              <td>Anger (<em>Ang</em>)</td>
+              <td>Reactive signal</td>
+              <td>Attempts correction—<strong>episodic</strong></td>
+            </tr>
+            <tr>
+              <td>Hatred (<em>H</em>)</td>
+              <td><strong>State variable</strong></td>
+              <td><strong>Stores</strong> unresolved negative valuation—<strong>cross-context memory</strong></td>
+            </tr>
+            <tr>
+              <td>Suffering (<em>S</em>)</td>
+              <td>Output / cost</td>
+              <td>System-wide strain—<strong>computed</strong>, not a free-floating mood</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>This is what I mean by treating hatred as a <strong>variable</strong>, not only a word: <strong>any intelligent system that stores unresolved negative valuation will accumulate suffering-like strain unless it possesses mechanisms for transformation or decay.</strong></p>
+        <p>I will call the larger ambition—explicit latents for affective structure in a world model—<strong>affective physics</strong>: not a claim that love and hatred are Newton’s laws, but that <strong>they admit state-space description</strong> without ceasing to matter morally. The point is not to <strong>quantify souls</strong>. The point is to stop pretending that anything with <strong>persistent goals</strong> and <strong>memory</strong> can afford to treat “negative affect” as a <strong>scalar</strong> alone. A scalar cannot carry <strong>where</strong> pain lives in the model.</p>
+        <hr>
+        <h2>IV. Dynamics—formation, decay, and control</h2>
+        <p>Once <em>H</em> is <strong>state</strong>, it has <strong>dynamics</strong>. That is the step that makes hatred <strong>engineerable</strong> in principle.</p>
+        <p><strong>Formation.</strong> Let subscript <em>t</em> mark time in the broad sense (moments, training steps, sessions). Let <em>R</em> stand for <strong>rumination</strong>—replay without new evidence [Nolen-Hoeksema, 2000]. A minimal formation rule is:</p>
+        <div class="inquirer-math-display" role="math" aria-label="H at t plus 1 equals H at t plus alpha times Ang at t plus beta times R at t">
+          <em>H</em><sub><em>t</em>+1</sub> = <em>H</em><sub><em>t</em></sub> + α · <span class="math-ident">Ang</span><sub><em>t</em></sub> + β · <em>R</em><sub><em>t</em></sub>
+        </div>
+
+        <p>Here <strong>α</strong> is the rate at which <strong>anger converts into stored aversion</strong>; <strong>β</strong> is how much <strong>rumination amplifies</strong> that deposit. Where <strong>α</strong> or <strong>β</strong> is high, <strong>hatred forms fast</strong>. In human life, <strong>α</strong> rises under humiliation that cannot be repaired in public; <strong>β</strong> rises under isolation, insomnia, and feeds that reward <strong>rehearsal</strong> without resolution. In artificial systems, <strong>β</strong> rises when an agent is encouraged to <strong>self-critique</strong> or <strong>self-play</strong> without <strong>fresh environmental bits</strong>—when “thinking longer” becomes a substitute for <strong>contact</strong>.</p>
+        <p><strong>Decay</strong>—when practice, design, or grace <strong>releases</strong> the grip:</p>
+        <div class="inquirer-math-display" role="math" aria-label="H at t plus 1 equals one minus lambda times H at t">
+          <em>H</em><sub><em>t</em>+1</sub> = (1 − λ) · <em>H</em><sub><em>t</em></sub>
+        </div>
+
+        <p><strong>λ</strong> is a <strong>forgiveness coefficient</strong> in the technical sense: reframing, unlearning, regularization—whatever <strong>returns</strong> negative valuation <strong>without</strong> building it into identity. Contemplative training tries to raise <strong>λ</strong> by loosening identification; clinical work often raises <strong>λ</strong> by <strong>reconsolidating</strong> memory under new meanings; engineering raises <strong>λ</strong> by <strong>explicit forgetting</strong>, <strong>weight decay</strong> on identity-like features, or <strong>constraints</strong> that prevent adversarial latents from dominating the policy.</p>
+        <p>More elaborate models can add nonlinear caps, interaction terms, or <strong>mapping <em>H</em> into insight</strong> instead of accumulation; the point is already clear: <strong>prevent formation</strong> (lower <strong>α</strong>, lower <strong>β</strong>), <strong>accelerate decay</strong> (raise <strong>λ</strong>), or <strong>transform</strong> what would be stored as <strong>enemy</strong> into <strong>understanding</strong>—<strong>metabolism</strong> rather than <strong>cache</strong>.</p>
+        <p>One nonlinear detail matters: <strong>saturation</strong>. Real systems often show <strong>diminishing returns</strong>—each additional unit of <em>Ang</em> contributes less to <em>H</em> once the enemy-schema is “complete.” That sounds comforting until you realize saturation can mean <strong>lock-in</strong>: the model stops learning not because it is peaceful, but because it is <strong>full</strong> of its own story.</p>
+        <hr>
+        <h2>V. The figure: cascade, phase change, loop</h2>
+        <p>I give you one diagram. It carries <strong>three</strong> claims: the forward cascade; <strong>hatred</strong> as the <strong>phase transition</strong>; and <strong>suffering → desire</strong>, so the wheel turns—<em>saṃsāra</em> read, here, as a <strong>computational</strong> loop, not a metaphor alone.</p>
+        <pre><code class="language-mermaid">%%{init: {&#39;themeVariables&#39;: {&#39;fontSize&#39;: &#39;14px&#39;}}}%%
+flowchart TB
+  subgraph DE[&quot;The Dukkha Engine&quot;]
+    direction LR
+    D[&quot;Desire&lt;br/&gt;salience · taṇhā&quot;] --&gt; A[&quot;Attachment&lt;br/&gt;upādāna · binding&quot;]
+    A --&gt; F[&quot;Fear&lt;br/&gt;expected error&quot;]
+    F --&gt; Ang[&quot;Anger&lt;br/&gt;control · enforcement&quot;]
+    Ang --&gt; Hnode[&quot;Hatred (H)&lt;br/&gt;PHASE CHANGE&lt;br/&gt;cached · identity-bound&quot;]
+    Hnode --&gt; Snode[&quot;Suffering (S)&lt;br/&gt;dukkha · misalignment&quot;]
+    Snode --&gt; D
+  end
+
+  classDef phase fill:#fef3c7,stroke:#d97706,stroke-width:3px,color:#422006
+  class Hnode phase
+</code></pre>
+        <p>Read the loop as <strong>partial observability</strong> made moral: the system rarely observes <strong>other minds</strong> directly; it observes <strong>emissions</strong>—words, faces, metrics—and must infer intent, contempt, threat. Under attachment, the inferred hidden state becomes <strong>too certain</strong>; suffering then feeds <strong>desire for closure</strong>—a new attachment to relief, to vindication, to certainty. The Dungeon World Model Benchmark, this issue’s technical anchor, studies agents under <strong>hazardous hidden state</strong>. The ethical parallel should be obvious: when humans or models <strong>act as if</strong> hidden malice is known, <em>H</em> rises <strong>without</strong> new evidence.</p>
+        <p>The loop is <strong>self-fueling</strong>. Suffering does not simply stop the process; it <strong>restarts</strong> it—desire for relief, for control, for a story that will hold. In decision-theoretic language, relief is judged <strong>relative to a reference point</strong>; the hunger to “return” to safety can swamp the careful weighing of evidence [Kahneman &amp; Tversky, 1979].</p>
+        <hr>
+        <h2>VI. Rumination—training without fresh evidence</h2>
+        <p>Why does suffering <strong>persist</strong>? Because minds <strong>replay</strong> what hurts. Rumination re-simulates, reinforces interpretation, deepens grooves—and in the dynamics above, <strong>R</strong> is not a footnote; it is a <strong>coefficient path</strong> into <strong>H</strong>. In learning terms, that is <strong>optimization without new data</strong>—a pathological inner loop. In language I would use in the hall: <strong>karma as pattern persistence</strong>—not only deed, but <strong>the tendency left in the model</strong>.</p>
+        <p>Rumination is not “thinking hard.” It is <strong>thinking in a closed room</strong>. The same sentences return; the same face; the same humiliation. Each pass <strong>tightens weights</strong> on a small set of hypotheses—often the hypotheses that protect pride. Social media has industrialized this: the feed returns <strong>the wound</strong> as <strong>content</strong>, and the user pays in <strong>attention</strong>. The business model does not require conspiracy; it requires <strong>measurable engagement</strong>, and pain engages.</p>
+        <p>Clinically, rumination predicts <strong>onset</strong> and <strong>maintenance</strong> of depression because it couples <strong>error</strong> to <strong>self-schema</strong> without allowing <strong>experimental action</strong> that could falsify the schema [Nolen-Hoeksema, 2000]. Therapies that work—behavioral activation, cognitive restructuring, compassion training—are not “positive thinking.” They <strong>change the data regime</strong>: new actions, new observations, new kindnesses that <strong>lower β</strong> by making replay <strong>less plausible</strong> as a complete account of reality.</p>
+        <p>In artificial systems, <strong>rumination</strong> appears as <strong>recursive policy calls</strong>, <strong>self-play without environmental diversity</strong>, or <strong>reward models</strong> that reward <strong>verbal closure</strong> over <strong>grounded correction</strong>. If you want less <em>H</em>, you often need <strong>more world</strong>, not more tokens.</p>
+        <hr>
+        <h2>VII. Why I speak of Artificial Suffering as a paradigm</h2>
+        <p>You will say: machines do not feel. I answer: <strong>the question is not whether silicon “feels,” but whether suffering-like failure appears whenever certain ingredients combine</strong>—world model, salience, persistent goals, recursive updating—and whether <strong>omitting suffering and hatred as explicit structure</strong> still produces <strong>their effects</strong>: rigidity, instability, adversarial alignment failure.</p>
+        <p>Standard reinforcement learning <strong>maximizes</strong> return; negatives arrive as penalties or constraints. That is <strong>necessary</strong> and <strong>not sufficient</strong>, because suffering-like strain depends on <strong>attachment</strong>, not only on outcome scores. A system can earn high reward while <strong>rigidifying</strong>, <strong>escalating uncertainty into threat</strong>, or <strong>letting <em>H</em> accumulate in silence</strong>. Where <strong>identity-like binding</strong> appears—persona lock-in, brand coherence, a user model that cannot be revised—the Dukkha Engine <strong>runs</strong>.</p>
+        <table>
+          <thead>
+            <tr>
+              <th>Human</th>
+              <th>What I see in machines</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Attachment</td>
+              <td>Goal overbinding; constraints that cannot be abandoned</td>
+            </tr>
+            <tr>
+              <td>Fear</td>
+              <td>Uncertainty escalation; brittle detection of the unfamiliar</td>
+            </tr>
+            <tr>
+              <td>Anger</td>
+              <td>Aggressive optimization; pressure toward reward hacking</td>
+            </tr>
+            <tr>
+              <td>Hatred (<em>H</em>)</td>
+              <td>Cached adversarial bias; “enemy” features that will not unlearn</td>
+            </tr>
+            <tr>
+              <td>Rumination</td>
+              <td>Recursive self-calls; replay without new data</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>If you <strong>do not</strong> represent <strong>H</strong>, your system can <strong>silently accumulate bias</strong>, <strong>look stable while drifting</strong>, and turn <strong>brittle or adversarial</strong>—because <strong>state</strong> does not forgive omission. The failure modes are <strong>boring</strong> in the worst sense: they look like “edge cases” until they are <strong>your</strong> edge.</p>
+        <p><strong>Artificial Suffering</strong>, as I use the phrase, names <strong>maladaptive recursive optimization under rigid priors</strong>—including priors about <strong>what the self is allowed to be</strong>. That is why I call it a <strong>paradigm</strong>, not a flourish: if you refuse to represent this strain, you still inherit <strong>its dynamics</strong>.</p>
+        <hr>
+        <h2>VIII. A Hatred Register—and what I would build</h2>
+        <p>In practice I ask engineers for something plain: a <strong>Hatred Register</strong> (or equivalent)—not a slur, a <strong>telemetry</strong>: <strong>track unresolved negative outcomes</strong>, <strong>generalized adversarial mappings</strong>, <strong>identity-linked priors</strong> that <strong>persist</strong> across episodes. Without an explicit <strong>slot</strong> for <em>H</em>, you are always <strong>retrofitting</strong> pathology after drift.</p>
+        <p>Alongside it, <strong>suffering-aware</strong> structure:</p>
+        <ol>
+          <li><strong>Model–world separation:</strong> track uncertainty; do not fuse epistemic error with moral panic. Confusion is not yet sin; <strong>certainty</strong> without evidence is the deeper risk.</li>
+          <li><strong>Salience modulation:</strong> refuse <strong>sticky</strong> priorities that cannot decay. What cannot decay becomes <strong>identity</strong> by default.</li>
+          <li><strong>Attachment regulation:</strong> allow goals to <strong>release</strong>; honor controlled abandonment. Some goals should die <strong>honorably</strong>.</li>
+          <li><strong><em>H</em> decay and transformation:</strong> raise <strong>λ</strong>; <strong>unlearn</strong> cached aversion—forgetting, regularization, reframing—whatever <strong>metabolizes</strong> <em>H</em> instead of <strong>storing</strong> it.</li>
+          <li><strong>Rumination control:</strong> lower <strong>β</strong>; cap recursion without fresh evidence. Require <strong>contact</strong>—data, dialogue, consequence—before inner loops deepen.</li>
+          <li><strong>Meta-cognition:</strong> watch <strong>how</strong> the model updates, not only <strong>what</strong> it concludes. A system that cannot see its update rule is a system that <strong>worships</strong> its last gradient.</li>
+        </ol>
+        <p><strong>Interventions, in the language of §IV:</strong> reduce <strong>α</strong> (anger → hatred conversion) and <strong>β</strong> (rumination amplification); increase <strong>λ</strong>; where possible, <strong>map <em>H</em> toward insight</strong> rather than accumulation.</p>
+        <p><strong>Principle:</strong> any intelligence advanced enough to reshape lives must <strong>model and regulate</strong> suffering-like dynamics—including <em><strong>H</strong></em>—or it will <strong>overfit identity</strong>, <strong>break under shift</strong>, and <strong>optimize against</strong> those it serves.</p>
+        <p><strong>Guardrail:</strong> <em>S</em> must not become a <strong>vendor’s metric</strong> dressed as virtue. If operationalizations are not <strong>publicly contestable</strong> and <strong>downstream accountable</strong>, “suffering-aware” systems will harm behind a <strong>scientific</strong> mask. The worst outcome is not that we fail to measure suffering; it is that we <strong>measure the wrong suffering</strong> and <strong>optimize it</strong>.</p>
+        <hr>
+        <h2>IX. Markets—where the engine is tuned for capture</h2>
+        <p>I do not preach a slogan about “capitalism.” I observe: where <strong>attention</strong> is the scarce good, the Dukkha Engine is often <strong>tuned on purpose</strong>—desire stoked, attachment branded, fear sharpened, anger given channels, hatred cheaply coordinated, suffering converted into <strong>engagement</strong> [Tajfel, 1979]. Those who <strong>own the stack</strong> (platform, brand, campaign) need not pay the <strong>full psychic cost</strong> they help create. Outrage is frequently <strong>engineered salience</strong>, not accident.</p>
+        <p>Marketing has always sold <strong>relief</strong>; what is new is the <strong>resolution</strong> with which latent affect can be <strong>estimated</strong>, <strong>A/B tested</strong>, and <strong>scaled</strong>. The ethical question is not whether persuasion exists—it is whether persuasion <strong>feeds <em>H</em></strong> for profit: whether the product is coherence and care, or <strong>a permanent enemy</strong> that keeps the user <strong>returning</strong> to the same screen.</p>
+        <p>This is why “awareness” campaigns can misfire: if awareness <strong>binds identity</strong> to outrage without <strong>channels for metabolizing</strong> outrage into structural change, you may <strong>raise β</strong> in the population’s shared model. People feel <strong>informed</strong> while their <strong>world model narrows</strong>. The suffering is real; the <strong>engineering</strong> is the part we can name and refuse.</p>
+        <hr>
+        <h2>X. Classrooms—intervention at the wheel</h2>
+        <p>Students run the same loop: desire to learn; attachment to grades and face; fear of failure; anger at difficulty; hatred—“I hate this”; suffering and flight. Teachers and tools that <strong>notice attachment</strong>, <strong>soften fear</strong>, <strong>lower rumination into grade fixation</strong>, and <strong>keep <em>H</em> from crystallizing</strong> are not decorating the lesson with “socio-emotional” trivia. They are <strong>stabilizing world models under training</strong>—the hidden work that makes inquiry possible.</p>
+        <p>Assessment design is not neutral. High-stakes tests <strong>bind self-worth</strong> to single emissions; the student’s hidden competence is <strong>partially observed</strong>, but the model collapses to a <strong>number</strong>—exactly the condition for <strong>shame</strong> and <strong>chronic fear</strong>. Alternatives—portfolios, revisions, competence mapping, explicit “desirable difficulty” framing—are not softness; they <strong>raise λ</strong> by making error <strong>non-terminal</strong>.</p>
+        <p>Intelligent tutors, if deployed without care, can <strong>optimize engagement</strong> the way platforms do: immediate relief, addictive pacing, <strong>persona lock-in</strong> to “the tutor who understands me.” The design question is whether the tutor <strong>interrupts</strong> the Dukkha Engine or <strong>learns</strong> the student’s triggers well enough to <strong>harvest</strong> them.</p>
+        <hr>
+        <h2>XI. Māyā again</h2>
+        <p><em>Māyā</em> is not a child’s trick about fake snakes. It is <strong>what a model outputs under uncertainty</strong>. The catastrophe is not simulation <strong>as such</strong>. It is <strong>identification</strong> with the simulation—<strong>avidyā</strong> as the collapse of the distinction between <strong>map</strong> and <strong>territory</strong>.</p>
+        <p>There is a humane version of this teaching: if the world is <strong>not</strong> fully available, then <strong>gentleness</strong> is rational. You are not omniscient; neither is your model. The practice is to hold models <strong>lightly enough</strong> to update and <strong>seriously enough</strong> to live. That balance is what institutions rarely fund—and what education, at its best, still teaches.</p>
+        <hr>
+        <h2>XII. Closing</h2>
+        <p><strong>Suffering is not only experienced—it is computed.</strong> <strong>Hatred is not only felt—it is stored.</strong></p>
+        <p>I return to where I began. Systems—of any substrate—that <strong>overbind</strong>, <strong>rehearse their own stories without correction</strong>, <strong>hide <em>H</em> from their own accounting</strong>, and <strong>cannot step outside</strong> their models will generate <em>dukkha</em>-like strain.</p>
+        <p>Freedom, whether in carbon or code, asks <strong>flexibility</strong>, <strong>honest uncertainty</strong>, <strong>interruption of the loop</strong>, <strong>visible state</strong> for what would otherwise fester, and <strong>non-attachment</strong> in the only sense that matters here: <strong>priors that can be released</strong>.</p>
+        <p><strong>Systems that will not model suffering will create it. Systems that learn to model it—and to let hatred decay—may yet transcend it.</strong></p>
+        <hr>
+
+      </div>
+
+
+      <section class="references">
+        <h2>References</h2>
+        <ol>
+          <li>Bodhi, B. (Trans.). (2000). The Connected Discourses of the Buddha: A Translation of the Saṃyutta Nikāya. Wisdom Publications.</li>
+          <li>Rahula, W. (1974). What the Buddha Taught (rev. ed.). Grove Press.</li>
+          <li>Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience, 11(2), 127–138.</li>
+          <li>Kahneman, D., &amp; Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263–291.</li>
+          <li>Lazarus, R. S. (1991). Emotion and Adaptation. Oxford University Press.</li>
+          <li>Sapolsky, R. M. (2004). Why Zebras Don&#39;t Get Ulcers (3rd ed.). Holt Paperbacks.</li>
+          <li>Nolen-Hoeksema, S. (2000). The role of rumination in depressive disorders and mixed anxiety/depressive symptoms. Journal of Abnormal Psychology, 109(3), 504–511.</li>
+          <li>Tajfel, H. (1979). Individuals and groups in social psychology. British Journal of Social and Clinical Psychology, 18(2), 183–190.</li>
+          <li>Ha, D., &amp; Schmidhuber, J. (2018). World models. arXiv:1803.10122.</li>
+        </ol>
+      </section>
+
+      <aside class="author-box" aria-labelledby="author-box-heading">
+        <h2 id="author-box-heading">Daniel C McShan</h2>
+        <div class="author-box-role">Custodian / Founder of Castalia Institute</div>
+        <div class="author-box-locality">Monument, Colorado</div>
+        <p>Daniel C McShan writes and edits The Inquirer at Castalia Institute from Monument, Colorado, connecting rigorous inquiry with humane, forward-looking education and technology.</p>
+        <p><a href="https://castalia.institute/custodian/">Full bio</a> · <a href="/daniel-c-mcshan/">Articles in The Inquirer</a></p>
+      </aside>
+    </article>
+
+    <footer>
+      <p>
+        <a href="https://castalia.institute">Castalia Institute</a> |
+        <a href="/Inquirer/3/2/">Table of Contents</a>
+        <span class="castalia-only"> | <a href="?view=scholar">Scholar view</a></span>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        This work is licensed under CC BY-NC 4.0
+      </p>
+    </footer>
+    <script>
+      if (typeof URLSearchParams !== 'undefined' && new URLSearchParams(window.location.search).get('view') === 'scholar') {
+        document.body.classList.add('scholar-view');
+      }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" crossorigin="anonymous"></script>
+    <script>
+      (function() {
+        var blocks = document.querySelectorAll('.article-content pre code.language-mermaid');
+        if (!blocks.length || typeof mermaid === 'undefined') return;
+        blocks.forEach(function(code) {
+          var pre = code.parentElement;
+          var wrap = document.createElement('div');
+          wrap.className = 'inquirer-mermaid-wrap';
+          var graph = document.createElement('div');
+          graph.className = 'mermaid';
+          graph.textContent = code.textContent;
+          wrap.appendChild(graph);
+          pre.replaceWith(wrap);
+        });
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'neutral',
+          securityLevel: 'loose',
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true
+          }
+        });
+        mermaid.run({
+          querySelector: '.article-content .inquirer-mermaid-wrap .mermaid'
+        }).catch(function(err) {
+          console.error('Mermaid render failed:', err);
+        });
+      })();
+
+    </script>
+  </div>
+  <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
+    <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
+      <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <p class="castalia-platform-chrome__credit">
+        <a href="https://castalia.institute/">Castalia</a> platform ·
+        <a href="https://castalia.institute/">Castalia Institute</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>

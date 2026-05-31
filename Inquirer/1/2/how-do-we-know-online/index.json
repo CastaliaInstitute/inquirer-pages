@@ -1,0 +1,51 @@
+{
+  "title": "How Do We Know What We Know Online?",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "An exploration of search engines, feeds, synthetic consensus, and how digital masks and algorithmic personas shape what we know.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "how-do-we-know-online",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Goldman, A",
+      "year": "1999",
+      "raw": "Goldman, A. I. (1999). Knowledge in a Social World. Oxford University Press.",
+      "title": "Goldman, A. I. (1999). Knowledge in a Social World. Oxford University Press."
+    },
+    {
+      "author": "O'Neil, C",
+      "year": "2016",
+      "raw": "O'Neil, C. (2016). Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy. Crown.",
+      "title": "O'Neil, C. (2016). Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy. Crown."
+    },
+    {
+      "author": "Parisier, E",
+      "year": "2011",
+      "raw": "Parisier, E. (2011). The Filter Bubble: What the Internet Is Hiding from You. Penguin.",
+      "title": "Parisier, E. (2011). The Filter Bubble: What the Internet Is Hiding from You. Penguin."
+    },
+    {
+      "author": "Sunstein, C",
+      "year": "2017",
+      "raw": "Sunstein, C. R. (2017). #Republic: Divided Democracy in the Age of Social Media. Princeton University Press.",
+      "title": "Sunstein, C. R. (2017). #Republic: Divided Democracy in the Age of Social Media. Princeton University Press."
+    },
+    {
+      "author": "Wardle, C",
+      "year": "2017",
+      "raw": "Wardle, C., & Derakhshan, H. (2017). Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making. Council of Europe.",
+      "title": "Wardle, C., & Derakhshan, H. (2017). Information Disorder: Toward an Interdisciplinary Framework for Research and Policy Making. Council of Europe."
+    },
+    {
+      "author": "Mercier, H",
+      "year": "2017",
+      "raw": "Mercier, H., & Sperber, D. (2017). The Enigma of Reason. Harvard University Press.",
+      "title": "Mercier, H., & Sperber, D. (2017). The Enigma of Reason. Harvard University Press."
+    }
+  ]
+}

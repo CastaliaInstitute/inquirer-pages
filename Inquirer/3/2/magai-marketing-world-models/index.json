@@ -1,0 +1,57 @@
+{
+  "title": "Marketing as a World Model: Attention, Trust, and Persuasion",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Marketing as inference and simulation over latent audience state—attention, trust, and persuasion—tied to this issue’s theme of hidden state and partial observability in sequential choice.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 2,
+  "slug": "magai-marketing-world-models",
+  "date_published": "2026-04-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Kotler, P",
+      "year": "2016",
+      "raw": "Kotler, P., & Keller, K. L. (2016). Marketing Management (15th ed.). Pearson.",
+      "title": "Kotler, P., & Keller, K. L. (2016). Marketing Management (15th ed.). Pearson."
+    },
+    {
+      "author": "Aaker, D",
+      "year": "1991",
+      "raw": "Aaker, D. A. (1991). Managing Brand Equity. Free Press.",
+      "title": "Aaker, D. A. (1991). Managing Brand Equity. Free Press."
+    },
+    {
+      "author": "Hauser, J",
+      "year": "1983",
+      "raw": "Hauser, J. R., & Shugan, S. M. (1983). Defensive marketing strategies. Marketing Science, 2(4), 319–360.",
+      "title": "Hauser, J. R., & Shugan, S. M. (1983). Defensive marketing strategies. Marketing Science, 2(4), 319–360."
+    },
+    {
+      "author": "Williams, R",
+      "year": "1980",
+      "raw": "Williams, R. (1980). Advertising: The magic system. In Problems in Materialism and Culture (pp. 170–195). Verso.",
+      "title": "Williams, R. (1980). Advertising: The magic system. In Problems in Materialism and Culture (pp. 170–195). Verso."
+    },
+    {
+      "author": "Bernays, E",
+      "year": "1928",
+      "raw": "Bernays, E. L. (1928). Propaganda. Liveright.",
+      "title": "Bernays, E. L. (1928). Propaganda. Liveright."
+    },
+    {
+      "author": "Russell, S",
+      "year": "2020",
+      "raw": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.",
+      "title": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson."
+    },
+    {
+      "author": "Castalia Institute",
+      "year": "2026",
+      "raw": "Castalia Institute. (2026). Mag.AI: Marketing, Science, Commerce. Magisterium index. https://magisterium.castalia.institute/magai/",
+      "title": "Castalia Institute. (2026). Mag.AI: Marketing, Science, Commerce. Magisterium index. https://magisterium.castalia.institute/magai/"
+    }
+  ]
+}

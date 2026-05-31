@@ -1,0 +1,45 @@
+{
+  "title": "Impossible Worlds",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "M. C. Escher’s impossible architectures as deliberate violations of physical world models—and as epistemological experiments in what representation can demand.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 1,
+  "slug": "a-escher-impossible-worlds",
+  "date_published": "2026-05-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Schattschneider, D",
+      "year": "1990",
+      "raw": "Schattschneider, D. (1990). M. C. Escher: Visions of Symmetry. W. H. Freeman.",
+      "title": "Schattschneider, D. (1990). M. C. Escher: Visions of Symmetry. W. H. Freeman."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    },
+    {
+      "author": "Castalia Platform",
+      "year": "2026",
+      "raw": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform.",
+      "title": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform."
+    },
+    {
+      "author": "Kitcher, P",
+      "year": "1993",
+      "raw": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press.",
+      "title": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press."
+    },
+    {
+      "author": "Giere, R",
+      "year": "2004",
+      "raw": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer.",
+      "title": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer."
+    }
+  ]
+}

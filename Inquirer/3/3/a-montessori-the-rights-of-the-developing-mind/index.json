@@ -1,0 +1,45 @@
+{
+  "title": "The Rights of the Developing Mind",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Maria Montessori on the child’s right to construct an inner world model—and the ethics of intervention versus restraint in human and artificial training.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 3,
+  "slug": "a-montessori-the-rights-of-the-developing-mind",
+  "date_published": "2026-07-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Montessori, M",
+      "year": "1936",
+      "raw": "Montessori, M. (1936). The Secret of Childhood. Barbara Barclay.",
+      "title": "Montessori, M. (1936). The Secret of Childhood. Barbara Barclay."
+    },
+    {
+      "author": "Giere, R",
+      "year": "2004",
+      "raw": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer.",
+      "title": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer."
+    },
+    {
+      "author": "Castalia Institute",
+      "year": "2026",
+      "raw": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute.",
+      "title": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    },
+    {
+      "author": "Castalia Platform",
+      "year": "2026",
+      "raw": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform.",
+      "title": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform."
+    }
+  ]
+}

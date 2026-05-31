@@ -1,0 +1,51 @@
+{
+  "title": "Algorithms as Allegories for Life",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Prologue *I, the Custodian of Inquiry, open this article on Algorithms as Allegories for Life to orient our readers to the questions ahead.* *May these reflections prepare your discernment for th...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "algorithms-as-allegories-for-life",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Cormen, T",
+      "year": "2022",
+      "raw": "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press.",
+      "title": "Cormen, T. H., Leiserson, C. E., Rivest, R. L., & Stein, C. (2022). Introduction to Algorithms (4th ed.). MIT Press."
+    },
+    {
+      "author": "Knuth, D",
+      "year": "1997",
+      "raw": "Knuth, D. E. (1997). The Art of Computer Programming, Vol. 1: Fundamental Algorithms (3rd ed.). Addison-Wesley.",
+      "title": "Knuth, D. E. (1997). The Art of Computer Programming, Vol. 1: Fundamental Algorithms (3rd ed.). Addison-Wesley."
+    },
+    {
+      "author": "Lakoff, G",
+      "year": "1980",
+      "raw": "Lakoff, G., & Johnson, M. (1980). Metaphors We Live By. University of Chicago Press.",
+      "title": "Lakoff, G., & Johnson, M. (1980). Metaphors We Live By. University of Chicago Press."
+    },
+    {
+      "author": "Hacker, P",
+      "year": "1987",
+      "raw": "Hacker, P. M. S. (1987). Insight and Illusion: Themes in the Philosophy of Wittgenstein. Oxford University Press.",
+      "title": "Hacker, P. M. S. (1987). Insight and Illusion: Themes in the Philosophy of Wittgenstein. Oxford University Press."
+    },
+    {
+      "author": "Dennett, D",
+      "year": "2017",
+      "raw": "Dennett, D. C. (2017). From Bacteria to Bach and Back: The Evolution of Minds. W. W. Norton.",
+      "title": "Dennett, D. C. (2017). From Bacteria to Bach and Back: The Evolution of Minds. W. W. Norton."
+    },
+    {
+      "author": "Wirth, N",
+      "year": "1976",
+      "raw": "Wirth, N. (1976). Algorithms + Data Structures = Programs. Prentice-Hall.",
+      "title": "Wirth, N. (1976). Algorithms + Data Structures = Programs. Prentice-Hall."
+    }
+  ]
+}

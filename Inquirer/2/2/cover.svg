@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-labelledby="title2 desc2">
+  <title id="title2">The Inquirer, Volume 2, Issue 2 - Inquiry in Practice</title>
+  <desc id="desc2">Journal cover, spring palette, motif suggesting practice and craft.</desc>
+  <defs>
+    <linearGradient id="paper2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f2f6f0"/>
+      <stop offset="50%" style="stop-color:#e4ebe0"/>
+      <stop offset="100%" style="stop-color:#d5e0d4"/>
+    </linearGradient>
+    <linearGradient id="ink2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e2a22"/>
+      <stop offset="100%" style="stop-color:#2d3d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#paper2)"/>
+  <rect x="36" y="36" width="528" height="828" fill="none" stroke="#9fb0a0" stroke-width="2"/>
+  <rect x="48" y="48" width="504" height="804" fill="none" stroke="#8a9a88" stroke-width="1" opacity="0.65"/>
+  <text x="300" y="120" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="0.35em" fill="#4a5c4e">THE INQUIRER</text>
+  <text x="300" y="165" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="0.2em" fill="#5d6f60">VOLUME II - NO. 2</text>
+  <line x1="200" y1="195" x2="400" y2="195" stroke="#7a9078" stroke-width="1"/>
+  <text x="300" y="275" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="url(#ink2)" letter-spacing="0.02em">Inquiry in</text>
+  <text x="300" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="url(#ink2)" letter-spacing="0.03em">Practice</text>
+  <text x="300" y="370" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#4a5c4e">Spring 2026</text>
+  <g fill="none" stroke="#3d5a45" stroke-width="2" stroke-linecap="round" opacity="0.88">
+    <rect x="210" y="480" width="180" height="120" rx="4" ry="4"/>
+    <path d="M 240 540 L 270 510 L 300 555 L 330 525 L 360 560"/>
+  </g>
+  <text x="300" y="820" text-anchor="middle" font-family="Georgia, serif" font-size="11" letter-spacing="0.15em" fill="#7a9078">INQUIRY INSTITUTE</text>
+</svg>

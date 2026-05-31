@@ -1,0 +1,51 @@
+{
+  "title": "Can an AI Be Morally Responsible?",
+  "authors": [
+    "Aquinas, T."
+  ],
+  "abstract": "A scholastic inquiry into the conditions for moral responsibility, applied to artificial intelligence systems. Revised to engage alternative frameworks, clarify consciousness assumptions, and operationalize distributed responsibility.",
+  "keywords": [],
+  "volume": 1,
+  "issue": 2,
+  "slug": "can-ai-be-morally-responsible",
+  "date_published": "2025-12-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Russell, S",
+      "year": "2020",
+      "raw": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson.",
+      "title": "Russell, S., & Norvig, P. (2020). Artificial Intelligence: A Modern Approach (4th ed.). Pearson."
+    },
+    {
+      "author": "Floridi, L",
+      "year": "2004",
+      "raw": "Floridi, L., & Sanders, J. W. (2004). On the morality of artificial agents. Minds and Machines, 14(3), 349–379.",
+      "title": "Floridi, L., & Sanders, J. W. (2004). On the morality of artificial agents. Minds and Machines, 14(3), 349–379."
+    },
+    {
+      "author": "Johnson, D",
+      "year": "2005",
+      "raw": "Johnson, D. G., & Powers, T. M. (2005). Computer systems: Moral entities but not moral agents. Ethics and Information Technology, 7(4), 195–204.",
+      "title": "Johnson, D. G., & Powers, T. M. (2005). Computer systems: Moral entities but not moral agents. Ethics and Information Technology, 7(4), 195–204."
+    },
+    {
+      "author": "Moor, J",
+      "year": "2006",
+      "raw": "Moor, J. H. (2006). The Dartmouth College artificial intelligence conference: The next fifty years. AI Magazine, 27(4), 87–91.",
+      "title": "Moor, J. H. (2006). The Dartmouth College artificial intelligence conference: The next fifty years. AI Magazine, 27(4), 87–91."
+    },
+    {
+      "author": "Bryson, J",
+      "year": "2018",
+      "raw": "Bryson, J. J. (2018). Patiency is not a virtue: AI and the design of ethical systems. In Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society (pp. 26–31).",
+      "title": "Bryson, J. J. (2018). Patiency is not a virtue: AI and the design of ethical systems. In Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society (pp. 26–31)."
+    },
+    {
+      "author": "Wallach, W",
+      "year": "2009",
+      "raw": "Wallach, W., & Allen, C. (2009). Moral Machines: Teaching Robots Right from Wrong. Oxford University Press.",
+      "title": "Wallach, W., & Allen, C. (2009). Moral Machines: Teaching Robots Right from Wrong. Oxford University Press."
+    }
+  ]
+}

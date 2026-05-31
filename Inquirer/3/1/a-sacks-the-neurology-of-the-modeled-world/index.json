@@ -1,0 +1,45 @@
+{
+  "title": "The Neurology of the Modeled World",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Oliver Sacks’s clinical portraits as windows on how brains construct and lose stable models of body and world—and what that fragility teaches educators.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 1,
+  "slug": "a-sacks-the-neurology-of-the-modeled-world",
+  "date_published": "2026-05-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Sacks, O",
+      "year": "1985",
+      "raw": "Sacks, O. (1985). The Man Who Mistook His Wife for a Hat. Summit Books.",
+      "title": "Sacks, O. (1985). The Man Who Mistook His Wife for a Hat. Summit Books."
+    },
+    {
+      "author": "Castalia Institute",
+      "year": "2026",
+      "raw": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute.",
+      "title": "Castalia Institute. (2026). The Inquirer — World Models (Volume 3). Castalia Institute."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    },
+    {
+      "author": "Castalia Platform",
+      "year": "2026",
+      "raw": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform.",
+      "title": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform."
+    },
+    {
+      "author": "Kitcher, P",
+      "year": "1993",
+      "raw": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press.",
+      "title": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press."
+    }
+  ]
+}

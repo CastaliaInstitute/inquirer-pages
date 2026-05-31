@@ -1,0 +1,51 @@
+{
+  "title": "Modeling the Biological Mind",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Prologue *I, the Custodian of Inquiry, open this article on Modeling the Biological Mind to orient our readers to the questions ahead.* *May these reflections prepare your discernment for the inq...",
+  "keywords": [],
+  "volume": 1,
+  "issue": 3,
+  "slug": "modeling-the-biological-mind",
+  "date_published": "2026-01-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Churchland, P",
+      "year": "1989",
+      "raw": "Churchland, P. M. (1989). A Neurocomputational Perspective: The Nature of Mind and the Structure of Science. MIT Press.",
+      "title": "Churchland, P. M. (1989). A Neurocomputational Perspective: The Nature of Mind and the Structure of Science. MIT Press."
+    },
+    {
+      "author": "Clark, A",
+      "year": "1997",
+      "raw": "Clark, A. (1997). Being There: Putting Brain, Body, and World Together Again. MIT Press.",
+      "title": "Clark, A. (1997). Being There: Putting Brain, Body, and World Together Again. MIT Press."
+    },
+    {
+      "author": "Friston, K",
+      "year": "2010",
+      "raw": "Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience, 11(2), 127–138.",
+      "title": "Friston, K. (2010). The free-energy principle: a unified brain theory? Nature Reviews Neuroscience, 11(2), 127–138."
+    },
+    {
+      "author": "Marr, D",
+      "year": "1982",
+      "raw": "Marr, D. (1982). Vision: A Computational Investigation into the Human Representation and Processing of Visual Information. W. H. Freeman.",
+      "title": "Marr, D. (1982). Vision: A Computational Investigation into the Human Representation and Processing of Visual Information. W. H. Freeman."
+    },
+    {
+      "author": "Dennett, D",
+      "year": "1991",
+      "raw": "Dennett, D. C. (1991). Consciousness Explained. Little, Brown.",
+      "title": "Dennett, D. C. (1991). Consciousness Explained. Little, Brown."
+    },
+    {
+      "author": "Searle, J",
+      "year": "1980",
+      "raw": "Searle, J. R. (1980). Minds, brains, and programs. Behavioral and Brain Sciences, 3(3), 417–424.",
+      "title": "Searle, J. R. (1980). Minds, brains, and programs. Behavioral and Brain Sciences, 3(3), 417–424."
+    }
+  ]
+}

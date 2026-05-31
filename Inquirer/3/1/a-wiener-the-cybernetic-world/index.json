@@ -1,0 +1,45 @@
+{
+  "title": "The Cybernetic World",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Norbert Wiener’s cybernetics as an early theory of machine world models—prediction, feedback, and error-correcting maps from sensor to action.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 1,
+  "slug": "a-wiener-the-cybernetic-world",
+  "date_published": "2026-05-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Wiener, N",
+      "year": "1948",
+      "raw": "Wiener, N. (1948). Cybernetics. MIT Press.",
+      "title": "Wiener, N. (1948). Cybernetics. MIT Press."
+    },
+    {
+      "author": "McShan, D",
+      "year": "2026",
+      "raw": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers.",
+      "title": "McShan, D. C. (2026). Editorial frame: simulation-first pedagogy and faculty-of-voice. Castalia Institute working papers."
+    },
+    {
+      "author": "Castalia Platform",
+      "year": "2026",
+      "raw": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform.",
+      "title": "Castalia Platform. (2026). Scholarly HTML templates and journal metadata. GitHub: InquiryInstitute/castalia-platform."
+    },
+    {
+      "author": "Kitcher, P",
+      "year": "1993",
+      "raw": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press.",
+      "title": "Kitcher, P. (1993). The Advancement of Science. Oxford University Press."
+    },
+    {
+      "author": "Giere, R",
+      "year": "2004",
+      "raw": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer.",
+      "title": "Giere, R. N. (2004). Scientific models as surrogates for theory. In L. Magnani & N. J. Nersessian (Eds.), Model-Based Reasoning in Science and Engineering (pp. 41–56). Springer."
+    }
+  ]
+}

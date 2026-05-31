@@ -1,0 +1,51 @@
+{
+  "title": "Belief as Probability",
+  "authors": [
+    "Daniel C McShan"
+  ],
+  "abstract": "Laplace as historical anchor for inverse probability: maintaining distributions over hidden states, updating with evidence, and linking to modern POMDP metrics such as preemptive inference.",
+  "keywords": [],
+  "volume": 3,
+  "issue": 2,
+  "slug": "a-laplace-belief-as-probability",
+  "date_published": "2026-06-01",
+  "doi": null,
+  "citations": [
+    {
+      "author": "Laplace, P",
+      "year": "1812",
+      "raw": "Laplace, P.-S. (1812). Théorie analytique des probabilités. Courcier.",
+      "title": "Laplace, P.-S. (1812). Théorie analytique des probabilités. Courcier."
+    },
+    {
+      "author": "Stigler, S",
+      "year": "1986",
+      "raw": "Stigler, S. M. (1986). The History of Statistics: The Measurement of Uncertainty before 1900. Harvard University Press.",
+      "title": "Stigler, S. M. (1986). The History of Statistics: The Measurement of Uncertainty before 1900. Harvard University Press."
+    },
+    {
+      "author": "Fienberg, S",
+      "year": "2006",
+      "raw": "Fienberg, S. E. (2006). When did Bayesian inference become “Bayesian”? Bayesian Analysis, 1(1), 1–40.",
+      "title": "Fienberg, S. E. (2006). When did Bayesian inference become “Bayesian”? Bayesian Analysis, 1(1), 1–40."
+    },
+    {
+      "author": "Jaynes, E",
+      "year": "2003",
+      "raw": "Jaynes, E. T. (2003). Probability Theory: The Logic of Science. Cambridge University Press.",
+      "title": "Jaynes, E. T. (2003). Probability Theory: The Logic of Science. Cambridge University Press."
+    },
+    {
+      "author": "Kaelbling, L",
+      "year": "1998",
+      "raw": "Kaelbling, L. P., Littman, M. L., & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. Artificial Intelligence, 101(1–2), 99–134.",
+      "title": "Kaelbling, L. P., Littman, M. L., & Cassandra, A. R. (1998). Planning and acting in partially observable stochastic domains. Artificial Intelligence, 101(1–2), 99–134."
+    },
+    {
+      "author": "Silver, D",
+      "year": "2016",
+      "raw": "Silver, D., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484–489.",
+      "title": "Silver, D., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484–489."
+    }
+  ]
+}

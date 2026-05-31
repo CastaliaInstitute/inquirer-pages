@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;display=swap');
+      
+      .og-title {
+        font-family: 'Cinzel', serif;
+        font-weight: 700;
+        font-size: 64px;
+        fill: #2C5F7C;
+        text-anchor: start;
+      }
+      
+      .og-theme {
+        font-family: 'EB Garamond', serif;
+        font-style: italic;
+        font-size: 42px;
+        fill: #333;
+        text-anchor: start;
+      }
+      
+      .og-meta {
+        font-family: 'EB Garamond', serif;
+        font-size: 28px;
+        fill: #666;
+        text-anchor: start;
+      }
+      
+      .og-symbol {
+        font-family: 'Cinzel', serif;
+        font-weight: 700;
+        font-size: 280px;
+        fill: #2C5F7C;
+        opacity: 0.1;
+        text-anchor: end;
+      }
+    </style>
+    
+    <linearGradient id="ogBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  
+  <!-- Symbol -->
+  <text x="1150" y="450" class="og-symbol">?</text>
+  
+  <!-- Content -->
+  <text x="60" y="120" class="og-title">THE INQUIRER</text>
+  <text x="60" y="240" class="og-theme">The Art of the Question</text>
+  <text x="60" y="520" class="og-meta">Volume 2, Issue 1 • Winter 2026 2025</text>
+</svg>

@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+
+  <!-- Google Scholar Metadata (server-rendered; required for indexing) -->
+  <meta name="citation_title" content="Learning by Building">
+  <meta name="citation_author" content="Daniel C McShan">
+  <meta name="citation_publication_date" content="2025/12/01">
+  <meta name="citation_online_date" content="2025/12/01">
+  <meta name="citation_journal_title" content="The Inquirer">
+  <meta name="citation_volume" content="1">
+  <meta name="citation_issue" content="2">
+  <meta name="citation_firstpage" content="127">
+  <meta name="citation_lastpage" content="140">
+  <meta name="citation_issn" content="3071-5040">
+  <meta name="citation_abstract" content="An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity.">
+
+
+  <meta name="citation_language" content="en">
+  <meta name="citation_publisher" content="Castalia Institute">
+  <meta name="citation_pdf_url" content="https://inquirer.castalia.institute/Inquirer/pdfs/1/2/learning-by-building.pdf">
+  <meta name="citation_fulltext_html_url" content="https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/">
+
+  <link rel="canonical" href="https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/">
+  <meta name="description" content="An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Learning by Building">
+  <meta property="og:description" content="An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity.">
+  <meta property="og:url" content="https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/">
+  <meta property="og:image" content="https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/social.svg">
+  <meta property="og:site_name" content="The Inquirer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Learning by Building">
+  <meta name="twitter:description" content="An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity.">
+  <meta name="twitter:image" content="https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/social.svg">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Article", "ScholarlyArticle"],
+      "headline": "Learning by Building",
+      "url": "https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/",
+      "image": "https://inquirer.castalia.institute/Inquirer/1/2/learning-by-building/social.svg",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "The Inquirer",
+        "issn": "3071-5040"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Castalia Institute"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Daniel C McShan",
+        "url": "https://castalia.institute/custodian/",
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Monument, CO",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Monument",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "datePublished": "2025-12-01",
+      "abstract": "An exploration of craft as epistemology and how building things with our hands provides an antidote to purely symbolic identity."
+    }
+
+  </script>
+
+  <title>Learning by Building | The Inquirer</title>
+
+  <!-- Google Analytics -->
+
+
+  <!-- Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Spectral+SC:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/castalia-platform-tokens.css">
+  <link rel="stylesheet" href="/assets/castalia-inquirer-shell.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'EB Garamond', serif;
+      line-height: 1.55;
+      color: var(--castalia-text, #222);
+      background: var(--castalia-surface, #fafafa);
+      margin: 0;
+    }
+
+    .inquirer-article-document {
+      margin: 2rem auto;
+      max-width: 720px;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--castalia-border, #ddd);
+    }
+
+    header.site-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2.5rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.5rem;
+      color: #1a1a1a;
+    }
+
+    header .journal-title {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: #444;
+      margin-bottom: 1rem;
+    }
+
+    header .volume-issue {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.9rem;
+      color: #666;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    h1 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      line-height: 1.2;
+      color: #1a1a1a;
+    }
+
+    h2 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      letter-spacing: 0.02em;
+      margin: 2rem 0 1rem;
+      color: #1a1a1a;
+    }
+
+    h3 {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      letter-spacing: 0.02em;
+      margin: 1.5rem 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .article-meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin: 1.5rem 0 2rem;
+      padding: 1rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    /* Scholar-required structure (visible in both modes) */
+    .article-byline {
+      margin-bottom: 0.35rem;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    .article-byline a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-doi {
+      font-size: 0.95rem;
+      margin: 0.75rem 0 0;
+      color: var(--castalia-text-muted, #555);
+    }
+
+    .article-doi a {
+      color: var(--castalia-link, #2C5F7C);
+      word-break: break-all;
+    }
+
+    .article-byline a:hover {
+      color: #004499;
+    }
+
+    .author-box {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.35rem;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+      font-size: 1rem;
+      line-height: 1.55;
+      color: #222;
+    }
+
+    .author-box h2 {
+      font-family: 'Spectral SC', serif;
+      font-size: 1.2rem;
+      margin: 0 0 0.75rem;
+      color: #1a1a1a;
+    }
+
+    .author-box .author-box-role {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.88rem;
+      color: #555;
+      margin-bottom: 0.35rem;
+    }
+
+    .author-box .author-box-locality {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 0.65rem;
+    }
+
+    .author-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .author-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .author-box a {
+      color: #0066cc;
+    }
+
+    .affiliation {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+
+    .date {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 0.35rem;
+    }
+
+    .article-in-voce {
+      font-size: 0.95rem;
+      color: #555;
+      font-style: italic;
+      text-align: center;
+      margin: 0 0 1.5rem;
+    }
+
+    .article-in-voce .faculty-id {
+      font-style: normal;
+      font-weight: 600;
+    }
+
+    section.abstract {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      background: #f9f9f9;
+      border-left: 3px solid #888;
+    }
+
+    section.abstract h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+    }
+
+    section.references {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #ddd;
+    }
+
+    section.references h2 {
+      margin-bottom: 1rem;
+    }
+
+    section.references ol {
+      padding-left: 2rem;
+      margin: 0;
+    }
+
+    section.references li {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Display math (HTML fallback when LaTeX is not rendered — see faculty essays with state equations) */
+    .inquirer-math-display {
+      margin: 1.15rem 0;
+      padding: 0.7rem 1rem;
+      text-align: center;
+      font-family: 'Times New Roman', 'Times', 'Latin Modern Roman', serif;
+      font-size: 1.18em;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      background: #f7f7f8;
+      border-radius: 6px;
+      border: 1px solid #e8e8ec;
+    }
+
+    .inquirer-math-display sub {
+      font-size: 0.78em;
+    }
+
+    .inquirer-math-display .math-ident {
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .castalia-only {
+      margin-top: 1rem;
+    }
+
+    /* Scholar view: strict academic layout */
+    body.scholar-view .castalia-only,
+    body.scholar-view .back-to-toc,
+    body.scholar-view header .site-title,
+    body.scholar-view header .journal-title,
+    body.scholar-view header .volume-issue {
+      display: none;
+    }
+
+    body.scholar-view header {
+      border: none;
+      padding-bottom: 0;
+      margin-bottom: 1rem;
+    }
+
+    .article-content {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      overflow-x: auto;
+    }
+
+    .article-content p {
+      margin-bottom: 1.25rem;
+    }
+
+    .article-content strong {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .article-content em {
+      font-style: italic;
+    }
+
+    .article-content a {
+      color: #0066cc;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    .article-content a:hover {
+      color: #004499;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      margin: 1.25rem 0;
+      padding-left: 2rem;
+    }
+
+    .article-content li {
+      margin-bottom: 0.5rem;
+    }
+
+    .article-content img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 1.5rem auto;
+      border: 1px solid var(--castalia-border, #e5e7eb);
+      border-radius: 4px;
+    }
+
+    .article-content .article-front-plate {
+      margin: 0 auto 2rem;
+      max-width: min(100%, 38rem);
+    }
+
+    .article-content .article-front-plate img {
+      width: 100%;
+      aspect-ratio: 210 / 297;
+      object-fit: cover;
+      margin: 0;
+      border-color: #d6c49a;
+    }
+
+    .article-content blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.5rem;
+      border-left: 3px solid #ccc;
+      background: #f9f9f9;
+      font-style: italic;
+    }
+
+    /* Markdown tables (GFM) — readable borders, header band, zebra, mobile scroll */
+    .article-content table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.96em;
+      line-height: 1.45;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+
+    .article-content thead {
+      background: linear-gradient(to bottom, #f1f5f9, #e8eef4);
+    }
+
+    .article-content th,
+    .article-content td {
+      border: 1px solid #e2e8f0;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .article-content th {
+      font-family: 'Spectral SC', serif;
+      font-weight: 600;
+      font-size: 0.92em;
+      letter-spacing: 0.03em;
+      color: #0f172a;
+      border-bottom: 2px solid #cbd5e1;
+    }
+
+    .article-content tbody tr:nth-child(even) {
+      background: #f8fafc;
+    }
+
+    .article-content tbody tr:hover {
+      background: #eff6ff;
+    }
+
+    @media (max-width: 640px) {
+      .article-content table {
+        font-size: 0.88em;
+      }
+
+      .article-content th,
+      .article-content td {
+        padding: 0.5rem 0.6rem;
+      }
+    }
+
+    code,
+    pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.95em;
+      background: #f2f2f2;
+      padding: 0.1em 0.3em;
+      border-radius: 2px;
+    }
+
+    pre {
+      padding: 1rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    pre code {
+      padding: 0;
+      background: none;
+    }
+
+    /* Replaces pre>code.language-mermaid after Mermaid loads */
+    .article-content .inquirer-mermaid-wrap {
+      margin: 1.25rem 0;
+      padding: 1rem;
+      overflow-x: auto;
+      max-width: 100%;
+      background: #f5f5f5;
+      border-left: 3px solid #888;
+    }
+
+    .article-content .inquirer-mermaid-wrap svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid #ddd;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+      color: #666;
+      text-align: center;
+    }
+
+    footer a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-toc {
+      margin-bottom: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .back-to-toc a {
+      color: #666;
+      text-decoration: none;
+    }
+
+    .back-to-toc a:hover {
+      color: #0066cc;
+      text-decoration: underline;
+    }
+
+    .article-audio {
+      margin: 1.25rem 0 1.75rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid var(--castalia-border, #e2e8f0);
+      border-radius: 8px;
+      background: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    }
+
+    .article-audio__label {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      color: #475569;
+      margin: 0 0 0.65rem;
+    }
+
+    .article-audio audio {
+      width: 100%;
+      max-width: 28rem;
+      height: 2.5rem;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .inquirer-article-document {
+        max-width: none;
+        padding: 0;
+      }
+
+      header {
+        page-break-after: avoid;
+      }
+
+      h1,
+      h2,
+      h3 {
+        page-break-after: avoid;
+      }
+
+      .article-content p {
+        orphans: 3;
+        widows: 3;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+  <header class="castalia-platform-chrome" role="banner">
+    <div class="castalia-platform-chrome__inner">
+      <a class="castalia-platform-chrome__brand" href="https://castalia.institute/">Castalia</a>
+      <nav class="castalia-platform-chrome__nav" aria-label="Site">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <a class="castalia-platform-chrome__org" href="https://castalia.institute/">Castalia Institute</a>
+    </div>
+  </header>
+  <div class="inquirer-article-document">
+    <header>
+      <div class="site-title">Castalia Institute</div>
+      <div class="journal-title">The Inquirer</div>
+      <div class="volume-issue">Issue 1.2</div>
+    </header>
+
+    <nav class="back-to-toc">
+      <a href="/Inquirer/1/2/">← Back to Table of Contents</a>
+    </nav>
+
+    <article>
+      <h1>Learning by Building</h1>
+
+      <p class="article-byline">
+        By <a href="https://castalia.institute/custodian/">Daniel C McShan</a>
+      </p>
+      <div class="affiliation">
+        Castalia Institute
+      </div>
+      <div class="date">
+        December 1, 2025
+      </div>
+
+      <div class="article-in-voce">in voce <span class="faculty-id">a.Plato</span></div>
+
+
+      <div class="article-content">
+        <p>by a. Plato<br><em>(Faculty Essay, Castalia Institute)</em></p>
+        <p><em>This essay is a faculty synthesis written in the voice of Plato. It is not a historical text and should not be attributed to the original author.</em></p>
+        <hr>
+        <h2>Introduction</h2>
+        <p>In the <em>Republic</em>, I wrote of the divided line, of the distinction between the visible and the intelligible, between the world of becoming and the world of being. But I also wrote of the craftsman, of the one who works with their hands, who shapes matter into form, who creates through making.</p>
+        <p>There is a tension here, one that has been noted by many commentators. On the one hand, I seem to privilege the abstract, the theoretical, the purely intelligible. On the other hand, I recognize the value of craft, of making, of working with the material world.</p>
+        <p>This essay explores that tension, but from a different angle. It asks: what does it mean to learn by building? What kind of knowledge does craft produce? And how does working with our hands provide an antidote to the purely symbolic identity that dominates so much of contemporary life?</p>
+        <p>This connects to the theme of persona explored elsewhere in this issue. When we work with our hands, when we build things, we engage with reality in a way that is not purely symbolic. We cannot mistake the mask for the face when we are shaping the mask ourselves, when we are working with the material that gives it form.</p>
+        <h2>The Knowledge of the Craftsman</h2>
+        <p>The craftsman knows things that cannot be learned from books. They know the feel of wood, the resistance of metal, the behavior of materials under stress. They know through their hands, through their body, through direct engagement with the material world.</p>
+        <p>This is not theoretical knowledge, though theory may inform it. It is practical knowledge, embodied knowledge, knowledge that comes from doing rather than from thinking about doing. It is knowledge that cannot be fully expressed in words, that must be learned through practice, through repetition, through the slow accumulation of skill.</p>
+        <p>The philosopher may understand the concept of a chair, but the craftsman knows how to make one. The distinction is not merely between theory and practice; it is between different kinds of knowledge, different ways of knowing, different relationships with reality.</p>
+        <h2>Craft as Epistemology</h2>
+        <p>Craft is not merely a way of making things; it is a way of knowing. When we build something, we learn about the materials we are working with, about the tools we are using, about the processes that transform raw matter into finished form.</p>
+        <p>This learning is not abstract. It is concrete, embodied, immediate. We learn by doing, by making mistakes, by correcting them, by refining our technique through practice. We learn through our hands, through our body, through direct engagement with the material world.</p>
+        <p>This is epistemology in the truest sense: a way of knowing that is grounded in experience, that is tested through practice, that is refined through the slow accumulation of skill and understanding.</p>
+        <h2>The Antidote to Symbolic Identity</h2>
+        <p>In contemporary life, much of our identity is symbolic. We are defined by our roles, our credentials, our affiliations, our online personas. We are what we claim to be, what we present ourselves as, what we are recognized as by others.</p>
+        <p>But when we build something, when we work with our hands, we engage with reality in a way that is not purely symbolic. The chair either stands or it does not. The joint either fits or it does not. The material either behaves as we expect or it does not.</p>
+        <p>This is reality testing in the most direct sense. We cannot maintain a purely symbolic identity when we are working with materials that have their own properties, their own resistance, their own reality. We must adapt to the material, work with it, respect its nature.</p>
+        <p>This is the antidote to purely symbolic identity: engagement with the material world, with reality that is not merely what we say it is, but what it actually is.</p>
+        <h2>The Persona and the Material</h2>
+        <p>This connects to the theme of persona. When we work with materials, we cannot simply impose our will. We must work with the material, respect its properties, adapt our techniques to its nature. The material has its own reality, its own resistance, its own way of being.</p>
+        <p>This is different from the purely symbolic realm, where we can create personae that have no material basis, that exist only in language, in representation, in the realm of signs. In the material realm, we cannot simply create; we must work with what is, adapt to reality, respect the nature of the materials we are using.</p>
+        <p>This is not to say that craft is not creative. It is deeply creative. But it is creative within constraints, creative in dialogue with materials, creative in response to the reality of the material world.</p>
+        <h2>Learning Through Failure</h2>
+        <p>One of the most important aspects of learning by building is learning through failure. When we build something, we make mistakes. The joint does not fit. The material cracks. The design does not work as we expected.</p>
+        <p>These failures are not merely setbacks; they are opportunities for learning. They teach us about the materials, about our techniques, about the relationship between design and execution. They force us to adapt, to refine, to learn from experience.</p>
+        <p>This is different from purely symbolic learning, where mistakes may be corrected through argument, through revision, through the manipulation of signs. In craft, mistakes have material consequences. They cannot be simply erased; they must be worked with, learned from, incorporated into our understanding.</p>
+        <h2>The Integration of Theory and Practice</h2>
+        <p>This is not to say that theory is irrelevant to craft. On the contrary, theory can inform practice, can guide our understanding, can help us understand why things work as they do. But theory alone is not sufficient. We must also practice, must also build, must also engage with the material world directly.</p>
+        <p>The craftsman who understands both theory and practice, who can work with their hands and also understand the principles that underlie their work, has a deeper knowledge than one who knows only theory or only practice.</p>
+        <p>This integration is the goal of craft education: not to abandon theory, but to ground it in practice, to test it through building, to refine it through experience.</p>
+        <h2>Craft and Inquiry</h2>
+        <p>Craft, understood in this way, is a form of inquiry. It is a way of exploring the material world, of understanding how things work, of learning through doing. It is inquiry that is grounded in practice, that is tested through building, that is refined through experience.</p>
+        <p>This is the kind of inquiry that the Castalia Institute values: not purely theoretical, not purely practical, but integrated, grounded, tested through engagement with reality. It is inquiry that respects the nature of materials, that works with constraints, that learns through failure and refinement.</p>
+        <h2>Conclusion</h2>
+        <p>Learning by building is not merely a way of making things; it is a way of knowing, a form of epistemology, a mode of inquiry. It provides an antidote to purely symbolic identity by grounding us in the material world, by forcing us to engage with reality as it is, not merely as we represent it.</p>
+        <p>This is the value of craft: not that it produces useful objects, though it does, but that it produces knowledge, understanding, and a relationship with reality that cannot be achieved through purely symbolic means.</p>
+        <p>In a world dominated by symbols, by representations, by personae that may have no material basis, craft reminds us of the reality of the material world, of the resistance of matter, of the need to work with what is rather than simply imposing our will.</p>
+        <p>This is not to reject the symbolic realm, but to ground it in practice, to test it through building, to refine it through engagement with the material world. It is to recognize that knowledge comes not only from thinking, but also from doing, from making, from building.</p>
+        <hr>
+        <p><em>Faculty essays at Castalia Institute are authored, edited, and curated under custodial responsibility to ensure accuracy, clarity, and ethical publication.</em></p>
+
+      </div>
+
+
+      <section class="references">
+        <h2>References</h2>
+        <ol>
+          <li>Papert, S. (1980). Mindstorms: Children, Computers, and Powerful Ideas. Basic Books.</li>
+          <li>Kolb, D. A. (1984). Experiential Learning: Experience as the Source of Learning and Development. Prentice-Hall.</li>
+          <li>Schön, D. A. (1983). The Reflective Practitioner: How Professionals Think in Action. Basic Books.</li>
+          <li>Resnick, M., et al. (2009). Scratch: Programming for all. Communications of the ACM, 52(11), 60–67.</li>
+          <li>Dewey, J. (1938). Experience and Education. Macmillan.</li>
+          <li>Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological Processes. Harvard University Press.</li>
+        </ol>
+      </section>
+
+      <aside class="author-box" aria-labelledby="author-box-heading">
+        <h2 id="author-box-heading">Daniel C McShan</h2>
+        <div class="author-box-role">Custodian / Founder of Castalia Institute</div>
+        <div class="author-box-locality">Monument, Colorado</div>
+        <p>Daniel C McShan writes and edits The Inquirer at Castalia Institute from Monument, Colorado, connecting rigorous inquiry with humane, forward-looking education and technology.</p>
+        <p><a href="https://castalia.institute/custodian/">Full bio</a> · <a href="/daniel-c-mcshan/">Articles in The Inquirer</a></p>
+      </aside>
+    </article>
+
+    <footer>
+      <p>
+        <a href="https://castalia.institute">Castalia Institute</a> |
+        <a href="/Inquirer/1/2/">Table of Contents</a>
+        <span class="castalia-only"> | <a href="?view=scholar">Scholar view</a></span>
+      </p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+        This work is licensed under CC BY-NC 4.0
+      </p>
+    </footer>
+    <script>
+      if (typeof URLSearchParams !== 'undefined' && new URLSearchParams(window.location.search).get('view') === 'scholar') {
+        document.body.classList.add('scholar-view');
+      }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" crossorigin="anonymous"></script>
+    <script>
+      (function() {
+        var blocks = document.querySelectorAll('.article-content pre code.language-mermaid');
+        if (!blocks.length || typeof mermaid === 'undefined') return;
+        blocks.forEach(function(code) {
+          var pre = code.parentElement;
+          var wrap = document.createElement('div');
+          wrap.className = 'inquirer-mermaid-wrap';
+          var graph = document.createElement('div');
+          graph.className = 'mermaid';
+          graph.textContent = code.textContent;
+          wrap.appendChild(graph);
+          pre.replaceWith(wrap);
+        });
+        mermaid.initialize({
+          startOnLoad: false,
+          theme: 'neutral',
+          securityLevel: 'loose',
+          flowchart: {
+            useMaxWidth: true,
+            htmlLabels: true
+          }
+        });
+        mermaid.run({
+          querySelector: '.article-content .inquirer-mermaid-wrap .mermaid'
+        }).catch(function(err) {
+          console.error('Mermaid render failed:', err);
+        });
+      })();
+
+    </script>
+  </div>
+  <footer class="castalia-platform-chrome castalia-platform-chrome--footer" role="contentinfo">
+    <div class="castalia-platform-chrome__inner castalia-platform-chrome__inner--footer">
+      <nav class="castalia-platform-chrome__footnav" aria-label="Footer">
+        <a href="/Inquirer/">The Inquirer</a>
+        <a href="/invoce/">In voce</a>
+        <a href="/about/">About</a>
+        <a href="/editorial-board/">Editorial board</a>
+        <a href="/archive/">Archive</a>
+        <a href="/submit/">Submit</a>
+      </nav>
+      <p class="castalia-platform-chrome__credit">
+        <a href="https://castalia.institute/">Castalia</a> platform ·
+        <a href="https://castalia.institute/">Castalia Institute</a>
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
